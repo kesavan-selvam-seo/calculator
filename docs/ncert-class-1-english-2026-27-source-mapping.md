@@ -6,71 +6,88 @@
 **Medium:** English only  
 **Textbook:** *Mridang — Textbook of English for Class I*  
 **Academic year:** 2026–27  
-**Status:** Initial source mapping; chapter-title verification pending
+**Status:** Chapter names and unit grouping verified against NCERT's CIET resource; individual PDF page ranges and activity-level details still require PDF-by-PDF review.
 
-## Verified source details
+## Verified official textbook details
 
-| Field | Value | Evidence |
+| Field | Verified value | Official source |
 |---|---|---|
-| Class | 1 | NCERT textbook portal |
-| Subject | English | NCERT Publication Division catalogue |
-| Official textbook title | Mridang — Textbook of English for Class I | NCERT Publication Division catalogue |
-| Medium for this project | English | CalcuPortal scope decision |
-| NCERT textbook portal | https://ncert.nic.in/textbook.php?bemr1=0-9 | Official NCERT portal |
-| Chapter selector | Chapters 1–9 are listed | Official NCERT portal |
-| Catalogue | https://www.ncert.nic.in/division/pd/list-publication.php?ln=en | Official NCERT Publication Division |
+| Class | 1 | NCERT CIET Mridang audio-book page |
+| Subject | English | NCERT CIET Mridang audio-book page |
+| Textbook | Mridang | NCERT CIET Mridang audio-book page |
+| Medium | English | NCERT CIET page offers English-language resource |
+| Units | 4 | NCERT CIET chapter listing |
+| Chapters | 9 | NCERT CIET chapter listing |
 
-## Chapter inventory
+**Primary source:** https://ciet.ncert.gov.in/audio-book/115?lang=en  
+**Textbook portal:** https://ncert.nic.in/textbook.php  
+**Publication catalogue:** https://www.ncert.nic.in/division/pd/list-publication.php?ln=en
 
-The official NCERT portal exposes nine chapter entries for the Class 1 English textbook. The chapter PDF identifiers below are a working reference set; verify each PDF's title page and contents before publishing its title or building a public chapter URL.
+NCERT's Central Institute of Educational Technology (CIET) lists the following unit and chapter names on its Mridang Class 1 page. The names below follow that official listing.
 
-| Chapter no. | Official PDF identifier (working reference) | Exact chapter title | Mapping status | Proposed slug |
-|---:|---|---|---|---|
-| 1 | aemr101 | Pending direct PDF verification | Pending | Pending |
-| 2 | aemr102 | Pending direct PDF verification | Pending | Pending |
-| 3 | aemr103 | Pending direct PDF verification | Pending | Pending |
-| 4 | aemr104 | Pending direct PDF verification | Pending | Pending |
-| 5 | aemr105 | Pending direct PDF verification | Pending | Pending |
-| 6 | aemr106 | Pending direct PDF verification | Pending | Pending |
-| 7 | aemr107 | Pending direct PDF verification | Pending | Pending |
-| 8 | aemr108 | Pending direct PDF verification | Pending | Pending |
-| 9 | aemr109 | Pending direct PDF verification | Pending | Pending |
+## Verified unit and chapter inventory
+
+| Unit | Unit title | Chapter within unit | Official chapter title | Proposed slug |
+|---:|---|---:|---|---|
+| 1 | My Family and Me | 1 | Two Little Hands | two-little-hands |
+| 1 | My Family and Me | 2 | Greetings | greetings |
+| 2 | Life Around Us | 1 | Picture Time | picture-time |
+| 2 | Life Around Us | 2 | The Cap Seller and the Monkeys | the-cap-seller-and-the-monkeys |
+| 2 | Life Around Us | 3 | A Farm | a-farm |
+| 3 | Food | 1 | Fun with Pictures | fun-with-pictures |
+| 3 | Food | 2 | The Food We Eat | the-food-we-eat |
+| 4 | Seasons | 1 | The Four Seasons | the-four-seasons |
+| 4 | Seasons | 2 | Anandi's Rainbow | anandis-rainbow |
+
+**Important numbering note:** NCERT CIET numbers chapters within each unit (for example, Unit 2 has Chapters 1–3). For CalcuPortal URLs and navigation, use a single continuous sequence from 1 to 9, while preserving the official unit grouping and title.
 
 ## Proposed page hierarchy
 
-These are planning paths only. Do not publish until the source mapping and solution content are complete.
+Planning paths only; create public pages only after their solution content is complete and QA-approved.
 
 ```text
 /ncert-solutions/class-1/
 /ncert-solutions/class-1/english/
-/ncert-solutions/class-1/english/<verified-chapter-slug>/
+/ncert-solutions/class-1/english/two-little-hands/
+/ncert-solutions/class-1/english/greetings/
+/ncert-solutions/class-1/english/picture-time/
+/ncert-solutions/class-1/english/the-cap-seller-and-the-monkeys/
+/ncert-solutions/class-1/english/a-farm/
+/ncert-solutions/class-1/english/fun-with-pictures/
+/ncert-solutions/class-1/english/the-food-we-eat/
+/ncert-solutions/class-1/english/the-four-seasons/
+/ncert-solutions/class-1/english/anandis-rainbow/
 ```
 
-## English-medium content rules
+## Content and solution approach
+
+Mridang includes rhymes, picture talk, oral language, reading, writing and activities. Do not force every chapter into a conventional written question-and-answer format.
 
 - Create English-language explanations only for this project scope.
 - Write original, age-appropriate learning explanations and answer guidance.
+- For oral prompts, provide a parent/teacher-guided sample response and explain that answers may vary.
+- For picture-based prompts, describe the task and provide guidance without reproducing textbook illustrations.
+- For drawing, colouring, speaking or hands-on activities, explain the expected task and learning outcome rather than inventing a single answer.
+- For written prompts, provide clear, independently checked answers.
 - Do not reproduce NCERT textbook pages, illustrations, long passages or redistribute textbook PDFs.
-- Where a textbook prompt is oral, activity-based or open-ended, explain the expected learning outcome and give suitable guidance; do not invent a fixed written answer key.
-- Verify every answer against the official textbook before marking a chapter ready.
-- Keep a chapter unpublished until its exact title, activity/question scope and solution QA are verified.
 
-## Publication checklist
+## Remaining source verification
 
-- [ ] Open the official NCERT portal and select Class 1, English, Mridang.
-- [ ] Inspect each of the nine official chapter PDFs directly.
-- [ ] Record exact chapter title, page range and exercise/activity format.
-- [ ] Identify which prompts require oral, practical or written responses.
+- [x] Confirm textbook name and Class 1 English association.
+- [x] Confirm all four unit names and nine chapter titles from NCERT CIET.
+- [x] Standardise proposed CalcuPortal chapter slugs.
+- [ ] Open each official chapter PDF and record its exact printed page range.
+- [ ] Inspect each chapter's activities and prompts; classify oral, picture-based, written and hands-on tasks.
+- [ ] Verify the relevant 2026–27 reprint/edition shown inside the textbook PDFs.
 - [ ] Prepare original solutions/guidance and independently verify them.
-- [ ] Finalise stable chapter slugs and breadcrumbs.
-- [ ] Build the Class 1 English subject page and complete chapter pages.
-- [ ] QA metadata, canonical, internal links, mobile layout and structured data.
-- [ ] Publish only the completed cluster; then update sitemap and hub links.
+- [ ] QA metadata, canonical, breadcrumbs, internal links, mobile layout and structured data.
+- [ ] Publish only the complete, reviewed cluster; then update sitemap and hub links.
 
 ## Source notes
 
-1. NCERT Online Textbooks (I–XII): https://ncert.nic.in/textbook.php?bemr1=0-9
-2. NCERT Publication Division catalogue: https://www.ncert.nic.in/division/pd/list-publication.php?ln=en
-3. NCERT textbook portal copyright and terms of use: https://ncert.nic.in/textbook.php
+1. NCERT CIET — Mridang Class 1 audio-book and unit/chapter listing: https://ciet.ncert.gov.in/audio-book/115?lang=en
+2. NCERT Online Textbooks: https://ncert.nic.in/textbook.php
+3. NCERT Publication Division catalogue: https://www.ncert.nic.in/division/pd/list-publication.php?ln=en
+4. NCERT textbook portal copyright notice: https://ncert.nic.in/textbook.php
 
-The NCERT portal is the authority for the current textbook and chapter files. Search snippets and third-party chapter lists are not sufficient to approve exact chapter titles or solution content.
+The unit and chapter names in this mapping are sourced from NCERT CIET. Page ranges and activity-level solution scope have not yet been verified from each individual PDF and must not be guessed.
