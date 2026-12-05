@@ -57,10 +57,19 @@ main.wrap .subjects a{display:inline-flex;align-items:center;min-height:44px;max
 main.wrap .subjects a:hover{background:var(--primary-soft);text-decoration:underline}
 main.wrap .steps{padding-left:22px;margin:12px 0}
 main.wrap .steps li{padding:5px 0}
-main.wrap .faq details{border-bottom:1px solid var(--border-subtle);padding:8px 0}
-main.wrap .faq details:last-child{border:0}
-main.wrap .faq summary{cursor:pointer;font-weight:650;min-height:44px;padding:10px 0}
-main.wrap .faq p{color:var(--text-muted);margin:8px 0}
+main.wrap .faq h2{margin-bottom:20px}
+main.wrap .faq details{border-top:1px solid var(--border-subtle)}
+main.wrap .faq details:last-child{border-bottom:1px solid var(--border-subtle)}
+main.wrap .faq summary{display:flex;align-items:center;justify-content:space-between;gap:16px;cursor:pointer;font-weight:650;line-height:1.5;min-height:64px;padding:14px 0;list-style:none;border-radius:8px}
+main.wrap .faq summary::-webkit-details-marker{display:none}
+main.wrap .faq summary::marker{content:""}
+main.wrap .faq summary::after{content:"+";display:grid;place-items:center;flex:0 0 36px;height:36px;border:1px solid var(--border-medium);border-radius:50%;color:var(--primary);font-size:1.4rem;line-height:1;font-weight:500}
+main.wrap .faq details[open] summary::after{content:"−";background:var(--primary-soft)}
+main.wrap .faq summary:focus:not(:focus-visible){outline:none}
+main.wrap .faq summary:focus-visible{outline:2px solid var(--border-focus);outline-offset:3px}
+main.wrap .faq p{color:var(--text-muted);margin:0;padding:0 48px 18px 0;line-height:1.7}
+@media(max-width:600px){main.wrap .faq h2{margin-bottom:14px}main.wrap .faq summary{min-height:60px;padding:12px 0;gap:12px;font-size:.95rem}main.wrap .faq summary::after{flex-basis:32px;height:32px}main.wrap .faq p{padding:0 0 16px;font-size:.95rem}}
+@media(prefers-reduced-motion:no-preference){main.wrap .faq details[open] p{animation:ncert-faq-in .18s ease-out}@keyframes ncert-faq-in{from{opacity:0;transform:translateY(-3px)}to{opacity:1;transform:translateY(0)}}}
 main.wrap #choose-class{scroll-margin-top:90px}
 .site-header .mobile-nav-panel{max-height:calc(100dvh - var(--header-height));overflow-y:auto}
 @media(max-width:900px){main.wrap .grid{grid-template-columns:repeat(2,minmax(0,1fr))}main.wrap .filters{grid-template-columns:repeat(2,minmax(0,1fr))}}
