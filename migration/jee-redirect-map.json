@@ -1,56 +1,66 @@
 {
-  "status": "planned-not-active",
-  "reason": "Confirm redirect-capable hosting or edge before moving existing canonical pages.",
+  "status": "static-redirects-implemented",
+  "reason": "All ten articles moved. Old URLs use zero-delay meta refresh, a canonical link, noindex and JavaScript fallback. These are not HTTP 301 responses. Edge-level 301 configuration remains pending.",
   "mappings": [
     {
       "old": "/blog/education/jee-main/",
       "new": "/jee/main/",
-      "status": 301
+      "status": "static redirect",
+      "desired_http_status": 301
     },
     {
       "old": "/blog/education/jee-advanced-2027/",
       "new": "/jee/advanced/",
-      "status": 301
+      "status": "static redirect",
+      "desired_http_status": 301
     },
     {
       "old": "/blog/education/jee-main-2027-syllabus/",
       "new": "/jee/main/syllabus/2027/",
-      "status": 301
+      "status": "static redirect",
+      "desired_http_status": 301
     },
     {
       "old": "/blog/education/jee-main-2028-syllabus/",
       "new": "/jee/main/syllabus/2028/",
-      "status": 301
+      "status": "static redirect",
+      "desired_http_status": 301
     },
     {
       "old": "/blog/education/jee-main-2027-sample-paper/",
       "new": "/jee/main/sample-papers/2027/",
-      "status": 301
+      "status": "static redirect",
+      "desired_http_status": 301
     },
     {
       "old": "/blog/education/jee-main-chapter-wise-weightage/",
       "new": "/jee/main/chapter-wise-weightage/",
-      "status": 301
+      "status": "static redirect",
+      "desired_http_status": 301
     },
     {
       "old": "/blog/education/jee-main-previous-year-question-papers/",
       "new": "/jee/main/previous-year-question-papers/",
-      "status": 301
+      "status": "static redirect",
+      "desired_http_status": 301
     },
     {
       "old": "/blog/education/jee-main-inorganic-chemistry-exceptions-quiz/",
       "new": "/jee/main/inorganic-chemistry-exceptions-quiz/",
-      "status": 301
+      "status": "static redirect",
+      "desired_http_status": 301
     },
     {
       "old": "/blog/education/how-to-fill-jee-main-form-2027/",
       "new": "/jee/main/application-form/2027/",
-      "status": 301
+      "status": "static redirect",
+      "desired_http_status": 301
     },
     {
       "old": "/blog/education/how-many-candidates-registered-for-jee-main-2027/",
       "new": "/jee/main/registered-candidates/2027/",
-      "status": 301
+      "status": "static redirect",
+      "desired_http_status": 301
     }
   ]
 }
