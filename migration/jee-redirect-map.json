@@ -1,15 +1,9 @@
 {
-  "status": "static-redirects-implemented",
-  "reason": "Final top-level JEE Main and JEE Advanced categories. Both generations of retired paths redirect directly to final URLs via zero-delay meta refresh and JavaScript; not HTTP 301.",
+  "status": "legacy-blog-static-redirects-implemented",
+  "reason": "The obsolete /jee/ tree was deleted at the site owner's request. Original blog paths retain direct static redirects to final top-level categories; not HTTP 301. Intermediate /jee/ URLs no longer exist.",
   "mappings": [
     {
       "old": "/blog/education/jee-main/",
-      "new": "/jee-main/",
-      "status": "static redirect",
-      "desired_http_status": 301
-    },
-    {
-      "old": "/jee/main/",
       "new": "/jee-main/",
       "status": "static redirect",
       "desired_http_status": 301
@@ -21,19 +15,7 @@
       "desired_http_status": 301
     },
     {
-      "old": "/jee/advanced/",
-      "new": "/jee-advanced/",
-      "status": "static redirect",
-      "desired_http_status": 301
-    },
-    {
       "old": "/blog/education/jee-main-2027-syllabus/",
-      "new": "/jee-main/syllabus/2027/",
-      "status": "static redirect",
-      "desired_http_status": 301
-    },
-    {
-      "old": "/jee/main/syllabus/2027/",
       "new": "/jee-main/syllabus/2027/",
       "status": "static redirect",
       "desired_http_status": 301
@@ -45,19 +27,7 @@
       "desired_http_status": 301
     },
     {
-      "old": "/jee/main/syllabus/2028/",
-      "new": "/jee-main/syllabus/2028/",
-      "status": "static redirect",
-      "desired_http_status": 301
-    },
-    {
       "old": "/blog/education/jee-main-2027-sample-paper/",
-      "new": "/jee-main/sample-papers/2027/",
-      "status": "static redirect",
-      "desired_http_status": 301
-    },
-    {
-      "old": "/jee/main/sample-papers/2027/",
       "new": "/jee-main/sample-papers/2027/",
       "status": "static redirect",
       "desired_http_status": 301
@@ -69,19 +39,7 @@
       "desired_http_status": 301
     },
     {
-      "old": "/jee/main/chapter-wise-weightage/",
-      "new": "/jee-main/chapter-wise-weightage/",
-      "status": "static redirect",
-      "desired_http_status": 301
-    },
-    {
       "old": "/blog/education/jee-main-previous-year-question-papers/",
-      "new": "/jee-main/previous-year-question-papers/",
-      "status": "static redirect",
-      "desired_http_status": 301
-    },
-    {
-      "old": "/jee/main/previous-year-question-papers/",
       "new": "/jee-main/previous-year-question-papers/",
       "status": "static redirect",
       "desired_http_status": 301
@@ -93,31 +51,13 @@
       "desired_http_status": 301
     },
     {
-      "old": "/jee/main/inorganic-chemistry-exceptions-quiz/",
-      "new": "/jee-main/inorganic-chemistry-exceptions-quiz/",
-      "status": "static redirect",
-      "desired_http_status": 301
-    },
-    {
       "old": "/blog/education/how-to-fill-jee-main-form-2027/",
       "new": "/jee-main/application-form/2027/",
       "status": "static redirect",
       "desired_http_status": 301
     },
     {
-      "old": "/jee/main/application-form/2027/",
-      "new": "/jee-main/application-form/2027/",
-      "status": "static redirect",
-      "desired_http_status": 301
-    },
-    {
       "old": "/blog/education/how-many-candidates-registered-for-jee-main-2027/",
-      "new": "/jee-main/registered-candidates/2027/",
-      "status": "static redirect",
-      "desired_http_status": 301
-    },
-    {
-      "old": "/jee/main/registered-candidates/2027/",
       "new": "/jee-main/registered-candidates/2027/",
       "status": "static redirect",
       "desired_http_status": 301
