@@ -1,0 +1,53 @@
+name: Standardize primary navigation
+on:
+  push:
+    branches: [main]
+    paths:
+      - '**/*.html'
+      - 'sync_primary_navigation.py'
+      - 'assets/components/primary-header.html'
+      - 'assets/css/primary-header.css'
+      - 'assets/js/primary-header.js'
+      - '.github/workflows/standardize-navigation.yml'
+  workflow_run:
+    workflows: ["Update sitemap", "Generate blog categories", "Generate travel blogs", "Publish CMS posts", "Add CalcuPortal Favicon"]
+    types: [completed]
+    branches: [main]
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: canonical-primary-navigation
+  cancel-in-progress: false
+jobs:
+  sync:
+    if: github.event_name != 'workflow_run' || github.event.workflow_run.conclusion == 'success'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 0
+      - name: Sync and validate public navigation
+        run: |
+          python3 sync_primary_navigation.py
+          python3 sync_primary_navigation.py --check
+          node --check assets/js/primary-header.js
+      - name: Commit unified navigation
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          for attempt in 1 2 3; do
+            git add -- '*.html'
+            if git diff --cached --quiet; then
+              echo "All public headers already synchronized."
+              exit 0
+            fi
+            git commit -m "chore: synchronize public primary navigation"
+            if git push origin HEAD:main; then exit 0; fi
+            git fetch origin main
+            git reset --hard origin/main
+            python3 sync_primary_navigation.py
+            python3 sync_primary_navigation.py --check
+          done
+          exit 1
