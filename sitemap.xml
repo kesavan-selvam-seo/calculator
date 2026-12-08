@@ -3062,7 +3062,7 @@
   </url>
   <url>
     <loc>https://www.calcuportal.com/jee-main/</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-08</lastmod>
   </url>
   <url>
     <loc>https://www.calcuportal.com/jee-main/admit-card/</loc>
@@ -3083,6 +3083,10 @@
   <url>
     <loc>https://www.calcuportal.com/jee-main/best-books/</loc>
     <lastmod>2026-12-07</lastmod>
+  </url>
+  <url>
+    <loc>https://www.calcuportal.com/jee-main/chapter-wise-pyqs/</loc>
+    <lastmod>2026-12-08</lastmod>
   </url>
   <url>
     <loc>https://www.calcuportal.com/jee-main/chapter-wise-weightage/</loc>
@@ -3149,6 +3153,10 @@
     <lastmod>2026-12-07</lastmod>
   </url>
   <url>
+    <loc>https://www.calcuportal.com/jee-main/full-form/</loc>
+    <lastmod>2026-12-08</lastmod>
+  </url>
+  <url>
     <loc>https://www.calcuportal.com/jee-main/important-chapters/</loc>
     <lastmod>2026-12-07</lastmod>
   </url>
@@ -3162,7 +3170,11 @@
   </url>
   <url>
     <loc>https://www.calcuportal.com/jee-main/marks-vs-percentile/</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-08</lastmod>
+  </url>
+  <url>
+    <loc>https://www.calcuportal.com/jee-main/marks-vs-percentile/2026/</loc>
+    <lastmod>2026-12-08</lastmod>
   </url>
   <url>
     <loc>https://www.calcuportal.com/jee-main/mathematics/chapter-wise-pyqs/</loc>
@@ -3238,7 +3250,15 @@
   </url>
   <url>
     <loc>https://www.calcuportal.com/jee-main/previous-year-question-papers/</loc>
-    <lastmod>2026-12-05</lastmod>
+    <lastmod>2026-12-08</lastmod>
+  </url>
+  <url>
+    <loc>https://www.calcuportal.com/jee-main/previous-year-question-papers/2025/</loc>
+    <lastmod>2026-12-08</lastmod>
+  </url>
+  <url>
+    <loc>https://www.calcuportal.com/jee-main/previous-year-question-papers/2026/</loc>
+    <lastmod>2026-12-08</lastmod>
   </url>
   <url>
     <loc>https://www.calcuportal.com/jee-main/registered-candidates/2027/</loc>
@@ -3711,25 +3731,5 @@
   <url>
     <loc>https://www.calcuportal.com/worksheets/ukg/maths/</loc>
     <lastmod>2026-12-07</lastmod>
-  </url>
-  <url>
-    <loc>https://www.calcuportal.com/jee-main/full-form/</loc>
-    <lastmod>2026-12-08</lastmod>
-  </url>
-  <url>
-    <loc>https://www.calcuportal.com/jee-main/chapter-wise-pyqs/</loc>
-    <lastmod>2026-12-08</lastmod>
-  </url>
-  <url>
-    <loc>https://www.calcuportal.com/jee-main/previous-year-question-papers/2025/</loc>
-    <lastmod>2026-12-08</lastmod>
-  </url>
-  <url>
-    <loc>https://www.calcuportal.com/jee-main/previous-year-question-papers/2026/</loc>
-    <lastmod>2026-12-08</lastmod>
-  </url>
-  <url>
-    <loc>https://www.calcuportal.com/jee-main/marks-vs-percentile/2026/</loc>
-    <lastmod>2026-12-08</lastmod>
   </url>
 </urlset>
