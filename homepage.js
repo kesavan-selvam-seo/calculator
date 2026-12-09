@@ -511,7 +511,7 @@ document.addEventListener('DOMContentLoaded', () => {
 (function(){
 'use strict';
 function init(){
- const header=document.querySelector('body > header');if(!header)return;
+ const header=document.querySelector('body > header');if(!header||header.id==='cp-primary-header')return;
  const paths=[["NCERT Solutions","/ncert-solutions/"],["JEE Main","/jee-main/"],["JEE Advanced","/jee-advanced/"],["Education Guides","/blog/education/"]];
  const path=location.pathname;const selected=paths.find(([,url])=>path.startsWith(url));
  const containers=header.querySelectorAll('.nav-center,.mobile-nav-panel,#nav-links,#primary-nav,.et-mobile nav,.jr-mobile nav');

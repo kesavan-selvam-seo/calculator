@@ -33,3 +33,12 @@
 @media(max-width:600px){#cp-primary-header .cp-header-inner{min-height:64px;padding:0 14px;gap:8px}#cp-primary-header .cp-header-brand{gap:8px}#cp-primary-header .cp-header-brand img{width:37px!important;height:37px!important}#cp-primary-header .cp-header-brand span{font-size:1.16rem}#cp-primary-header .cp-header-actions{gap:7px}#cp-primary-header .cp-header-search{width:36px;height:36px;min-height:36px;padding:0!important}#cp-primary-header .cp-header-search span,#cp-primary-header .cp-header-search kbd{display:none}#cp-primary-header .cp-header-theme,#cp-primary-header .cp-header-menu-toggle{width:36px;height:36px;min-height:36px}}
 @media(max-width:340px){#cp-primary-header .cp-header-brand span{font-size:1rem}#cp-primary-header .cp-header-inner{padding:0 9px}#cp-primary-header .cp-header-actions{gap:4px}}
 @media(prefers-reduced-motion:reduce){#cp-primary-header *,#cp-primary-header *::before,#cp-primary-header *::after{animation:none!important;transition:none!important}}
+
+/* Mobile disclosure must remain stable during touch and keyboard activation. */
+@media(max-width:1100px){
+#cp-primary-header[data-ready] .cp-primary-menu{overflow-y:auto;overflow-x:hidden;overscroll-behavior-y:contain;overflow-anchor:none;-webkit-overflow-scrolling:touch}
+#cp-primary-header .cp-primary-menu>.cp-header-link,#cp-primary-header .cp-primary-menu>.cp-header-education{flex:0 0 auto}
+#cp-primary-header .cp-header-education[open] .cp-header-submenu{animation:none;transform:none}
+#cp-primary-header .cp-header-submenu a{min-height:44px;padding:12px!important;touch-action:manipulation}
+#cp-primary-header .cp-header-education>summary,#cp-primary-header .cp-header-menu-toggle{touch-action:manipulation}
+}

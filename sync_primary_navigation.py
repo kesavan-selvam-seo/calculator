@@ -6,8 +6,8 @@ import sys
 ROOT=Path(__file__).resolve().parent
 PUBLIC={"about","advertise","blog","calculators","categories","contact","disclaimer","exam-tools","full-forms","jee-main","jee-advanced","ncert-solutions","privacy-policy","terms-conditions"}
 TEMPLATE=(ROOT/"assets/components/primary-header.html").read_text(encoding="utf-8").strip()
-CSS='<link rel="stylesheet" href="/assets/css/primary-header.css?v=1">'
-JS='<script src="/assets/js/primary-header.js?v=1" defer></script>'
+CSS='<link rel="stylesheet" href="/assets/css/primary-header.css?v=2">'
+JS='<script src="/assets/js/primary-header.js?v=2" defer></script>'
 EDU=("/ncert-solutions/","/jee-main/","/jee-advanced/","/blog/education/")
 LINKS=("/calculators/","/exam-tools/","/blog/","/about/","/contact/")
 LEGACY=re.compile(r"menu-toggle|mobile-nav-panel|quick-search-btn|theme-toggle-btn|theme-btn|theme-icon|menu-btn|primary-nav|nav-links|nav-center|themeToggle|mobileNav|navToggle|menuToggle|themeButton|darkModeToggle|nav-menu|navbar-toggle",re.I)
