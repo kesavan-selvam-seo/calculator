@@ -1,0 +1,3 @@
+# JoSAA cutoff snapshot provenance
+
+2026 Round 5 public rank records, copied from Harith-Y/JoSAA-CSAB-Closing-Rank-Predictor data/Round5-2026.csv, blob cd4f93d5351f47be52eb9ae8de433783a8924d16. Public numeric facts only; no third-party application code or model reused. Official source: https://josaa.nic.in/or-cr/. Source copy not independently audited row by row. Original rows 12936; selected 9037; excludes IIT/IISc, nonengineering degrees, unsupported/noninteger ranks. Rules: https://josaa.nic.in/information-bulletin/ (2026 sections 10–16). Special institute quotas may require manual verification. No future seat probability claims.
