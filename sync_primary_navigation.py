@@ -7,8 +7,8 @@ ROOT=Path(__file__).resolve().parent
 PUBLIC={"about","advertise","blog","calculators","categories","contact","disclaimer","exam-tools","full-forms","jee-main","jee-advanced","ncert-solutions","privacy-policy","terms-conditions"}
 TEMPLATE=(ROOT/"assets/components/primary-header.html").read_text(encoding="utf-8").strip()
 CSS='<link rel="stylesheet" href="/assets/css/primary-header.css?v=2">'
-JS='<script src="/assets/js/primary-header.js?v=2" defer></script>'
-EDU=("/ncert-solutions/","/jee-main/","/jee-advanced/","/blog/education/")
+JS='<script src="/assets/js/primary-header.js?v=3" defer></script>'
+EDU=("/ncert-solutions/","/jee-main/","/jee-advanced/","/full-forms/","/blog/education/")
 LINKS=("/calculators/","/exam-tools/","/blog/","/about/","/contact/")
 LEGACY=re.compile(r"menu-toggle|mobile-nav-panel|quick-search-btn|theme-toggle-btn|theme-btn|theme-icon|menu-btn|primary-nav|nav-links|nav-center|themeToggle|mobileNav|navToggle|menuToggle|themeButton|darkModeToggle|nav-menu|navbar-toggle",re.I)
 SKIP=re.compile(r'<meta\b[^>]*(?:\bnoindex\b|http-equiv\s*=\s*["\']refresh)',re.I)
@@ -23,7 +23,7 @@ def render(path):
     url="/" if rel=="index.html" else "/"+re.sub(r"(?:index\.html|\.html)$","",rel)
     if not url.endswith("/"): url+="/"
     edu=next((p for p in EDU if url.startswith(p)),None)
-    active=edu or ("/calculators/" if url.startswith("/categories/") else "/blog/" if url.startswith("/full-forms/") else "/" if url=="/" else next((p for p in LINKS if url.startswith(p)),None))
+    active=edu or ("/calculators/" if url.startswith("/categories/") else "/" if url=="/" else next((p for p in LINKS if url.startswith(p)),None))
     markup=TEMPLATE
     if active:
         markup=re.sub(r'href="'+re.escape(active)+r'"(?=>[^<]+</a>)','href="'+active+'" aria-current="page"',markup,count=1)
@@ -49,6 +49,8 @@ def transform(source,path):
             result=source[:start+h.start()]+markup+shim+source[start+h.end():]
         else:
             result=source[:start]+markup+source[start:]
+    # Keep only the current shared script version on generated pages.
+    result=re.sub(r'<script src="/assets/js/primary-header\.js\?v=\d+" defer></script>', "", result)
     extra=(" " if CSS not in result else "")+(CSS if CSS not in result else "")+(JS if JS not in result else "")
     return re.sub(r'</head>',extra+'</head>',result,count=1,flags=re.I) if extra else result
 def validate(source,path):
