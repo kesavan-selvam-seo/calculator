@@ -24,7 +24,7 @@
 .ipl-guide .ipl-hero{position:relative;isolation:isolate;overflow:hidden;background:linear-gradient(125deg,#161b41,#35318b 72%,#4f46e5);border:0;box-shadow:0 12px 28px rgba(30,30,90,.13);color:#fff}
 .ipl-guide .ipl-hero:before{content:"";position:absolute;z-index:-1;width:320px;height:320px;border:1px solid #ffffff20;border-radius:50%;right:-100px;top:-160px;box-shadow:0 0 0 32px #ffffff09,0 0 0 64px #ffffff07;pointer-events:none}
 .ipl-guide .ipl-hero h1{color:#fff;max-width:850px;font-family:var(--font-heading,Inter,sans-serif);font-weight:800}
-.ipl-guide .ipl-hero p,.ipl-guide .ipl-hero .ipl-meta{color:#e0e7ff;max-width:780px;text-align:left}
+.ipl-guide .ipl-hero p,.ipl-guide .ipl-hero .ipl-meta{color:#e0e7ff;max-width:780px}
 .ipl-guide .ipl-kicker{display:inline-flex;align-items:center;color:#dbeafe;letter-spacing:.07em}
 .ipl-guide .ipl-metric{background:#ffffff10;border-color:#ffffff35;border-radius:12px;padding:14px}
 .ipl-guide .ipl-metric strong{color:white;font-size:clamp(1.05rem,2vw,1.5rem);line-height:1.2}
@@ -64,9 +64,13 @@
 .ipl-faq details p{padding-bottom:12px}
 .ipl-guide a:focus-visible,.ipl-guide summary:focus-visible,.ipl-guide [tabindex="0"]:focus-visible{outline:2px solid var(--ig-accent);outline-offset:3px}
 .ipl-guide .ipl-hero a:focus-visible{outline-color:#fff}
-@media(max-width:820px){.ipl-guide{padding:14px 14px 40px}.ipl-layout{grid-template-columns:minmax(0,1fr);gap:14px}.ipl-toc{max-height:none;padding:8px 12px}.ipl-topic-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.ipl-section p{text-align:left}.ipl-section{scroll-margin-top:85px}.ipl-table-hint{display:block;font-size:.78rem!important;color:var(--ig-muted);margin-bottom:4px!important}}
+@media(max-width:820px){.ipl-guide{padding:14px 14px 40px}.ipl-layout{grid-template-columns:minmax(0,1fr);gap:14px}.ipl-toc{max-height:none;padding:8px 12px}.ipl-topic-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.ipl-section{scroll-margin-top:85px}.ipl-table-hint{display:block;font-size:.78rem!important;color:var(--ig-muted);margin-bottom:4px!important}}
 @media(max-width:480px){.ipl-guide .ipl-hero{padding:20px 15px}.ipl-guide .ipl-hero h1{font-size:clamp(1.8rem,8vw,2.25rem)}.ipl-metrics{gap:8px;margin-top:16px}.ipl-guide .ipl-metric{padding:10px}.ipl-hero-actions a{width:100%}.ipl-topic-grid{gap:8px}.ipl-topic-grid a{flex-wrap:wrap;gap:6px;padding:10px;min-height:94px;align-content:center}.ipl-topic-grid a>span:nth-child(2){flex:1 1 100%}.ipl-topic-arrow{display:none}.ipl-topic-num{height:26px;flex-basis:26px}.ipl-topic-grid strong{font-size:.88rem}.ipl-topic-grid small{font-size:.75rem}.ipl-section{padding:15px;border-radius:13px}.ipl-table-wrap table{font-size:.86rem}.ipl-section p{font-size:.95rem}.ipl-toc nav{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(prefers-reduced-motion:reduce){.ipl-topic-grid a{transition:none}}
+
+/* Justified editorial paragraphs at every viewport width, including FAQs. */
+.ipl-guide .ipl-hero p,.ipl-guide .ipl-section p{ text-align:justify; text-justify:inter-word; hyphens:auto; }
+.ipl-guide .ipl-section p.ipl-table-hint,.ipl-guide .ipl-hero .ipl-meta{ text-align:left; }
 </style>
 <script src="/assets/js/primary-header.js?v=3" defer></script></head>
 <body>
