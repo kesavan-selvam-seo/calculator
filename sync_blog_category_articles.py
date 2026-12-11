@@ -5,7 +5,7 @@ import runpy
 
 ROOT = Path(__file__).resolve().parent
 BLOG_DIR = ROOT / "blog"
-CUSTOM_HUBS = {"education", "general-knowledge"}
+CUSTOM_HUBS = {"education", "general-knowledge", "riddles"}
 
 # First run the existing CMS/category generator so content/posts entries continue
 # to work exactly as before.

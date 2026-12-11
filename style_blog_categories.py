@@ -2,7 +2,7 @@ from pathlib import Path
 import re
 
 ROOT = Path(__file__).resolve().parent
-CUSTOM_HUBS = {"education", "general-knowledge"}
+CUSTOM_HUBS = {"education", "general-knowledge", "riddles"}
 
 STYLE = '''<style id="calcuportal-category-card-style">
 /* Category pages only — keep the existing CalcuPortal theme */
