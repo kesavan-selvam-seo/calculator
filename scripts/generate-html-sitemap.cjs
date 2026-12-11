@@ -5,7 +5,7 @@ function render(xml,home,categoryHtml={}){
 const base="https://www.calcuportal.com";
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 const paths=[...new Set([...xml.matchAll(/<loc>\s*https:\/\/www\.calcuportal\.com(\/[^<]*?)\s*<\/loc>/g)].map(m=>m[1]).filter(p=>!/[?#]/.test(p)))];
-const names={"calculators":"Calculators","categories":"Calculator Categories","ncert-solutions":"NCERT Solutions","jee-main":"JEE Main","jee-advanced":"JEE Advanced","exam-tools":"Exam Tools","worksheets":"Kids Worksheets","blog":"Blogs & Articles","full-forms":"Full Forms","other":"About & Resources"};
+const names={"calculators":"Calculators","categories":"Calculator Categories","ncert-solutions":"NCERT Solutions","jee-main":"JEE Main","jee-advanced":"JEE Advanced","exam-tools":"Exam Tools","worksheets":"Kids Worksheets","riddles":"Riddles & Puzzles","blog":"Blogs & Articles","full-forms":"Full Forms","other":"About & Resources"};
 const catNames={"finance":"Finance & Loans","math":"Math & Scientific","health-fitness":"Health & Fitness","date-age":"Date & Age","conversions":"Conversions & Units","games":"Games & Random","business-productivity":"Business & Productivity","astrology-numerology":"Astrology & Numerology","love-relationship":"Love & Relationships"};
 const acronyms=new Set("ai api bmi bmr cbse cgpa emi epfo evs gk gpa gst hcf icse iit jee lcm lkg mba ncert neet nta pan pdf pyq pyqs rbi seo sip ukg upi url upsc usd uk usa tdee irr bmi fd rd ppf".split(" "));
 const pretty=s=>s.split("-").map(w=>acronyms.has(w)?w.toUpperCase():w.charAt(0).toUpperCase()+w.slice(1)).join(" ");

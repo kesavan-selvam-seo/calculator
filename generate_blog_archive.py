@@ -5,7 +5,7 @@ from html import escape
 import re
 
 ROOT = Path(__file__).resolve().parent
-CATEGORIES = {'education':'Education','general-knowledge':'General knowledge','finance':'Finance & money','health-fitness':'Health & fitness','travel':'Travel','sports':'Sports','riddles':'Riddles & puzzles','technology':'Technology','business-career':'Business & career','lifestyle':'Lifestyle'}
+CATEGORIES = {'education':'Education','general-knowledge':'General knowledge','finance':'Finance & money','health-fitness':'Health & fitness','travel':'Travel','sports':'Sports','technology':'Technology','business-career':'Business & career','lifestyle':'Lifestyle'}
 
 class Metadata(HTMLParser):
     def __init__(self):
