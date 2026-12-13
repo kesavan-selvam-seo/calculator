@@ -50,11 +50,13 @@ def transform(source,path):
             result=source[:start+h.start()]+markup+shim+source[start+h.end():]
         else:
             result=source[:start]+markup+source[start:]
+    # Insert footer CSS before normalizing the header script so repeated runs are stable.
+    result = transform_footer(result)
     # Keep only the current shared script version on generated pages.
     result=re.sub(r'<script src="/assets/js/primary-header\.js\?v=\d+" defer></script>', "", result)
     extra=(" " if CSS not in result else "")+(CSS if CSS not in result else "")+(JS if JS not in result else "")
     result = re.sub(r'</head>',extra+'</head>',result,count=1,flags=re.I) if extra else result
-    return transform_footer(result)
+    return result
 def validate(source,path):
     if SKIP.search(source): return False
     if source.count('id="cp-primary-header"')!=1 or CSS not in source or JS not in source:
