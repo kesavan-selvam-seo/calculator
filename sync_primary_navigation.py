@@ -3,6 +3,7 @@ from pathlib import Path
 import argparse
 import re
 import sys
+from sync_primary_footer import transform_footer, validate_footer
 ROOT=Path(__file__).resolve().parent
 PUBLIC={"about","advertise","blog","calculators","categories","contact","disclaimer","exam-tools","full-forms","jee-main","jee-advanced","ncert-solutions","privacy-policy","riddles","terms-conditions","worksheets","sitemap"}
 TEMPLATE=(ROOT/"assets/components/primary-header.html").read_text(encoding="utf-8").strip()
@@ -52,7 +53,8 @@ def transform(source,path):
     # Keep only the current shared script version on generated pages.
     result=re.sub(r'<script src="/assets/js/primary-header\.js\?v=\d+" defer></script>', "", result)
     extra=(" " if CSS not in result else "")+(CSS if CSS not in result else "")+(JS if JS not in result else "")
-    return re.sub(r'</head>',extra+'</head>',result,count=1,flags=re.I) if extra else result
+    result = re.sub(r'</head>',extra+'</head>',result,count=1,flags=re.I) if extra else result
+    return transform_footer(result)
 def validate(source,path):
     if SKIP.search(source): return False
     if source.count('id="cp-primary-header"')!=1 or CSS not in source or JS not in source:
@@ -60,6 +62,7 @@ def validate(source,path):
     header=HEADER.search(source).group()
     for url in ("/","/calculators/","/exam-tools/",*EDU,"/blog/","/about/","/contact/"):
         if f'href="{url}"' not in header: raise ValueError(f"Missing destination {url}: {path}")
+    validate_footer(source,path)
     return True
 def main():
     parser=argparse.ArgumentParser()
