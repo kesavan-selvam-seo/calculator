@@ -58,6 +58,17 @@ def sync_directory(text, category):
     standalone astrology callout is removed and never re-created.
     """
     tools = category["tools"]
+    # The grouped directory has a static inventory and matching JSON-LD.
+    # Fail explicitly if the manifest changes, instead of destroying the new layout.
+    if 'data-calculator-directory="v2"' in text:
+        section = re.search(r'<section class="ch-section" id="astrology-numerology"[^>]*>(.*?)</section>', text, re.S)
+        if not section:
+            raise ValueError("Grouped astrology section missing")
+        actual = re.findall(r'data-tool="([a-z0-9-]+)"', section.group(1))
+        expected = [tool["slug"] for tool in tools]
+        if actual != expected:
+            raise ValueError("Grouped directory astrology inventory differs from manifest")
+        return text
     start_marker = "      <!-- BEGIN GENERATED ASTROLOGY CALCULATOR CARDS -->"
     end_marker = "      <!-- END GENERATED ASTROLOGY CALCULATOR CARDS -->"
 
