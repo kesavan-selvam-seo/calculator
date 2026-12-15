@@ -24,17 +24,21 @@
     const terms = text => normal(text).split(" ").filter(Boolean).map(t =>
       t.length > 3 && t.endsWith("s") && !["maths","class"].includes(t) ? t.slice(0,-1) : t);
     const index = cards.map(card => terms(card.dataset.subject+" "+card.dataset.keywords+" "+card.querySelector("h3").textContent));
+    const topics = filters.hasAttribute("data-topics");
     let choice = "all";
     function update() {
       let total = 0;
       const words = terms(field.value);
+      const direct = topics && /^(?:number [0-9]+|letter [a-z])$/.test(normal(field.value));
       cards.forEach((card,i) => {
         card.hidden = !(choice === "all" || choice === card.dataset.subject) ||
-          !words.every(word => index[i].some(term => term.startsWith(word)));
+          !(direct ? normal(card.querySelector("h3").textContent).startsWith(normal(field.value) + " tracing") :
+            words.every(word => index[i].some(term => topics && (word.length === 1 || /^\d+$/.test(word)) ? term === word : term.startsWith(word))));
         if (!card.hidden) total++;
       });
       buttons.forEach(button => button.setAttribute("aria-pressed",String(choice === button.dataset.filter)));
-      result.textContent = total ? "Showing "+total+" of "+cards.length+" worksheets" : "No worksheets found. Try another topic or clear the filters.";
+      const unit = topics ? "topics" : "worksheets";
+      result.textContent = total ? "Showing "+total+" of "+cards.length+" "+unit : "No "+unit+" found. Try another topic or clear the filters.";
       clear.hidden = !field.value && choice === "all";
     }
     buttons.forEach(button => button.addEventListener("click", () => { choice = button.dataset.filter; update(); }));
