@@ -30,8 +30,14 @@ def render(path):
         markup=re.sub(r'href="'+re.escape(active)+r'"(?=>[^<]+</a>)','href="'+active+'" aria-current="page"',markup,count=1)
     if edu: markup=markup.replace('class="cp-header-education"','class="cp-header-education is-current"')
     return markup
+def has_home_controls(source, path):
+    return path == ROOT/"index.html" and 'data-cp-header="home"' in source
+
 def transform(source,path):
     if SKIP.search(source): return source
+    # The homepage controller owns its search, bookmarks, theme and mobile menu.
+    if has_home_controls(source, path):
+        return transform_footer(source).replace('src="/logo.png" width="44" height="44"', 'src="/assets/home-v8/logo-v8.webp" width="44" height="44"')
     if HEADER.search(source):
         result=HEADER.sub(lambda _:render(path),source,count=1)
     else:
@@ -59,9 +65,14 @@ def transform(source,path):
     return result
 def validate(source,path):
     if SKIP.search(source): return False
-    if source.count('id="cp-primary-header"')!=1 or CSS not in source or JS not in source:
+    home = has_home_controls(source, path)
+    if source.count('id="cp-primary-header"')!=1 or (not home and (CSS not in source or JS not in source)):
         raise ValueError(f"Missing or duplicate canonical navigation: {path}")
     header=HEADER.search(source).group()
+    if home:
+        for control in ("nav", "hamb", "education", "saved", "mode"):
+            if header.count(f'id="{control}"') != 1:
+                raise ValueError(f"Missing or duplicate homepage control {control}: {path}")
     for url in ("/","/calculators/","/exam-tools/",*EDU,"/blog/","/about/","/contact/"):
         if f'href="{url}"' not in header: raise ValueError(f"Missing destination {url}: {path}")
     validate_footer(source,path)
