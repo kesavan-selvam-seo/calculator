@@ -9,6 +9,7 @@ on:
       - '**/*.xml'
       - '**/*.md'
       - 'generate_sitemap.py'
+      - 'scripts/generate-html-sitemap.cjs'
       - 'generate_blog_archive.py'
       - 'normalize_calculator_canonicals.py'
       - '.github/workflows/update-sitemap.yml'
@@ -39,14 +40,17 @@ jobs:
       - name: Refresh blog landing page article archive
         run: python3 generate_blog_archive.py
 
-      - name: Generate canonical-only sitemap
-        run: python3 generate_sitemap.py
+      - name: Generate and validate XML and HTML sitemaps
+        run: |
+          python3 generate_sitemap.py
+          python3 generate_sitemap.py --check
+          node scripts/generate-html-sitemap.cjs
 
       - name: Commit canonical and sitemap changes
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add calculators categories/astrology-numerology/index.html sitemap.xml blog/index.html
+          git add calculators categories/astrology-numerology/index.html sitemap.xml sitemap-main.xml '*/sitemap.xml' sitemap/index.html blog/index.html
           if git diff --cached --quiet; then
             echo "No canonical or sitemap changes."
             exit 0

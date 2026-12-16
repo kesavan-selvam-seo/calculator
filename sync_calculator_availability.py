@@ -125,7 +125,16 @@ def sync_category(text, category):
     tools = category["tools"]
     count = len(tools)
     description = f"Explore {count} astrology and numerology calculators: {category['seo_topics']}"
-    category_links = set(re.findall(r'href="/calculators/([a-z0-9-]+)/"', text))
+    # Only category cards belong to the manifest. Ignore shared footer and related links.
+    main = re.search(r'<main\b[^>]*>(.*?)</main>', text, re.I | re.S)
+    if not main:
+        raise ValueError("Missing category main section")
+    cards = [a for a in re.findall(r'<a\b[^>]*>', main.group(1), re.I)
+             if re.search(r'\bclass="[^"]*\bastro-card\b[^"]*"', a)]
+    slugs = re.findall(r'href="/calculators/([a-z0-9-]+)/"', ' '.join(cards))
+    category_links = set(slugs)
+    if len(cards) != len(category_links):
+        raise ValueError("Duplicate or invalid astrology calculator card")
     desired_slugs = {tool["slug"] for tool in tools}
     if category_links != desired_slugs:
         raise ValueError(

@@ -1,7 +1,7 @@
 'use strict';
 const fs=require('node:fs');
 const path=require('node:path');
-function render(xml,home,categoryHtml={}){
+function render(xml,home,categoryHtml={},english=""){
 const base="https://www.calcuportal.com";
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 const paths=[...new Set([...xml.matchAll(/<loc>\s*https:\/\/www\.calcuportal\.com(\/[^<]*?)\s*<\/loc>/g)].map(m=>m[1]).filter(p=>!/[?#]/.test(p)))];
@@ -12,8 +12,17 @@ const pretty=s=>s.split("-").map(w=>acronyms.has(w)?w.toUpperCase():w.charAt(0).
 const parts=p=>p.split("/").filter(Boolean);
 const group=p=>Object.hasOwn(names,parts(p)[0])?parts(p)[0]:"other";
 const catMap=new Map();for(const p of Object.keys(categoryHtml).sort()){const main=categoryHtml[p].match(/<main\b[^>]*>[\s\S]*?<\/main>/i)?.[0]||"";for(const m of main.matchAll(/href=["'](?:https:\/\/www\.calcuportal\.com|(?:\.\.\/)*\/?)?(\/?calculators\/[^"'?#]+)["']/g)){const u="/"+m[1].replace(/^\/+/,"");if(paths.includes(u)&&!catMap.has(u))catMap.set(u,catNames[parts(p)[1]]||pretty(parts(p)[1]));}}
-const label=p=>{const a=parts(p),g=group(p);if(!a.length)return "Home";if(p==="/sitemap/")return "HTML Sitemap";if(a.length===1)return names[a[0]]||pretty(a[0]);if(g==="categories")return catNames[a[1]]||pretty(a[1]);if(g==="full-forms")return a[1].replace(/-full-form$/,"").toUpperCase()+" Full Form";if(g==="ncert-solutions"){let c=pretty(a[1]);if(a.length===2)return c+" NCERT Solutions";let subject=pretty(a[2]);if(a.length===3)return c+" "+subject+" NCERT Solutions";return c+" "+subject+" – "+a.slice(3).map(pretty).join(" – ");}if(g==="worksheets")return a.slice(1).map(pretty).join(" ")+" Worksheets";if(g==="exam-tools"&&a[1]==="jee-main-quiz"&&a.length>2)return "JEE Main "+a.slice(2).map(pretty).join(" – ")+" Quiz";let t=a.slice(1).map(pretty).join(" – ");if(g==="jee-main"&&!/jee main/i.test(t))return "JEE Main "+t;return t;};
-const sub=(p,g)=>{const a=parts(p);if(a.length<2)return "Overview";if(g==="ncert-solutions"||g==="worksheets")return pretty(a[1]);if(g==="calculators")return catMap.get(p)||"Other Calculators";if(g==="full-forms")return /^[a-z]/i.test(a[1])?a[1][0].toUpperCase():"0–9";if(g==="exam-tools")return a.length>2?"JEE Main "+pretty(a[2])+" Quizzes":"Predictors, Quizzes & Tools";if(g==="blog")return a.length>2?pretty(a[1]):"Articles & Categories";if(g==="jee-main")return a.length>2?pretty(a[1]):/^\d|percentile|marks-vs|rank-vs/.test(a[1])?"Marks, Rank & Percentile":"Exam & Preparation";return "Pages";};
+// Reuse the lesson categories and titles from the English hub.
+const lessons=new Map();
+const decode=s=>s.replace(/&amp;/g,"&").replace(/&#(?:39|x27);/g,"'").replace(/&quot;/g,'"').trim();
+for(const section of english.matchAll(/<section[^>]*\bdata-eh-category\b[^>]*>([\s\S]*?)<\/section>/gi)){
+  const groupName=section[1].match(/<h2>([^<]+)<\/h2>/i)?.[1];
+  if(!groupName) continue;
+  for(const m of section[1].matchAll(/<a href="(\/english\/[^"]+)">([^<]+)/g))
+    lessons.set(m[1],{topic:decode(groupName),title:decode(m[2])});
+}
+const label=p=>{const a=parts(p),g=group(p);if(!a.length)return "Home";if(p==="/sitemap/")return "HTML Sitemap";if(a.length===1)return names[a[0]]||pretty(a[0]);if(lessons.has(p))return lessons.get(p).title;if(g==="categories")return catNames[a[1]]||pretty(a[1]);if(g==="full-forms")return a[1].replace(/-full-form$/,"").toUpperCase()+" Full Form";if(g==="ncert-solutions"){let c=pretty(a[1]);if(a.length===2)return c+" NCERT Solutions";let subject=pretty(a[2]);if(a.length===3)return c+" "+subject+" NCERT Solutions";return c+" "+subject+" – "+a.slice(3).map(pretty).join(" – ");}if(g==="worksheets")return a.slice(1).map(pretty).join(" ")+" Worksheets";if(g==="exam-tools"&&a[1]==="jee-main-quiz"&&a.length>2)return "JEE Main "+a.slice(2).map(pretty).join(" – ")+" Quiz";let t=a.slice(1).map(pretty).join(" – ");if(g==="jee-main"&&!/jee main/i.test(t))return "JEE Main "+t;return t;};
+const sub=(p,g)=>{const a=parts(p);if(a.length<2)return "Overview";if(g==="english")return lessons.get(p)?.topic||"Other English lessons";if(g==="ncert-solutions"||g==="worksheets")return pretty(a[1]);if(g==="calculators")return catMap.get(p)||"Other Calculators";if(g==="full-forms")return /^[a-z]/i.test(a[1])?a[1][0].toUpperCase():"0–9";if(g==="exam-tools")return a.length>2?"JEE Main "+pretty(a[2])+" Quizzes":"Predictors, Quizzes & Tools";if(g==="blog")return a.length>2?pretty(a[1]):"Articles & Categories";if(g==="jee-main")return a.length>2?pretty(a[1]):/^\d|percentile|marks-vs|rank-vs/.test(a[1])?"Marks, Rank & Percentile":"Exam & Preparation";return "Pages";};
 const cmp=(a,b)=>a.localeCompare(b,"en",{numeric:true});
 const byGroup=Object.keys(names).map(g=>({g,name:names[g],ps:paths.filter(p=>group(p)===g)})).filter(x=>x.ps.length);
 const link=p=>`<li><a href="${esc(base+p)}"${p==="/sitemap/"?' aria-current="page"':""}>${esc(label(p))}</a></li>`;
@@ -23,7 +32,7 @@ const blocks=[...map].sort((a,b)=>cmp(a[0],b[0])).map(([title,ps])=>{ps.sort((a,
 return `<section class="sm-section" id="${g}" aria-labelledby="${g}-title"><div class="sm-section-head"><h2 id="${g}-title">${esc(name)}</h2><span class="sm-count">${ps.length} pages</span></div>${hub?`<div class="sm-hub">${list([hub])}</div>`:""}${blocks?`<div class="sm-grid${g==="full-forms"?" sm-az":""}">${blocks}</div>`:""}<a class="sm-back" href="#directory-top">Back to top ↑</a></section>`}).join("\n");
 const header=home.match(/<header id="cp-primary-header"[\s\S]*?<\/header>/)?.[0];const footer=home.match(/<footer\b[\s\S]*?<\/footer>/)?.[0];if(!header||!footer)throw Error("Missing shared header/footer");
 return `<!doctype html>
-<html lang="en" data-theme="light"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>HTML Sitemap | CalcuPortal</title><meta name="description" content="Find all CalcuPortal calculators, NCERT solutions, JEE resources, exam tools, worksheets, full forms and articles in our organized HTML sitemap."><meta name="robots" content="index, follow"><link rel="canonical" href="${base}/sitemap/"><link rel="icon" href="/favicon.png" type="image/png"><link rel="stylesheet" href="/homepage.css?v=20261206"><link rel="stylesheet" href="/assets/css/primary-header.css?v=2"><script defer src="/assets/js/primary-header.js?v=2"></script>
+<html lang="en" data-theme="light"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>HTML Sitemap | CalcuPortal</title><meta name="description" content="Find all CalcuPortal calculators, NCERT solutions, JEE resources, exam tools, worksheets, full forms and articles in our organized HTML sitemap."><meta name="robots" content="index, follow"><link rel="canonical" href="${base}/sitemap/"><link rel="icon" href="/favicon.png" type="image/png"><link rel="stylesheet" href="/homepage.css?v=20261206"><link rel="stylesheet" href="/assets/css/primary-header.css?v=2">
 <style>
 .sm{width:min(1160px,calc(100% - 48px));margin-inline:auto;padding:26px 0 56px;color:var(--text-main);font-family:var(--font-sans)}
 .sm a{color:var(--primary-strong);text-decoration:underline;text-decoration-color:transparent;text-underline-offset:3px;overflow-wrap:anywhere}
@@ -38,7 +47,7 @@ return `<!doctype html>
 @media(max-width:900px){.sm{width:calc(100% - 36px)}.sm-grid,.sm-az{grid-template-columns:repeat(2,minmax(0,1fr));gap:22px}.sm-index ul{grid-template-columns:repeat(2,minmax(0,1fr))}.sm-xml{margin-left:0}}
 @media(max-width:520px){.sm{width:calc(100% - 28px);padding-top:18px}.sm-grid,.sm-az{grid-template-columns:1fr;gap:20px}.sm-index{padding:14px}.sm-index ul{gap:4px 12px}.sm-index a{font-size:13px;min-height:38px}.sm-links a{display:block;padding:9px 0;font-size:14px;min-height:40px}.sm-section{margin-top:24px;padding-top:20px}.sm-section h2{font-size:21px}.sm-filter{flex-basis:100%}.sm-filter input{font-size:16px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
-</style></head><body>${header.replace(/\saria-current="page"/g,"")}
+</style><link rel="stylesheet" href="/assets/css/primary-footer.css?v=1"><script src="/assets/js/primary-header.js?v=5" defer></script></head><body>${header.replace(/\saria-current="page"/g,"")}
 <main id="main-content" class="sm"><div id="directory-top"><nav class="sm-crumb" aria-label="Breadcrumb"><a href="/">Home</a> / <span aria-current="page">Sitemap</span></nav><h1>CalcuPortal Sitemap</h1><p class="sm-intro">Browse all pages on CalcuPortal by category. Find calculators, NCERT solutions, exam preparation resources, worksheets, full forms and articles using the links below.</p>
 <div class="sm-tools"><div class="sm-filter" id="sm-filter" hidden><label class="sr-only" for="sm-query">Filter sitemap links</label><input id="sm-query" type="search" placeholder="Find a page…" autocomplete="off"><button id="sm-clear" type="button" hidden>Clear</button></div><span class="sm-status" id="sm-status" role="status">${paths.length} pages · ${byGroup.length} categories</span><a class="sm-xml" href="${base}/sitemap.xml">XML Sitemap</a></div>
 <nav class="sm-index" aria-label="Sitemap sections"><h2>Browse by category</h2><ul>${byGroup.map(({g,name})=>`<li><a href="#${g}">${esc(name)}</a></li>`).join("")}</ul></nav></div><p class="sm-empty" id="sm-empty" hidden>No matching pages. Try another keyword.</p>
@@ -46,11 +55,26 @@ ${sections}</main>${footer}
 <script>(()=>{const q=document.getElementById('sm-query'),clear=document.getElementById('sm-clear'),status=document.getElementById('sm-status'),empty=document.getElementById('sm-empty'),sections=[...document.querySelectorAll('.sm-section')];document.getElementById('sm-filter').hidden=false;function filter(){const words=q.value.toLowerCase().trim().split(/\\s+/).filter(Boolean);let total=0,groups=0;for(const sec of sections){let n=0;for(const li of sec.querySelectorAll('.sm-links li')){const a=li.querySelector('a'),hay=(a.textContent+' '+a.getAttribute('href')+' '+sec.querySelector('h2').textContent).toLowerCase();li.hidden=!words.every(w=>hay.includes(w));if(!li.hidden)n++}for(const box of sec.querySelectorAll('.sm-group,.sm-subject,.sm-hub'))box.hidden=!box.querySelector('li:not([hidden])');sec.hidden=!n;sec.querySelector('.sm-count').textContent=n+' pages';document.querySelector('.sm-index a[href="#'+sec.id+'"]').parentElement.hidden=!n;if(n)groups++;total+=n}clear.hidden=!q.value;empty.hidden=total!==0;status.textContent=total+' pages · '+groups+' categories'}q.addEventListener('input',filter);clear.addEventListener('click',()=>{q.value='';filter();q.focus()});})();</script></body></html>`;
 }
 const root=path.resolve(__dirname,'..');
-const xml=fs.readFileSync(path.join(root,'sitemap.xml'),'utf8');
-const home=fs.readFileSync(path.join(root,'index.html'),'utf8');
+const index=fs.readFileSync(path.join(root,'sitemap.xml'),'utf8');
+const childPaths=[...index.matchAll(/<loc>([^<]+)<\/loc>/g)].map(m=>m[1]);
+if (!childPaths.length) throw Error('Missing sitemap entries');
+const xml=index.includes('<sitemapindex') ? childPaths.map(url=>{
+  if (!/^https:\/\/www\.calcuportal\.com\/(?:[a-z0-9-]+\/sitemap|sitemap-main)\.xml$/.test(url)) throw Error('Unexpected sitemap '+url);
+  const file=path.join(root,new URL(url).pathname.slice(1));
+  const data=fs.readFileSync(file,'utf8');
+  if (!data.includes('<urlset') || !data.includes('<url>')) throw Error('Empty sitemap '+url);
+  return data;
+}).join('\n') : index;
+const home=['primary-header.html','primary-footer.html'].map(name=>
+  fs.readFileSync(path.join(root,'assets','components',name),'utf8')).join('\n');
 const categoryHtml={};
 for(const m of xml.matchAll(/<loc>https:\/\/www\.calcuportal\.com(\/categories\/[^/<]+\/)\s*<\/loc>/g)){const p=m[1];const file=path.join(root,p.slice(1),'index.html');if(fs.existsSync(file))categoryHtml[p]=fs.readFileSync(file,'utf8');}
 const output=path.join(root,'sitemap','index.html');
 fs.mkdirSync(path.dirname(output),{recursive:true});
-fs.writeFileSync(output,render(xml,home,categoryHtml));
+const english=fs.readFileSync(path.join(root,'english','index.html'),'utf8');
+const result=render(xml,home,categoryHtml,english);
+const count=(xml.match(/<url>/g)||[]).length;
+if (!count || (result.match(/<li><a href="https:\/\/www\.calcuportal\.com\//g)||[]).length !== count)
+  throw Error('XML and HTML sitemap counts differ');
+fs.writeFileSync(output,result);
 console.log('HTML sitemap regenerated');
