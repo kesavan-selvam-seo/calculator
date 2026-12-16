@@ -1,13 +1,13 @@
 'use strict';
 const fs=require('node:fs');
 const path=require('node:path');
-function render(xml,home,categoryHtml={},english=""){
+function render(xml,home,categoryHtml={},english="",comparisons=""){
 const base="https://www.calcuportal.com";
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 const paths=[...new Set([...xml.matchAll(/<loc>\s*https:\/\/www\.calcuportal\.com(\/[^<]*?)\s*<\/loc>/g)].map(m=>m[1]).filter(p=>!/[?#]/.test(p)))];
-const names={"calculators":"Calculators","categories":"Calculator Categories","ncert-solutions":"NCERT Solutions","jee-main":"JEE Main","jee-advanced":"JEE Advanced","exam-tools":"Exam Tools","worksheets":"Kids Worksheets","english":"English Learning","riddles":"Riddles & Puzzles","blog":"Blogs & Articles","full-forms":"Full Forms","other":"About & Resources"};
+const names={"calculators":"Calculators","categories":"Calculator Categories","ncert-solutions":"NCERT Solutions","jee-main":"JEE Main","jee-advanced":"JEE Advanced","exam-tools":"Exam Tools","worksheets":"Kids Worksheets","english":"English Learning","difference-between":"Difference Between","riddles":"Riddles & Puzzles","blog":"Blogs & Articles","full-forms":"Full Forms","other":"About & Resources"};
 const catNames={"finance":"Finance & Loans","math":"Math & Scientific","health-fitness":"Health & Fitness","date-age":"Date & Age","conversions":"Conversions & Units","games":"Games & Random","business-productivity":"Business & Productivity","astrology-numerology":"Astrology & Numerology","love-relationship":"Love & Relationships"};
-const acronyms=new Set("ai api bmi bmr cbse cgpa emi epfo evs gk gpa gst hcf icse iit jee lcm lkg mba ncert neet nta pan pdf pyq pyqs rbi seo sip ukg upi url upsc usd uk usa tdee irr bmi fd rd ppf".split(" "));
+const acronyms=new Set("ai ac dc dna rna ram rom api bmi bmr cbse cgpa emi epfo evs gk gpa gst hcf icse iit jee lcm lkg mba ncert neet nta pan pdf pyq pyqs rbi seo sip ukg upi url upsc usd uk usa tdee irr bmi fd rd ppf".split(" "));
 const pretty=s=>s.split("-").map(w=>acronyms.has(w)?w.toUpperCase():w.charAt(0).toUpperCase()+w.slice(1)).join(" ");
 const parts=p=>p.split("/").filter(Boolean);
 const group=p=>Object.hasOwn(names,parts(p)[0])?parts(p)[0]:"other";
@@ -21,8 +21,14 @@ for(const section of english.matchAll(/<section[^>]*\bdata-eh-category\b[^>]*>([
   for(const m of section[1].matchAll(/<a href="(\/english\/[^"]+)">([^<]+)/g))
     lessons.set(m[1],{topic:decode(groupName),title:decode(m[2])});
 }
-const label=p=>{const a=parts(p),g=group(p);if(!a.length)return "Home";if(p==="/sitemap/")return "HTML Sitemap";if(a.length===1)return names[a[0]]||pretty(a[0]);if(lessons.has(p))return lessons.get(p).title;if(g==="categories")return catNames[a[1]]||pretty(a[1]);if(g==="full-forms")return a[1].replace(/-full-form$/,"").toUpperCase()+" Full Form";if(g==="ncert-solutions"){let c=pretty(a[1]);if(a.length===2)return c+" NCERT Solutions";let subject=pretty(a[2]);if(a.length===3)return c+" "+subject+" NCERT Solutions";return c+" "+subject+" – "+a.slice(3).map(pretty).join(" – ");}if(g==="worksheets")return a.slice(1).map(pretty).join(" ")+" Worksheets";if(g==="exam-tools"&&a[1]==="jee-main-quiz"&&a.length>2)return "JEE Main "+a.slice(2).map(pretty).join(" – ")+" Quiz";let t=a.slice(1).map(pretty).join(" – ");if(g==="jee-main"&&!/jee main/i.test(t))return "JEE Main "+t;return t;};
-const sub=(p,g)=>{const a=parts(p);if(a.length<2)return "Overview";if(g==="english")return lessons.get(p)?.topic||"Other English lessons";if(g==="ncert-solutions"||g==="worksheets")return pretty(a[1]);if(g==="calculators")return catMap.get(p)||"Other Calculators";if(g==="full-forms")return /^[a-z]/i.test(a[1])?a[1][0].toUpperCase():"0–9";if(g==="exam-tools")return a.length>2?"JEE Main "+pretty(a[2])+" Quizzes":"Predictors, Quizzes & Tools";if(g==="blog")return a.length>2?pretty(a[1]):"Articles & Categories";if(g==="jee-main")return a.length>2?pretty(a[1]):/^\d|percentile|marks-vs|rank-vs/.test(a[1])?"Marks, Rank & Percentile":"Exam & Preparation";return "Pages";};
+const comparisonHubs={"biology":"Biology","physics":"Physics","computer-science":"Computer Science","social-science":"Geography & Social Science","chemistry":"Chemistry","commerce":"Economics & Commerce"};
+const comparisonLessons=new Map();
+for(const section of comparisons.matchAll(/<section[^>]*data-db-cluster="([^"]+)"[^>]*>([\s\S]*?)<\/section>/gi)){
+ for(const m of section[2].matchAll(/<a class="db-topic"[^>]+href="(\/difference-between\/[^"]+)"[^>]*>[\s\S]*?<b>([^<]+)<\/b>/g))
+  comparisonLessons.set(m[1],{topic:comparisonHubs[section[1]]||pretty(section[1]),title:"Difference Between "+decode(m[2])});
+}
+const label=p=>{const a=parts(p),g=group(p);if(!a.length)return "Home";if(p==="/sitemap/")return "HTML Sitemap";if(a.length===1)return names[a[0]]||pretty(a[0]);if(lessons.has(p))return lessons.get(p).title;if(g==="categories")return catNames[a[1]]||pretty(a[1]);if(g==="difference-between"){return comparisonLessons.get(p)?.title||comparisonHubs[a[1]]||"Difference Between "+pretty(a[1]).replace(/\bCpp\b/g,"C++");}if(g==="full-forms")return a[1].replace(/-full-form$/,"").toUpperCase()+" Full Form";if(g==="ncert-solutions"){let c=pretty(a[1]);if(a.length===2)return c+" NCERT Solutions";let subject=pretty(a[2]);if(a.length===3)return c+" "+subject+" NCERT Solutions";return c+" "+subject+" – "+a.slice(3).map(pretty).join(" – ");}if(g==="worksheets")return a.slice(1).map(pretty).join(" ")+" Worksheets";if(g==="exam-tools"&&a[1]==="jee-main-quiz"&&a.length>2)return "JEE Main "+a.slice(2).map(pretty).join(" – ")+" Quiz";let t=a.slice(1).map(pretty).join(" – ");if(g==="jee-main"&&!/jee main/i.test(t))return "JEE Main "+t;return t;};
+const sub=(p,g)=>{const a=parts(p);if(a.length<2)return "Overview";if(g==="english")return lessons.get(p)?.topic||"Other English lessons";if(g==="difference-between")return comparisonLessons.get(p)?.topic||"Subject hubs";if(g==="ncert-solutions"||g==="worksheets")return pretty(a[1]);if(g==="calculators")return catMap.get(p)||"Other Calculators";if(g==="full-forms")return /^[a-z]/i.test(a[1])?a[1][0].toUpperCase():"0–9";if(g==="exam-tools")return a.length>2?"JEE Main "+pretty(a[2])+" Quizzes":"Predictors, Quizzes & Tools";if(g==="blog")return a.length>2?pretty(a[1]):"Articles & Categories";if(g==="jee-main")return a.length>2?pretty(a[1]):/^\d|percentile|marks-vs|rank-vs/.test(a[1])?"Marks, Rank & Percentile":"Exam & Preparation";return "Pages";};
 const cmp=(a,b)=>a.localeCompare(b,"en",{numeric:true});
 const byGroup=Object.keys(names).map(g=>({g,name:names[g],ps:paths.filter(p=>group(p)===g)})).filter(x=>x.ps.length);
 const link=p=>`<li><a href="${esc(base+p)}"${p==="/sitemap/"?' aria-current="page"':""}>${esc(label(p))}</a></li>`;
@@ -72,7 +78,9 @@ for(const m of xml.matchAll(/<loc>https:\/\/www\.calcuportal\.com(\/categories\/
 const output=path.join(root,'sitemap','index.html');
 fs.mkdirSync(path.dirname(output),{recursive:true});
 const english=fs.readFileSync(path.join(root,'english','index.html'),'utf8');
-const result=render(xml,home,categoryHtml,english);
+const comparisonPath=path.join(root,"difference-between","index.html");
+const comparisons=fs.existsSync(comparisonPath)?fs.readFileSync(comparisonPath,"utf8"):"";
+const result=render(xml,home,categoryHtml,english,comparisons);
 const count=(xml.match(/<url>/g)||[]).length;
 if (!count || (result.match(/<li><a href="https:\/\/www\.calcuportal\.com\//g)||[]).length !== count)
   throw Error('XML and HTML sitemap counts differ');

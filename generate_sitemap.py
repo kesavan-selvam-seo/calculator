@@ -11,7 +11,7 @@ from xml.etree import ElementTree as ET
 ROOT = Path(__file__).resolve().parent
 BASE = "https://www.calcuportal.com/"
 NS = "http://www.sitemaps.org/schemas/sitemap/0.9"
-SECTIONS = ("blog", "calculators", "english", "exam-tools", "full-forms",
+SECTIONS = ("blog", "calculators", "difference-between", "english", "exam-tools", "full-forms",
             "jee-main", "ncert-solutions", "riddles", "worksheets")
 EXCLUDED = {"admin", "assets", "cms", "node_modules", "vendor", "css", "js", "tests"}
 EXCLUDED_FILES = {"404.html", "category-template.html"}
