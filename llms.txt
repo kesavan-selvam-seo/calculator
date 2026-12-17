@@ -1,119 +1,208 @@
 # CalcuPortal
 
-> CalcuPortal (https://www.calcuportal.com) is a free online calculator platform offering 100+ fast, accurate, mobile-friendly tools across finance, health & fitness, math, date & age, unit conversions, and games. Each calculator includes instructions, formulas, and FAQs. All results are for educational purposes only and are not a substitute for professional financial or medical advice.
+> CalcuPortal offers free calculators, unit converters, school study materials and exam preparation tools. Students can browse NCERT Solutions by class, print worksheets, practise English, compare concepts and prepare for JEE or NEET. The blog covers education, cricket, general knowledge, travel and everyday calculations.
 
-Key facts:
-- 100+ free calculators organized into 6 categories
-- No sign-up required; all tools run instantly in the browser
-- Every tool page includes usage instructions, underlying formulas, and FAQs
+Choose the relevant class, subject or exam year before using a study guide. Rank and college predictors estimate possible outcomes from past results. Check current dates, eligibility and admissions decisions with the exam or counselling authority. Financial and health calculators provide estimates for educational use.
 
-## Main Pages
+## Site directories
 
-- [Home](https://www.calcuportal.com/): Overview of all calculator categories with search
-- [All Calculators](https://www.calcuportal.com/calculators/): Full alphabetical directory of all 100+ tools
-- [Blog](https://www.calcuportal.com/blog/): Articles and guides related to calculations
-- [About Us](https://www.calcuportal.com/about/): Information about CalcuPortal
-- [Contact Us](https://www.calcuportal.com/contact/): Contact form and details
+- [CalcuPortal](https://www.calcuportal.com/): Search for a tool or learning topic.
+- [All calculators and converters](https://www.calcuportal.com/calculators/): Find a calculator by name or category.
+- [HTML sitemap](https://www.calcuportal.com/sitemap/): Browse individual pages by topic, class and subject.
+- [XML sitemap index](https://www.calcuportal.com/sitemap.xml): Find the URL lists for each section.
 
-## Categories
+## School resources and worksheets
 
-- [Date & Age Calculators](https://www.calcuportal.com/categories/date-age/): Age milestones, date differences, work hours, durations, birthdays (10 tools)
-- [Health & Fitness Calculators](https://www.calcuportal.com/categories/health-fitness/): BMI, calorie needs, pregnancy tracking, TDEE (10 tools)
-- [Finance & Loan Calculators](https://www.calcuportal.com/categories/finance/): Compound interest, loan EMIs, auto loans, mortgages, inflation, income tax (16 tools)
-- [Scientific & Math Tools](https://www.calcuportal.com/categories/math/): Algebra, long division, GPA, fractions, standard deviation (15 tools)
-- [Conversions & Unit Tools](https://www.calcuportal.com/categories/conversions/): Millions to crores, feet to meters, pounds to kg, numbers to words (13 tools)
-- [Games & Fun Tools](https://www.calcuportal.com/categories/games/): Dice roller, bingo numbers, lottery numbers, password generator (5 tools)
+- [NCERT Solutions for Classes 1–12](https://www.calcuportal.com/ncert-solutions/): Choose a class and subject for textbook guidance and worked examples.
+- [Class 10 NCERT Solutions](https://www.calcuportal.com/ncert-solutions/class-10/): Maths, science, social science and English.
+- [Class 12 NCERT Solutions](https://www.calcuportal.com/ncert-solutions/class-12/): Science, commerce, mathematics and English.
+- [Class 12 maths](https://www.calcuportal.com/ncert-solutions/class-12/mathematics/): Chapter guides, exercise solutions and revision formulas.
+- [Printable worksheets](https://www.calcuportal.com/worksheets/): Preschool, nursery, LKG, UKG and Classes 1–5. Find maths, English and EVS PDFs with answers.
+- [Preschool worksheets](https://www.calcuportal.com/worksheets/preschool/): First words, counting and early learning activities.
+- [Class 1 worksheets](https://www.calcuportal.com/worksheets/class-1/): Reading and problem-solving practice.
+- [Class 5 worksheets](https://www.calcuportal.com/worksheets/class-5/): Large numbers, grammar and environmental studies.
 
-## Finance & Loan Calculators
+## English, full forms and riddles
 
-- [Loan EMI Calculator](https://www.calcuportal.com/calculators/loan-emi-calculator/): Monthly equated installments, interest payable, and total loan payment
-- [Mortgage Calculator](https://www.calcuportal.com/calculators/mortgage-calculator/): Monthly mortgage payments with taxes and insurance
-- [Auto Loan Calculator](https://www.calcuportal.com/calculators/auto-loan-calculator/): Monthly car payments with down payment and trade-in
-- [Loan Amortization Calculator](https://www.calcuportal.com/calculators/amortization-calculator/): Full amortization schedule with principal/interest breakdown
-- [Compound Interest Calculator](https://www.calcuportal.com/calculators/compound-interest-calculator/): Money growth with compounding and monthly deposits
-- [Investment Calculator](https://www.calcuportal.com/calculators/investment-calculator/): Future investment value with monthly contributions
-- [IRR Calculator](https://www.calcuportal.com/calculators/irr-calculator/): Internal Rate of Return for annual cash flows
-- [Inflation Calculator](https://www.calcuportal.com/calculators/inflation-calculator/): Future buying power adjusted for inflation
-- [Income Tax Calculator](https://www.calcuportal.com/calculators/income-tax-calculator/): Federal tax brackets, deductions, take-home pay
-- [Credit Card Payoff Calculator](https://www.calcuportal.com/calculators/credit-card-payoff/): Debt payoff time by interest rate and payment
-- [Discount & Savings Calculator](https://www.calcuportal.com/calculators/discount-calculator/): Sale prices, markdowns, percentage savings, sales tax
-- [Sales Tax Calculator](https://www.calcuportal.com/calculators/sales-tax-calculator/): Total retail cost and tax amount
-- [Profit & Margin Calculator](https://www.calcuportal.com/calculators/profit-calculator/): Profit, markup ratios, and margins
-- [Electricity Cost Calculator](https://www.calcuportal.com/calculators/electricity-calculator/): Appliance electricity cost by wattage, hours, and rate
-- [Fuel Cost Calculator](https://www.calcuportal.com/calculators/fuel-cost-calculator/): Trip fuel cost from distance, efficiency, and price
-- [Gas Mileage Calculator](https://www.calcuportal.com/calculators/mileage-calculator/): Vehicle MPG or km/L from distance and fuel used
+- [English lessons](https://www.calcuportal.com/english/): Browse grammar, vocabulary, spelling, literature, writing and spoken English.
+- [English grammar](https://www.calcuportal.com/english/grammar/): Word classes, phrases, clauses and sentence structure.
+- [Tenses exercises](https://www.calcuportal.com/english/tenses-exercises/): Practise verb forms and check answers.
+- [English idioms](https://www.calcuportal.com/english/idioms-in-english/): Meanings and example sentences.
+- [Letter writing](https://www.calcuportal.com/english/letter-writing/): Formal and informal letter formats.
+- [Full forms A–Z](https://www.calcuportal.com/full-forms/): Look up abbreviations by letter or field, including banking, technology, education and government.
+- [Riddles with answers](https://www.calcuportal.com/riddles/): Choose a difficulty or topic and reveal the answer after guessing.
+- [Riddles for kids](https://www.calcuportal.com/riddles/riddles-for-kids/): Animal, science and word puzzles.
+- [Maths riddles](https://www.calcuportal.com/riddles/maths-riddles/): Number patterns, fractions and logic puzzles.
+- [Hindi riddles](https://www.calcuportal.com/riddles/riddles-in-hindi/): हिंदी पहेलियाँ उत्तर सहित।
 
-## Health & Fitness Calculators
+## Difference Between
 
-- [BMI Calculator](https://www.calcuportal.com/calculators/bmi-calculator/): Body Mass Index with weight-category ranges
-- [BMR Calculator](https://www.calcuportal.com/calculators/bmr-calculator/): Basal Metabolic Rate using Mifflin-St Jeor
-- [Calorie Intake & BMR Calculator](https://www.calcuportal.com/calculators/calorie-calculator/): Daily caloric needs for maintenance, loss, or gain
-- [TDEE Calculator](https://www.calcuportal.com/calculators/tdee-calculator/): Total Daily Energy Expenditure from BMR and activity
-- [Calorie Burn MET Calculator](https://www.calcuportal.com/calculators/calorie-burn-met-calculator/): Workout calories burned using MET ratings
-- [Body Fat Calculator](https://www.calcuportal.com/calculators/body-fat-calculator/): Body fat percentage via US Navy tape method
-- [Ideal Weight Calculator](https://www.calcuportal.com/calculators/ideal-weight-calculator/): Ideal weight range via Devine and Robinson formulas
-- [Pregnancy Due Date Calculator](https://www.calcuportal.com/calculators/pregnancy-calculator/): Due date and gestational age from LMP
-- [Running Pace Calculator](https://www.calcuportal.com/calculators/pace-calculator/): Average pace, duration, or distance for runs
-- [Weight Watchers Points Calculator](https://www.calcuportal.com/calculators/weight-watchers-points/): Dietary points from calories, fat, and fiber
+- [Difference Between topics](https://www.calcuportal.com/difference-between/): Compare concepts using tables, examples and short quizzes.
+- [Biology comparisons](https://www.calcuportal.com/difference-between/biology/): Cells, DNA and RNA, reproduction and transport.
+- [Physics comparisons](https://www.calcuportal.com/difference-between/physics/): Speed and velocity, mass and weight, AC and DC.
+- [Computer science comparisons](https://www.calcuportal.com/difference-between/computer-science/): RAM and ROM, hardware and software, compilers and interpreters.
+- [Geography and social science comparisons](https://www.calcuportal.com/difference-between/social-science/): Weather and climate, Lok Sabha and Rajya Sabha.
+- [Chemistry comparisons](https://www.calcuportal.com/difference-between/chemistry/): Physical and chemical changes, acids and bases, atoms and molecules.
+- [Economics and commerce comparisons](https://www.calcuportal.com/difference-between/commerce/): Microeconomics and macroeconomics, GDP and GNP, sales and marketing.
+- [Maths and statistics comparisons](https://www.calcuportal.com/difference-between/maths/): Percentage and percentile, correlation and regression, permutations and combinations.
 
-## Date & Age Calculators
+## JEE Main and JEE Advanced
 
-- [Online Age Calculator](https://www.calcuportal.com/calculators/age-calculator/): Exact age in years, months, days, plus birthday countdown
-- [Age Difference Calculator](https://www.calcuportal.com/calculators/age-difference-calculator/): Exact age gap between two birthdays
-- [Date & Calendar Calculator](https://www.calcuportal.com/calculators/date-calculator/): Days between dates; add/subtract time from a date
-- [Day Counter](https://www.calcuportal.com/calculators/day-counter/): Exact days between two dates
-- [Day of Week Finder](https://www.calcuportal.com/calculators/time-date-day/): Weekday for any calendar date
-- [Time Duration Calculator](https://www.calcuportal.com/calculators/time-duration/): Elapsed hours and minutes between two times
-- [Time Add & Subtract Calculator](https://www.calcuportal.com/calculators/time-time-calculator/): Add/subtract days, hours, minutes from a time
-- [Time How Old Am I](https://www.calcuportal.com/calculators/time-how-old-am-i/): Exact age in years down to seconds, realtime
-- [Time Age Checker](https://www.calcuportal.com/calculators/time-age-checker/): Verify age thresholds (18+, 21+) from birthday
-- [Work Hours Calculator](https://www.calcuportal.com/calculators/time-work-hours/): Daily/weekly work hours, breaks, and gross pay
+- [JEE Main](https://www.calcuportal.com/jee-main/): Exam dates, registration, eligibility, syllabus, exam pattern and preparation.
+- [JEE Advanced](https://www.calcuportal.com/jee-advanced/): Eligibility, application, both papers, syllabus and IIT admission guidance.
+- [JEE Main chapter weightage](https://www.calcuportal.com/jee-main/chapter-wise-weightage/): Past question counts by chapter in physics, chemistry and mathematics.
+- [JEE Main previous papers](https://www.calcuportal.com/jee-main/previous-year-question-papers/): Question paper PDFs by shift and answer key sources.
+- [JEE Main questions by chapter](https://www.calcuportal.com/jee-main/chapter-wise-pyqs/): Past exam questions with worked explanations.
+- [JEE Main marks vs percentile](https://www.calcuportal.com/jee-main/marks-vs-percentile/): How raw scores relate to percentiles across shifts.
 
-## Scientific & Math Tools
+## JEE and NEET exam tools
 
-- [Scientific Calculator](https://www.calcuportal.com/calculators/scientific-calculator/): Trigonometry, logarithms, exponents, and roots
-- [Percentage Calculator](https://www.calcuportal.com/calculators/percentage-calculator/): Percentages, proportions, and percentage changes
-- [Fraction Calculator](https://www.calcuportal.com/calculators/fraction-calculator/): Add, subtract, multiply, divide fractions with simplified answers
-- [Long Division Calculator](https://www.calcuportal.com/calculators/math-long-division/): Quotients and remainders instantly
-- [Remainder Calculator](https://www.calcuportal.com/calculators/remainder-calculator/): Division remainders for modular arithmetic
-- [HCF & LCM Calculator](https://www.calcuportal.com/calculators/hcf-calculator/): Highest Common Factor and Least Common Multiple
-- [Rounding Calculator](https://www.calcuportal.com/calculators/rounding-calculator/): Round decimals/fractions up, down, or nearest
-- [Rounding Numbers Calculator](https://www.calcuportal.com/calculators/math-rounding-numbers/): Round to nearest unit, ten, hundred, thousand, or decimal
-- [Big Number Calculator](https://www.calcuportal.com/calculators/big-number-calculator/): Arithmetic on extremely large numbers
-- [Standard Deviation Calculator](https://www.calcuportal.com/calculators/standard-deviation-calculator/): Population/sample SD, variance, and mean
-- [Statistics Percentile Calculator](https://www.calcuportal.com/calculators/statistics-percentile/): k-th percentile for any data set
-- [GPA Calculator](https://www.calcuportal.com/calculators/gpa-calculator/): Semester GPA from credits and grade letters
-- [CGPA Calculator](https://www.calcuportal.com/calculators/cgpa-calculator/): Cumulative GPA from semester marks
-- [Class Grade Calculator](https://www.calcuportal.com/calculators/grade-calculator/): Current grade average and required final-exam score
-- [Square Footage Calculator](https://www.calcuportal.com/calculators/square-footage-calculator/): Room area from length and width
+- [All exam tools](https://www.calcuportal.com/exam-tools/): Exam countdowns, scoring tools, practice quizzes and study plans.
+- [JEE Main marks calculator](https://www.calcuportal.com/exam-tools/jee-main-marks-calculator/): Estimate Paper 1 marks including negative marking.
+- [JEE Main rank predictor](https://www.calcuportal.com/exam-tools/jee-main-rank-predictor/): Estimate percentile and All India Rank.
+- [JEE Main college predictor](https://www.calcuportal.com/exam-tools/jee-main-college-predictor/): Explore NIT, IIIT and GFTI options using past JoSAA cutoffs.
+- [JEE Main quizzes](https://www.calcuportal.com/exam-tools/jee-main-quiz/): Practise chapter-wise questions with explanations.
+- [NEET UG marks calculator](https://www.calcuportal.com/exam-tools/neet-marks-calculator/): Estimate subject scores from correct and incorrect answers.
+- [NEET UG rank predictor](https://www.calcuportal.com/exam-tools/neet-rank-predictor/): Estimate an All India Rank range from marks.
+- [NEET UG college predictor](https://www.calcuportal.com/exam-tools/neet-college-predictor/): Explore MBBS options by rank, category, state and quota.
+- [JEE Main countdown](https://www.calcuportal.com/exam-tools/jee-main-countdown/): Track the time left for each exam session.
+- [JEE Advanced countdown](https://www.calcuportal.com/exam-tools/jee-advanced-countdown/): Plan revision around the exam date.
+- [NEET UG countdown](https://www.calcuportal.com/exam-tools/neet-countdown/): Set a target date and track the days remaining.
+- [JEE and NEET study planner](https://www.calcuportal.com/exam-tools/study-planner/): Plan study time and track syllabus progress.
 
-## Conversions & Unit Tools
+## Calculator categories and sports tools
 
-- [Million to Crore Converter](https://www.calcuportal.com/calculators/million-to-crore/): Millions to Indian crore format
-- [Million to Rupees Converter](https://www.calcuportal.com/calculators/million-to-rupees/): Millions to INR with lakhs and crores
-- [Billion to Rupees Converter](https://www.calcuportal.com/calculators/billion-to-rupees/): Billions to INR in crores and lakhs
-- [Numbers to Words Converter](https://www.calcuportal.com/calculators/conversions-numbers-to-words/): Numbers to English words, supports large numbers and decimals
-- [Meters to Feet Converter](https://www.calcuportal.com/calculators/meter-to-feet/): Meters to feet and vice versa
-- [Centimeters to Meters Converter](https://www.calcuportal.com/calculators/centimeter-to-meter/): Cm to m and back
-- [Height Ft to Cm Converter](https://www.calcuportal.com/calculators/conversions-height-ft-cm/): Feet/inches to centimeters
-- [Square Meters to Square Feet](https://www.calcuportal.com/calculators/square-meter-to-square-feet/): Area conversion for real estate and flooring
-- [Pounds to Kilograms Converter](https://www.calcuportal.com/calculators/lbs-to-kg-converter/): Lbs to kg and back
-- [Gallons to Liters Converter](https://www.calcuportal.com/calculators/gallons-to-liters/): US gallons to liters and back
-- [Pressure Units Converter](https://www.calcuportal.com/calculators/conversions-pressure/): PSI, Bar, Pascal, and Atmospheres
-- [Time Unit Converter](https://www.calcuportal.com/calculators/conversions-time/): Seconds through years
-- [Roman Numeral Date Converter](https://www.calcuportal.com/calculators/conversions-roman-numeral-date-converter/): Dates to Roman numerals
+- [Calculator categories](https://www.calcuportal.com/categories/): Browse tools by the type of calculation.
+- [Maths and scientific calculators](https://www.calcuportal.com/categories/math/): Arithmetic, algebra, statistics and grades.
+- [Number and unit converters](https://www.calcuportal.com/categories/conversions/): Indian and international number formats, length, area, weight and time.
+- [Date and age calculators](https://www.calcuportal.com/categories/date-age/): Birthdays, date differences, durations and work hours.
+- [Finance and loans](https://www.calcuportal.com/categories/finance/): Loan repayments, compound interest, investments and tax.
+- [Health and fitness](https://www.calcuportal.com/categories/health-fitness/): Body measurements, energy needs and exercise.
+- [Business and digital marketing](https://www.calcuportal.com/categories/business-productivity/): Break-even sales, commissions, advertising costs and conversion rates.
+- [Games and random generators](https://www.calcuportal.com/categories/games/): Dice, bingo and random numbers.
+- [Astrology and numerology](https://www.calcuportal.com/categories/astrology-numerology/): Zodiac signs, Rasi, Nakshatra and life path numbers for entertainment.
+- [Love and relationship games](https://www.calcuportal.com/categories/love-relationship/): Name matching, Love Tester and FLAMES for fun.
+- [Cricket net run rate calculator](https://www.calcuportal.com/calculators/net-run-rate-calculator/): Calculate match or tournament NRR from both teams’ runs and overs.
 
-## Games & Fun Tools
+## Articles and guides
 
-- [Random Number Generator](https://www.calcuportal.com/calculators/random-number-generator/): Random integers in custom ranges
-- [Dice Roller](https://www.calcuportal.com/calculators/games-dice-roller/): Roll customizable 6-sided dice
-- [Bingo Number Generator](https://www.calcuportal.com/calculators/games-bingo-number-generator/): Random bingo calls 1–75 with draw history
-- [Lottery Number Generator](https://www.calcuportal.com/calculators/games-lottery-number-generator/): Random lottery numbers with custom range and count
-- [Secure Password Generator](https://www.calcuportal.com/calculators/password-generator/): Strong randomized passwords
+- [CalcuPortal blog](https://www.calcuportal.com/blog/): Search articles or browse by topic.
+- [Education guides](https://www.calcuportal.com/blog/education/): CBSE board exams, JEE and student resources.
+- [General knowledge](https://www.calcuportal.com/blog/general-knowledge/): Indian geography, states and capitals, national symbols, festivals and important days.
+- [Sports guides](https://www.calcuportal.com/blog/sports/): Cricket records, World Cup winners, rules and statistics.
+- [Indian Premier League guide](https://www.calcuportal.com/blog/sports/ipl-guide/): IPL teams, auctions, winners, points and records.
+- [Travel guides](https://www.calcuportal.com/blog/travel/): Indian destinations, routes, itineraries and trip budgets.
+- [Finance guides](https://www.calcuportal.com/blog/finance/): Loan EMI and percentage calculations.
+- [Health and fitness guides](https://www.calcuportal.com/blog/health-fitness/): How to calculate and interpret BMI.
+- [Business and career guides](https://www.calcuportal.com/blog/business-career/): Percentage changes, pricing and margins.
+- [Technology guides](https://www.calcuportal.com/blog/technology/): Device specifications and buying guides.
+- [Lifestyle and hobbies](https://www.calcuportal.com/blog/lifestyle/): Category overview for everyday planning and leisure.
+
+## Number and unit conversions
+
+- [Numbers to words](https://www.calcuportal.com/calculators/conversions-numbers-to-words/): Write numbers in English or Hindi, including rupees and paise for cheques.
+- [Million to rupees](https://www.calcuportal.com/calculators/million-to-rupees/): Express millions in INR, lakhs and crores.
+- [Million to crore](https://www.calcuportal.com/calculators/million-to-crore/): Convert in either direction.
+- [Billion to rupees](https://www.calcuportal.com/calculators/billion-to-rupees/): Rupees, crores and lakhs.
+- [Metres to feet](https://www.calcuportal.com/calculators/meter-to-feet/)
+- [Centimetres to metres](https://www.calcuportal.com/calculators/centimeter-to-meter/)
+- [Height in feet and inches to centimetres](https://www.calcuportal.com/calculators/conversions-height-ft-cm/)
+- [Square metres to square feet](https://www.calcuportal.com/calculators/square-meter-to-square-feet/)
+- [Pounds to kilograms](https://www.calcuportal.com/calculators/lbs-to-kg-converter/)
+- [US gallons to litres](https://www.calcuportal.com/calculators/gallons-to-liters/)
+- [Pressure converter](https://www.calcuportal.com/calculators/conversions-pressure/): PSI, bar, pascals and atmospheres.
+- [Time units](https://www.calcuportal.com/calculators/conversions-time/): Seconds through years.
+- [Dates in Roman numerals](https://www.calcuportal.com/calculators/conversions-roman-numeral-date-converter/)
+
+## Maths, statistics and grades
+
+- [Percentage calculator](https://www.calcuportal.com/calculators/percentage-calculator/): Percentage change, increase, decrease and reverse percentages.
+- [Scientific calculator](https://www.calcuportal.com/calculators/scientific-calculator/): Trigonometry, logarithms, powers and roots.
+- [Fraction calculator](https://www.calcuportal.com/calculators/fraction-calculator/): Arithmetic with simplified answers.
+- [Long division](https://www.calcuportal.com/calculators/math-long-division/): Quotient and remainder.
+- [Remainder calculator](https://www.calcuportal.com/calculators/remainder-calculator/)
+- [Highest common factor and least common multiple](https://www.calcuportal.com/calculators/hcf-calculator/)
+- [Rounding calculator](https://www.calcuportal.com/calculators/rounding-calculator/): Compare rounding methods and significant figures.
+- [Round by place value](https://www.calcuportal.com/calculators/math-rounding-numbers/)
+- [Large number arithmetic](https://www.calcuportal.com/calculators/big-number-calculator/)
+- [Standard deviation](https://www.calcuportal.com/calculators/standard-deviation-calculator/): Population and sample statistics, variance and mean.
+- [Percentile calculator](https://www.calcuportal.com/calculators/statistics-percentile/): Find a percentile in a dataset.
+- [GPA calculator](https://www.calcuportal.com/calculators/gpa-calculator/): Course grades and credits.
+- [CGPA calculator](https://www.calcuportal.com/calculators/cgpa-calculator/): Semester averages, credits and percentage conversion.
+- [Final grade calculator](https://www.calcuportal.com/calculators/grade-calculator/): Find the exam score needed for a target grade.
+- [Square footage](https://www.calcuportal.com/calculators/square-footage-calculator/): Area from room dimensions.
+
+## Money, loans and business
+
+- [Loan EMI calculator](https://www.calcuportal.com/calculators/loan-emi-calculator/): Monthly instalments, total interest and repayment.
+- [Loan amortisation](https://www.calcuportal.com/calculators/amortization-calculator/): Principal and interest schedule with extra payments.
+- [Mortgage payments](https://www.calcuportal.com/calculators/mortgage-calculator/): Includes property tax and insurance.
+- [Car loan calculator](https://www.calcuportal.com/calculators/auto-loan-calculator/): Down payment, interest and monthly payments.
+- [SIP calculator](https://www.calcuportal.com/calculators/sip-calculator/): Estimate mutual fund returns for regular and step-up contributions.
+- [Compound interest](https://www.calcuportal.com/calculators/compound-interest-calculator/): Future value with recurring contributions.
+- [Investment growth](https://www.calcuportal.com/calculators/investment-calculator/): Monthly deposits and compounding.
+- [Internal rate of return](https://www.calcuportal.com/calculators/irr-calculator/): IRR and net present value from cash flows.
+- [Inflation and purchasing power](https://www.calcuportal.com/calculators/inflation-calculator/)
+- [US federal income tax estimator](https://www.calcuportal.com/calculators/income-tax-calculator/)
+- [Credit card repayment time](https://www.calcuportal.com/calculators/credit-card-payoff/)
+- [Discounts and sale prices](https://www.calcuportal.com/calculators/discount-calculator/)
+- [Sales tax](https://www.calcuportal.com/calculators/sales-tax-calculator/): Add or remove tax from a price.
+- [Profit, margin and markup](https://www.calcuportal.com/calculators/profit-calculator/)
+- [Break-even calculator](https://www.calcuportal.com/calculators/break-even-calculator/): Sales volume and revenue needed to cover costs.
+- [Click-through rate](https://www.calcuportal.com/calculators/click-through-rate-calculator/): Calculate CTR from clicks and impressions.
+- [Electricity use and cost](https://www.calcuportal.com/calculators/electricity-calculator/)
+- [Trip fuel cost](https://www.calcuportal.com/calculators/fuel-cost-calculator/)
+- [Fuel economy](https://www.calcuportal.com/calculators/mileage-calculator/): Miles per gallon or kilometres per litre.
+
+## Dates, age and working time
+
+- [Age calculator](https://www.calcuportal.com/calculators/age-calculator/): Years, months and days from a birth date.
+- [Age difference between two people](https://www.calcuportal.com/calculators/age-difference-calculator/)
+- [Date calculator](https://www.calcuportal.com/calculators/date-calculator/): Count days between dates or add and subtract calendar periods.
+- [Day counter](https://www.calcuportal.com/calculators/day-counter/)
+- [Business days](https://www.calcuportal.com/calculators/business-days-between-dates-calculator/): Count weekdays excluding weekends.
+- [Day of the week for a date](https://www.calcuportal.com/calculators/time-date-day/)
+- [Elapsed hours and minutes](https://www.calcuportal.com/calculators/time-duration/)
+- [Add or subtract time](https://www.calcuportal.com/calculators/time-time-calculator/)
+- [Age in weeks, days and seconds](https://www.calcuportal.com/calculators/time-how-old-am-i/)
+- [Age threshold checker](https://www.calcuportal.com/calculators/time-age-checker/)
+- [Work hours](https://www.calcuportal.com/calculators/time-work-hours/): Shift length, breaks and gross pay.
+
+## Health and fitness estimates
+
+- [Body mass index (BMI)](https://www.calcuportal.com/calculators/bmi-calculator/): Calculate BMI from height and weight.
+- [Basal metabolic rate (BMR)](https://www.calcuportal.com/calculators/bmr-calculator/)
+- [Daily calorie needs](https://www.calcuportal.com/calculators/calorie-calculator/)
+- [Total daily energy expenditure (TDEE)](https://www.calcuportal.com/calculators/tdee-calculator/)
+- [Exercise calories](https://www.calcuportal.com/calculators/calorie-burn-met-calculator/): Based on activity, weight and duration.
+- [Daily water intake](https://www.calcuportal.com/calculators/water-intake-calculator/)
+- [Body fat percentage](https://www.calcuportal.com/calculators/body-fat-calculator/): Tape measurement method.
+- [Ideal weight estimates](https://www.calcuportal.com/calculators/ideal-weight-calculator/): Compare formula-based ranges.
+- [Pregnancy due date and gestational age](https://www.calcuportal.com/calculators/pregnancy-calculator/)
+- [Running pace, distance and finish time](https://www.calcuportal.com/calculators/pace-calculator/)
+- [Dietary points](https://www.calcuportal.com/calculators/weight-watchers-points/): Based on calories, fat and fibre.
+
+## Random generators
+
+- [Random integers in a chosen range](https://www.calcuportal.com/calculators/random-number-generator/)
+- [Dice roller](https://www.calcuportal.com/calculators/games-dice-roller/): Multiple dice types, totals and roll history.
+- [Bingo caller](https://www.calcuportal.com/calculators/games-bingo-number-generator/): Numbers from 1 to 75 and draw history.
+- [Random lottery numbers](https://www.calcuportal.com/calculators/games-lottery-number-generator/)
+- [Password generator](https://www.calcuportal.com/calculators/password-generator/)
+
+## Games, astrology and numerology
+
+- [Love calculator by name](https://www.calcuportal.com/calculators/love-calculator-by-name/): A name-matching game.
+- [FLAMES game](https://www.calcuportal.com/calculators/flames-calculator/): Play with two names.
+- [Zodiac sign by birth date](https://www.calcuportal.com/calculators/zodiac-sign-calculator/)
+- [Rasi and Nakshatra](https://www.calcuportal.com/calculators/rasi-nakshatra-calculator/): Estimated Vedic moon sign and birth star.
+- [Life path number](https://www.calcuportal.com/calculators/life-path-number-calculator/): Numerology based on date of birth.
 
 ## Optional
 
-- [Privacy Policy](https://www.calcuportal.com/privacy-policy/): How user data is handled
-- [Disclaimer](https://www.calcuportal.com/disclaimer/): Educational-use-only notice for all calculations
-- [Terms & Conditions](https://www.calcuportal.com/terms-conditions): Site usage terms
-- [Advertise](https://www.calcuportal.com/advertise/): Advertising opportunities on CalcuPortal
+- [About CalcuPortal](https://www.calcuportal.com/about/): Site purpose and scope.
+- [Contact CalcuPortal](https://www.calcuportal.com/contact/): Send corrections, questions or topic suggestions.
+- [Privacy policy](https://www.calcuportal.com/privacy-policy/): Calculator inputs, cookies and analytics.
+- [Terms and conditions](https://www.calcuportal.com/terms-conditions/): Site use and content reuse.
+- [Disclaimer](https://www.calcuportal.com/disclaimer/): Limitations of the tools and guides.
+- [Advertise with CalcuPortal](https://www.calcuportal.com/advertise/): Advertising and partnerships.
