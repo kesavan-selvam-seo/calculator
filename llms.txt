@@ -1,6 +1,6 @@
 # CalcuPortal
 
-> CalcuPortal offers free calculators, unit converters, school study materials and exam preparation tools. Students can browse NCERT Solutions by class, print worksheets, practise English, compare concepts and prepare for JEE or NEET. The blog covers education, cricket, general knowledge, travel and everyday calculations.
+> CalcuPortal offers free calculators, unit converters, school study materials and exam preparation tools. Browse NCERT Solutions by class, printable worksheets, English lessons, riddles and Difference Between comparisons. JEE and NEET tools support exam preparation. The blog covers education, cricket, general knowledge, travel and everyday calculations.
 
 Choose the relevant class, subject or exam year before using a study guide. Rank and college predictors estimate possible outcomes from past results. Check current dates, eligibility and admissions decisions with the exam or counselling authority. Financial and health calculators provide estimates for educational use.
 
@@ -22,6 +22,25 @@ Choose the relevant class, subject or exam year before using a study guide. Rank
 - [Class 1 worksheets](https://www.calcuportal.com/worksheets/class-1/): Reading and problem-solving practice.
 - [Class 5 worksheets](https://www.calcuportal.com/worksheets/class-5/): Large numbers, grammar and environmental studies.
 
+### NCERT class and subject guides
+- [NCERT Solutions Class 11](https://www.calcuportal.com/ncert-solutions/class-11/): Browse subject and chapter solutions for Class 11.
+- [Class 10 mathematics](https://www.calcuportal.com/ncert-solutions/class-10/mathematics/): Browse mathematics chapter solutions.
+- [Class 12 physics](https://www.calcuportal.com/ncert-solutions/class-12/physics/): Find physics chapter guides and solutions.
+- [Class 12 chemistry](https://www.calcuportal.com/ncert-solutions/class-12/chemistry/): Find chemistry chapter guides and solutions.
+
+### Worksheet topics
+- [Nursery worksheets](https://www.calcuportal.com/worksheets/nursery/): Early learning practice for nursery children.
+- [LKG worksheets](https://www.calcuportal.com/worksheets/lkg/): Practice activities for LKG learners.
+- [UKG worksheets](https://www.calcuportal.com/worksheets/ukg/): Practice activities for UKG learners.
+- [Class 2 worksheets](https://www.calcuportal.com/worksheets/class-2/): Browse practice by topic for Class 2.
+- [Class 3 worksheets](https://www.calcuportal.com/worksheets/class-3/): Browse practice by topic for Class 3.
+- [Class 4 worksheets](https://www.calcuportal.com/worksheets/class-4/): Browse practice by topic for Class 4.
+- [Alphabet tracing](https://www.calcuportal.com/worksheets/alphabet-tracing/): Letter formation and tracing practice.
+- [Addition worksheets](https://www.calcuportal.com/worksheets/addition/): Practice adding numbers.
+- [Reading comprehension worksheets](https://www.calcuportal.com/worksheets/reading-comprehension/): Read passages and answer questions.
+- [Phonics worksheets](https://www.calcuportal.com/worksheets/phonics/): Practice letter sounds.
+- [Place value worksheets](https://www.calcuportal.com/worksheets/place-value/): Practice the value of digits in numbers.
+
 ## English, full forms and riddles
 
 - [English lessons](https://www.calcuportal.com/english/): Browse grammar, vocabulary, spelling, literature, writing and spoken English.
@@ -35,16 +54,49 @@ Choose the relevant class, subject or exam year before using a study guide. Rank
 - [Maths riddles](https://www.calcuportal.com/riddles/maths-riddles/): Number patterns, fractions and logic puzzles.
 - [Hindi riddles](https://www.calcuportal.com/riddles/riddles-in-hindi/): हिंदी पहेलियाँ उत्तर सहित।
 
+### English lessons and practice
+- [Parts of speech](https://www.calcuportal.com/english/parts-of-speech/): Review the roles of words in sentences.
+- [Tenses](https://www.calcuportal.com/english/tenses/): Study verb tense forms and uses.
+- [Active and passive voice](https://www.calcuportal.com/english/active-and-passive-voice/): Compare sentence forms and usage.
+- [Active and passive voice exercises](https://www.calcuportal.com/english/active-and-passive-voice-exercises/): Practise changing sentence voice.
+- [Advice vs advise](https://www.calcuportal.com/english/difference-between-advice-and-advise/): Compare noun and verb usage with examples.
+
+### Riddles by difficulty and language
+- [Easy riddles](https://www.calcuportal.com/riddles/easy-riddles/): Start with simpler puzzles.
+- [Tricky riddles](https://www.calcuportal.com/riddles/tricky-riddles/): Solve puzzles that need careful reading.
+- [Hard riddles](https://www.calcuportal.com/riddles/hard-riddles/): Try more challenging puzzles.
+- [English riddles](https://www.calcuportal.com/riddles/riddles-in-english/): Practise English with wordplay and answers.
+
 ## Difference Between
 
-- [Difference Between topics](https://www.calcuportal.com/difference-between/): Compare concepts using tables, examples and short quizzes.
-- [Biology comparisons](https://www.calcuportal.com/difference-between/biology/): Cells, DNA and RNA, reproduction and transport.
+- [Difference Between topics](https://www.calcuportal.com/difference-between/): Browse subject hubs and 200 concept comparisons with tables, examples and short quizzes.
+- [Biology comparisons](https://www.calcuportal.com/difference-between/biology/): Cells, DNA and RNA, reproduction, nutrition and transport.
 - [Physics comparisons](https://www.calcuportal.com/difference-between/physics/): Speed and velocity, mass and weight, AC and DC.
 - [Computer science comparisons](https://www.calcuportal.com/difference-between/computer-science/): RAM and ROM, hardware and software, compilers and interpreters.
 - [Geography and social science comparisons](https://www.calcuportal.com/difference-between/social-science/): Weather and climate, Lok Sabha and Rajya Sabha.
 - [Chemistry comparisons](https://www.calcuportal.com/difference-between/chemistry/): Physical and chemical changes, acids and bases, atoms and molecules.
 - [Economics and commerce comparisons](https://www.calcuportal.com/difference-between/commerce/): Microeconomics and macroeconomics, GDP and GNP, sales and marketing.
 - [Maths and statistics comparisons](https://www.calcuportal.com/difference-between/maths/): Percentage and percentile, correlation and regression, permutations and combinations.
+
+### Difference Between examples
+- [RAM vs ROM](https://www.calcuportal.com/difference-between/ram-and-rom/): Compare computer memory types.
+- [Mass vs weight](https://www.calcuportal.com/difference-between/mass-and-weight/): Compare physical quantities and units.
+- [Acid vs base](https://www.calcuportal.com/difference-between/acid-and-base/): Compare chemical properties.
+- [Percentage vs percentile](https://www.calcuportal.com/difference-between/percentage-and-percentile/): Distinguish proportions from positions in a distribution.
+- [Correlation vs regression](https://www.calcuportal.com/difference-between/correlation-and-regression/): Compare statistical relationships and modelling.
+- [Permutation vs combination](https://www.calcuportal.com/difference-between/permutation-and-combination/): Compare counting methods where order matters or does not.
+
+### More Difference Between guides
+
+- [Nucleus vs Nucleolus](https://www.calcuportal.com/difference-between/nucleus-and-nucleolus/): The nucleus houses most of a eukaryotic cell’s DNA. The nucleolus is a region within the nucleus where ribosomal RNA is made and ribosomal subunits are assembled.
+- [Speed vs Acceleration](https://www.calcuportal.com/difference-between/speed-and-acceleration/): Speed measures how fast distance is covered. Acceleration measures the rate of change of velocity, including changes in direction.
+- [Ionic Bond vs Covalent Bond](https://www.calcuportal.com/difference-between/ionic-bond-and-covalent-bond/): An ionic bond is the electrostatic attraction between oppositely charged ions. A covalent bond involves a shared pair or pairs of electrons.
+- [Array vs Linked List](https://www.calcuportal.com/difference-between/array-and-linked-list/): An array stores elements in indexed positions in a contiguous representation. A linked list connects nodes through references or pointers.
+- [TCP vs UDP](https://www.calcuportal.com/difference-between/tcp-and-udp/): TCP provides a reliable ordered byte stream. UDP sends datagrams without built-in guarantees of delivery or ordering.
+- [Federal Government vs Unitary Government](https://www.calcuportal.com/difference-between/federal-government-and-unitary-government/): A federal system divides governing authority between national and regional governments. A unitary system concentrates ultimate legal authority at the centre.
+- [Soil Erosion vs Landslide](https://www.calcuportal.com/difference-between/soil-erosion-and-landslide/): Soil erosion removes and transports soil particles by water, wind or other agents. A landslide is the downslope movement of a mass of rock, soil or debris.
+- [Mean vs Median](https://www.calcuportal.com/difference-between/mean-and-median/): The arithmetic mean is the sum of values divided by their count. The median is the middle value of an ordered dataset.
+- [Surface Area vs Volume](https://www.calcuportal.com/difference-between/surface-area-and-volume/): Surface area measures the total area of a three-dimensional object’s outer surfaces. Volume measures the space enclosed by the object.
 
 ## JEE Main and JEE Advanced
 
@@ -54,6 +106,16 @@ Choose the relevant class, subject or exam year before using a study guide. Rank
 - [JEE Main previous papers](https://www.calcuportal.com/jee-main/previous-year-question-papers/): Question paper PDFs by shift and answer key sources.
 - [JEE Main questions by chapter](https://www.calcuportal.com/jee-main/chapter-wise-pyqs/): Past exam questions with worked explanations.
 - [JEE Main marks vs percentile](https://www.calcuportal.com/jee-main/marks-vs-percentile/): How raw scores relate to percentiles across shifts.
+
+### Explore JEE Main preparation
+- [JEE Main exam dates](https://www.calcuportal.com/jee-main/exam-date/): Check the exam date guide.
+- [JEE Main eligibility](https://www.calcuportal.com/jee-main/eligibility-criteria/): Review eligibility criteria and confirm with the exam authority.
+- [JEE Main exam pattern](https://www.calcuportal.com/jee-main/exam-pattern/): Review the paper structure and marking scheme.
+- [JEE Main admit card](https://www.calcuportal.com/jee-main/admit-card/): Read the admit card download guide.
+- [JEE Main result](https://www.calcuportal.com/jee-main/result/): Find result and scorecard guidance.
+- [30-day study plan](https://www.calcuportal.com/jee-main/30-days-study-plan/): Plan a month of revision.
+- [60-day study plan](https://www.calcuportal.com/jee-main/60-days-study-plan/): Plan a longer revision schedule.
+- [JEE Main important formulas](https://www.calcuportal.com/jee-main/important-formulas/): Review formulas across subjects.
 
 ## JEE and NEET exam tools
 
@@ -97,6 +159,15 @@ Choose the relevant class, subject or exam year before using a study guide. Rank
 - [Business and career guides](https://www.calcuportal.com/blog/business-career/): Percentage changes, pricing and margins.
 - [Technology guides](https://www.calcuportal.com/blog/technology/): Device specifications and buying guides.
 - [Lifestyle and hobbies](https://www.calcuportal.com/blog/lifestyle/): Category overview for everyday planning and leisure.
+
+### IPL and cricket guides
+- [IPL winners by season](https://www.calcuportal.com/blog/sports/ipl-winners-list/): Browse the season-wise winners list.
+- [IPL teams](https://www.calcuportal.com/blog/sports/ipl-teams-list/): Explore team information.
+- [IPL history](https://www.calcuportal.com/blog/sports/ipl-history/): Read about the tournament's history.
+- [IPL Orange Cap winners](https://www.calcuportal.com/blog/sports/ipl-orange-cap-winners/): Find leading run scorers by season.
+- [IPL Purple Cap winners](https://www.calcuportal.com/blog/sports/ipl-purple-cap-winners/): Find leading wicket takers by season.
+- [IPL points and playoffs](https://www.calcuportal.com/blog/sports/ipl-points-system-playoffs/): Understand points and playoff qualification.
+- [How to calculate net run rate](https://www.calcuportal.com/blog/sports/how-to-calculate-net-run-rate/): Learn the cricket NRR calculation.
 
 ## Number and unit conversions
 
@@ -197,6 +268,19 @@ Choose the relevant class, subject or exam year before using a study guide. Rank
 - [Zodiac sign by birth date](https://www.calcuportal.com/calculators/zodiac-sign-calculator/)
 - [Rasi and Nakshatra](https://www.calcuportal.com/calculators/rasi-nakshatra-calculator/): Estimated Vedic moon sign and birth star.
 - [Life path number](https://www.calcuportal.com/calculators/life-path-number-calculator/): Numerology based on date of birth.
+
+## Sitemap resources
+
+- [blog XML sitemap](https://www.calcuportal.com/blog/sitemap.xml): Canonical URLs for this section.
+- [calculators XML sitemap](https://www.calcuportal.com/calculators/sitemap.xml): Canonical URLs for this section.
+- [difference-between XML sitemap](https://www.calcuportal.com/difference-between/sitemap.xml): Canonical URLs for this section.
+- [english XML sitemap](https://www.calcuportal.com/english/sitemap.xml): Canonical URLs for this section.
+- [exam-tools XML sitemap](https://www.calcuportal.com/exam-tools/sitemap.xml): Canonical URLs for this section.
+- [full-forms XML sitemap](https://www.calcuportal.com/full-forms/sitemap.xml): Canonical URLs for this section.
+- [jee-main XML sitemap](https://www.calcuportal.com/jee-main/sitemap.xml): Canonical URLs for this section.
+- [ncert-solutions XML sitemap](https://www.calcuportal.com/ncert-solutions/sitemap.xml): Canonical URLs for this section.
+- [riddles XML sitemap](https://www.calcuportal.com/riddles/sitemap.xml): Canonical URLs for this section.
+- [worksheets XML sitemap](https://www.calcuportal.com/worksheets/sitemap.xml): Canonical URLs for this section.
 
 ## Optional
 
