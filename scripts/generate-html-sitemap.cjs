@@ -21,7 +21,7 @@ for(const section of english.matchAll(/<section[^>]*\bdata-eh-category\b[^>]*>([
   for(const m of section[1].matchAll(/<a href="(\/english\/[^"]+)">([^<]+)/g))
     lessons.set(m[1],{topic:decode(groupName),title:decode(m[2])});
 }
-const comparisonHubs={"biology":"Biology","physics":"Physics","computer-science":"Computer Science","social-science":"Geography & Social Science","chemistry":"Chemistry","commerce":"Economics & Commerce"};
+const comparisonHubs={"biology":"Biology","physics":"Physics","computer-science":"Computer Science","social-science":"Geography & Social Science","chemistry":"Chemistry","commerce":"Economics & Commerce","maths":"Maths & Statistics"};
 const comparisonLessons=new Map();
 for(const section of comparisons.matchAll(/<section[^>]*data-db-cluster="([^"]+)"[^>]*>([\s\S]*?)<\/section>/gi)){
  for(const m of section[2].matchAll(/<a class="db-topic"[^>]+href="(\/difference-between\/[^"]+)"[^>]*>[\s\S]*?<b>([^<]+)<\/b>/g))
