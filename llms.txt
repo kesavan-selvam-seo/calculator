@@ -69,7 +69,7 @@ Choose the relevant class, subject or exam year before using a study guide. Rank
 
 ## Difference Between
 
-- [Difference Between topics](https://www.calcuportal.com/difference-between/): Browse subject hubs and 200 concept comparisons with tables, examples and short quizzes.
+- [Difference Between topics](https://www.calcuportal.com/difference-between/): Browse subject hubs and 300 concept comparisons with tables, examples and short quizzes.
 - [Biology comparisons](https://www.calcuportal.com/difference-between/biology/): Cells, DNA and RNA, reproduction, nutrition and transport.
 - [Physics comparisons](https://www.calcuportal.com/difference-between/physics/): Speed and velocity, mass and weight, AC and DC.
 - [Computer science comparisons](https://www.calcuportal.com/difference-between/computer-science/): RAM and ROM, hardware and software, compilers and interpreters.
@@ -97,6 +97,18 @@ Choose the relevant class, subject or exam year before using a study guide. Rank
 - [Soil Erosion vs Landslide](https://www.calcuportal.com/difference-between/soil-erosion-and-landslide/): Soil erosion removes and transports soil particles by water, wind or other agents. A landslide is the downslope movement of a mass of rock, soil or debris.
 - [Mean vs Median](https://www.calcuportal.com/difference-between/mean-and-median/): The arithmetic mean is the sum of values divided by their count. The median is the middle value of an ordered dataset.
 - [Surface Area vs Volume](https://www.calcuportal.com/difference-between/surface-area-and-volume/): Surface area measures the total area of a three-dimensional object’s outer surfaces. Volume measures the space enclosed by the object.
+
+### Batch 3 comparisons
+
+- [Antigen vs Antibody](https://www.calcuportal.com/difference-between/antigen-and-antibody/): An antigen is a substance or molecular feature recognised by the immune system. An antibody is a protein that binds a particular antigenic site.
+- [Ammeter vs Voltmeter](https://www.calcuportal.com/difference-between/ammeter-and-voltmeter/): An ammeter measures current through a circuit element. A voltmeter measures the potential difference across two points.
+- [Artificial intelligence vs Machine learning](https://www.calcuportal.com/difference-between/artificial-intelligence-and-machine-learning/): Artificial intelligence is the broader field of systems performing tasks associated with intelligence. Machine learning is a set of methods that learn patterns from data.
+- [Quality assurance vs Quality control](https://www.calcuportal.com/difference-between/quality-assurance-and-quality-control/): Quality assurance focuses on processes that prevent defects. Quality control examines outputs to detect defects.
+- [Western Ghats vs Eastern Ghats](https://www.calcuportal.com/difference-between/western-ghats-and-eastern-ghats/): The Western Ghats run along the western edge of peninsular India. The Eastern Ghats are a discontinuous range along its eastern side.
+- [Marketing vs Selling](https://www.calcuportal.com/difference-between/marketing-and-selling/): Marketing identifies and serves customer needs through research, positioning and promotion. Selling converts interest into purchases.
+- [Rhombus vs Square](https://www.calcuportal.com/difference-between/rhombus-and-square/): A rhombus has four equal sides. A square is a rhombus with four right angles as well.
+- [Then vs Than](https://www.calcuportal.com/difference-between/then-and-than/): Then usually refers to time or sequence. Than introduces a comparison.
+- [Metaphor vs Personification](https://www.calcuportal.com/difference-between/metaphor-and-personification/): A metaphor describes one thing in terms of another. Personification attributes human qualities to nonhuman things or abstract ideas.
 
 ## JEE Main and JEE Advanced
 
