@@ -69,7 +69,7 @@ Choose the relevant class, subject or exam year before using a study guide. Rank
 
 ## Difference Between
 
-- [Difference Between topics](https://www.calcuportal.com/difference-between/): Browse subject hubs and 300 concept comparisons with tables, examples and short quizzes.
+- [Difference Between topics](https://www.calcuportal.com/difference-between/): Browse subject hubs and 400 concept comparisons with tables, examples and short quizzes.
 - [Biology comparisons](https://www.calcuportal.com/difference-between/biology/): Cells, DNA and RNA, reproduction, nutrition and transport.
 - [Physics comparisons](https://www.calcuportal.com/difference-between/physics/): Speed and velocity, mass and weight, AC and DC.
 - [Computer science comparisons](https://www.calcuportal.com/difference-between/computer-science/): RAM and ROM, hardware and software, compilers and interpreters.
@@ -109,6 +109,17 @@ Choose the relevant class, subject or exam year before using a study guide. Rank
 - [Rhombus vs Square](https://www.calcuportal.com/difference-between/rhombus-and-square/): A rhombus has four equal sides. A square is a rhombus with four right angles as well.
 - [Then vs Than](https://www.calcuportal.com/difference-between/then-and-than/): Then usually refers to time or sequence. Than introduces a comparison.
 - [Metaphor vs Personification](https://www.calcuportal.com/difference-between/metaphor-and-personification/): A metaphor describes one thing in terms of another. Personification attributes human qualities to nonhuman things or abstract ideas.
+
+### Batch 4 comparisons
+
+- [Growth vs Development](https://www.calcuportal.com/difference-between/growth-and-development/): Growth increases size or cell number. Development includes changes in structure and function as an organism matures.
+- [Echo vs Reverberation](https://www.calcuportal.com/difference-between/echo-and-reverberation/): An echo is a distinct repeat of a sound. Reverberation is the lingering sound made when many reflections overlap.
+- [Git vs GitHub](https://www.calcuportal.com/difference-between/git-and-github/): Git records versions of files and lets you work locally. GitHub hosts Git repositories online and adds tools for reviews, issues and collaboration.
+- [Land Breeze vs Sea Breeze](https://www.calcuportal.com/difference-between/land-breeze-and-sea-breeze/): A land breeze blows from land towards water, usually at night. A sea breeze moves inland from water, commonly during the day.
+- [Baking Soda vs Baking Powder](https://www.calcuportal.com/difference-between/baking-soda-and-baking-powder/): Baking soda is sodium bicarbonate. Baking powder combines bicarbonate with dry acid ingredients so it can release carbon dioxide when moistened.
+- [Journal vs Ledger](https://www.calcuportal.com/difference-between/journal-and-ledger/): A journal records transactions in date order. A ledger collects their effects under separate accounts, making it easier to calculate each balance.
+- [Prism vs Pyramid](https://www.calcuportal.com/difference-between/prism-and-pyramid/): A prism has two congruent, parallel bases. A pyramid has one base and triangular sides that meet at an apex.
+- [CV vs Resume](https://www.calcuportal.com/difference-between/cv-and-resume/): An academic CV records a detailed history of qualifications and research. A resume highlights relevant skills and achievements for a particular job.
 
 ## JEE Main and JEE Advanced
 
