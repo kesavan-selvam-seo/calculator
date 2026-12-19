@@ -69,7 +69,7 @@ Choose the relevant class, subject or exam year before using a study guide. Rank
 
 ## Difference Between
 
-- [Difference Between topics](https://www.calcuportal.com/difference-between/): Browse subject hubs and 700 concept comparisons with tables, examples and short quizzes.
+- [Difference Between topics](https://www.calcuportal.com/difference-between/): Browse subject hubs and 800 concept comparisons with tables, examples and short quizzes.
 - [Biology comparisons](https://www.calcuportal.com/difference-between/biology/): Cells, DNA and RNA, reproduction, nutrition and transport.
 - [Physics comparisons](https://www.calcuportal.com/difference-between/physics/): Speed and velocity, mass and weight, AC and DC.
 - [Computer science comparisons](https://www.calcuportal.com/difference-between/computer-science/): RAM and ROM, hardware and software, compilers and interpreters.
@@ -153,6 +153,17 @@ Choose the relevant class, subject or exam year before using a study guide. Rank
 - [Fresnel diffraction vs Fraunhofer diffraction](https://www.calcuportal.com/difference-between/fresnel-diffraction-and-fraunhofer-diffraction/): Fresnel diffraction and Fraunhofer diffraction compared by geometry and wavefront. Explore the key differences, a worked example and practice questions.
 - [NumPy vs pandas](https://www.calcuportal.com/difference-between/numpy-and-pandas/): NumPy and pandas compared by main structure and strength. Explore the key differences, a worked example and practice questions.
 - [Noun vs Pronoun](https://www.calcuportal.com/difference-between/noun-and-pronoun/): Noun and Pronoun compared by role and example. Explore the key differences, a worked example and practice questions.
+
+### Batch 8 comparisons
+
+- [Autotrophs vs Heterotrophs](https://www.calcuportal.com/difference-between/autotrophs-and-heterotrophs/): Autotrophs and Heterotrophs compared by carbon source and nutrition. Explore the key differences, a worked example and practice questions.
+- [Metal vs Nonmetal](https://www.calcuportal.com/difference-between/metal-and-nonmetal/): Metal and Nonmetal compared by conductivity and appearance. Explore the key differences, a worked example and practice questions.
+- [Cost vs Price](https://www.calcuportal.com/difference-between/cost-and-price/): Cost and Price compared by meaning and perspective. Explore the key differences, a worked example and practice questions.
+- [Direct proportion vs Inverse proportion](https://www.calcuportal.com/difference-between/direct-proportion-and-inverse-proportion/): Direct proportion and Inverse proportion compared by relationship and formula. Explore the key differences, a worked example and practice questions.
+- [State vs Union territory](https://www.calcuportal.com/difference-between/state-and-union-territory/): State and Union territory compared by status and government. Explore the key differences, a worked example and practice questions.
+- [Uniform acceleration vs Nonuniform acceleration](https://www.calcuportal.com/difference-between/uniform-acceleration-and-nonuniform-acceleration/): Uniform acceleration and Nonuniform acceleration compared by meaning and graph. Explore the key differences, a worked example and practice questions.
+- [Inkjet printer vs Laser printer](https://www.calcuportal.com/difference-between/inkjet-printer-and-laser-printer/): Inkjet printer and Laser printer compared by method and consumable. Explore the key differences, a worked example and practice questions.
+- [Poem vs Prose](https://www.calcuportal.com/difference-between/poem-and-prose/): Poem and Prose compared by form and rhythm. Explore the key differences, a worked example and practice questions.
 
 ## JEE Main and JEE Advanced
 
