@@ -69,7 +69,7 @@ Choose the relevant class, subject or exam year before using a study guide. Rank
 
 ## Difference Between
 
-- [Difference Between topics](https://www.calcuportal.com/difference-between/): Browse subject hubs and 600 concept comparisons with tables, examples and short quizzes.
+- [Difference Between topics](https://www.calcuportal.com/difference-between/): Browse subject hubs and 700 concept comparisons with tables, examples and short quizzes.
 - [Biology comparisons](https://www.calcuportal.com/difference-between/biology/): Cells, DNA and RNA, reproduction, nutrition and transport.
 - [Physics comparisons](https://www.calcuportal.com/difference-between/physics/): Speed and velocity, mass and weight, AC and DC.
 - [Computer science comparisons](https://www.calcuportal.com/difference-between/computer-science/): RAM and ROM, hardware and software, compilers and interpreters.
@@ -142,6 +142,17 @@ Choose the relevant class, subject or exam year before using a study guide. Rank
 - [Brought vs Bought](https://www.calcuportal.com/difference-between/brought-and-bought/): Brought and Bought compared by verb and meaning. Explore the key differences, a worked example and practice questions.
 - [EMF vs Terminal voltage](https://www.calcuportal.com/difference-between/emf-and-terminal-voltage/): EMF and Terminal voltage compared by meaning and open circuit. Explore the key differences, a worked example and practice questions.
 - [Python append vs Python extend](https://www.calcuportal.com/difference-between/python-append-and-python-extend/): Python append and Python extend compared by effect and example input. Explore the key differences, a worked example and practice questions.
+
+### Batch 7 comparisons
+
+- [Archaea vs Bacteria](https://www.calcuportal.com/difference-between/archaea-and-bacteria/): Archaea and Bacteria compared by cell type and membrane lipids. Explore the key differences, a worked example and practice questions.
+- [Docker vs Kubernetes](https://www.calcuportal.com/difference-between/docker-and-kubernetes/): Docker and Kubernetes compared by purpose and scope. Explore the key differences, a worked example and practice questions.
+- [Depreciation vs Amortization](https://www.calcuportal.com/difference-between/depreciation-and-amortization/): Depreciation and Amortization compared by asset and method. Explore the key differences, a worked example and practice questions.
+- [Population vs Sample](https://www.calcuportal.com/difference-between/population-and-sample/): Population and Sample compared by scope and example. Explore the key differences, a worked example and practice questions.
+- [Gram Sabha vs Gram Panchayat](https://www.calcuportal.com/difference-between/gram-sabha-and-gram-panchayat/): Gram Sabha and Gram Panchayat compared by membership and role. Explore the key differences, a worked example and practice questions.
+- [Fresnel diffraction vs Fraunhofer diffraction](https://www.calcuportal.com/difference-between/fresnel-diffraction-and-fraunhofer-diffraction/): Fresnel diffraction and Fraunhofer diffraction compared by geometry and wavefront. Explore the key differences, a worked example and practice questions.
+- [NumPy vs pandas](https://www.calcuportal.com/difference-between/numpy-and-pandas/): NumPy and pandas compared by main structure and strength. Explore the key differences, a worked example and practice questions.
+- [Noun vs Pronoun](https://www.calcuportal.com/difference-between/noun-and-pronoun/): Noun and Pronoun compared by role and example. Explore the key differences, a worked example and practice questions.
 
 ## JEE Main and JEE Advanced
 
