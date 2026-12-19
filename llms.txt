@@ -69,7 +69,7 @@ Choose the relevant class, subject or exam year before using a study guide. Rank
 
 ## Difference Between
 
-- [Difference Between topics](https://www.calcuportal.com/difference-between/): Browse subject hubs and 400 concept comparisons with tables, examples and short quizzes.
+- [Difference Between topics](https://www.calcuportal.com/difference-between/): Browse subject hubs and 500 concept comparisons with tables, examples and short quizzes.
 - [Biology comparisons](https://www.calcuportal.com/difference-between/biology/): Cells, DNA and RNA, reproduction, nutrition and transport.
 - [Physics comparisons](https://www.calcuportal.com/difference-between/physics/): Speed and velocity, mass and weight, AC and DC.
 - [Computer science comparisons](https://www.calcuportal.com/difference-between/computer-science/): RAM and ROM, hardware and software, compilers and interpreters.
@@ -120,6 +120,17 @@ Choose the relevant class, subject or exam year before using a study guide. Rank
 - [Journal vs Ledger](https://www.calcuportal.com/difference-between/journal-and-ledger/): A journal records transactions in date order. A ledger collects their effects under separate accounts, making it easier to calculate each balance.
 - [Prism vs Pyramid](https://www.calcuportal.com/difference-between/prism-and-pyramid/): A prism has two congruent, parallel bases. A pyramid has one base and triangular sides that meet at an apex.
 - [CV vs Resume](https://www.calcuportal.com/difference-between/cv-and-resume/): An academic CV records a detailed history of qualifications and research. A resume highlights relevant skills and achievements for a particular job.
+
+### Batch 5 comparisons
+
+- [Yogurt vs Curd](https://www.calcuportal.com/difference-between/yogurt-and-curd/): In India, curd usually means dahi. Both products are fermented milk, but standard yogurt uses a specific pair of cultures while dahi allows a wider range.
+- [Microwave Oven vs Conventional Oven](https://www.calcuportal.com/difference-between/microwave-and-oven/): A microwave oven heats food using electromagnetic waves absorbed by the food. A conventional oven heats through hot air, radiant heat and contact with a hot tray.
+- [VLOOKUP vs XLOOKUP](https://www.calcuportal.com/difference-between/vlookup-and-xlookup/): VLOOKUP searches the first column of a table and returns a column by number. XLOOKUP uses separate lookup and return ranges and defaults to exact matching.
+- [Fog vs Mist](https://www.calcuportal.com/difference-between/fog-and-mist/): Fog and mist consist of tiny suspended water droplets near the ground. In a common weather convention, fog reduces visibility below 1 km and mist is less dense.
+- [Galvanic Cell vs Electrolytic Cell](https://www.calcuportal.com/difference-between/galvanic-cell-and-electrolytic-cell/): A galvanic cell converts a spontaneous chemical reaction into electrical energy. An electrolytic cell uses electrical energy to drive a non-spontaneous reaction.
+- [Gross Profit vs Net Profit](https://www.calcuportal.com/difference-between/gross-profit-and-net-profit/): Gross profit is net sales less the cost of goods sold. Net profit includes the effects of other expenses, income, interest and applicable taxes.
+- [SGPA vs CGPA](https://www.calcuportal.com/difference-between/sgpa-and-cgpa/): SGPA summarises performance in one semester. CGPA combines results across semesters, usually weighting the grade points by the credits earned or counted.
+- [In vs Into](https://www.calcuportal.com/difference-between/in-and-into/): In usually describes a position inside something. Into often describes movement from outside to inside or a change from one state to another.
 
 ## JEE Main and JEE Advanced
 
