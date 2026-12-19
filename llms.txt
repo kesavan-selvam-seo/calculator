@@ -69,7 +69,7 @@ Choose the relevant class, subject or exam year before using a study guide. Rank
 
 ## Difference Between
 
-- [Difference Between topics](https://www.calcuportal.com/difference-between/): Browse subject hubs and 800 concept comparisons with tables, examples and short quizzes.
+- [Difference Between topics](https://www.calcuportal.com/difference-between/): Browse subject hubs and 900 concept comparisons with tables, examples and short quizzes.
 - [Biology comparisons](https://www.calcuportal.com/difference-between/biology/): Cells, DNA and RNA, reproduction, nutrition and transport.
 - [Physics comparisons](https://www.calcuportal.com/difference-between/physics/): Speed and velocity, mass and weight, AC and DC.
 - [Computer science comparisons](https://www.calcuportal.com/difference-between/computer-science/): RAM and ROM, hardware and software, compilers and interpreters.
@@ -164,6 +164,17 @@ Choose the relevant class, subject or exam year before using a study guide. Rank
 - [Uniform acceleration vs Nonuniform acceleration](https://www.calcuportal.com/difference-between/uniform-acceleration-and-nonuniform-acceleration/): Uniform acceleration and Nonuniform acceleration compared by meaning and graph. Explore the key differences, a worked example and practice questions.
 - [Inkjet printer vs Laser printer](https://www.calcuportal.com/difference-between/inkjet-printer-and-laser-printer/): Inkjet printer and Laser printer compared by method and consumable. Explore the key differences, a worked example and practice questions.
 - [Poem vs Prose](https://www.calcuportal.com/difference-between/poem-and-prose/): Poem and Prose compared by form and rhythm. Explore the key differences, a worked example and practice questions.
+
+### Batch 9 comparisons
+
+- [Cold-blooded animals vs Warm-blooded animals](https://www.calcuportal.com/difference-between/cold-blooded-animals-and-warm-blooded-animals/): Cold-blooded animals and Warm-blooded animals compared by temperature and heat source. Explore the key differences, a worked example and practice questions.
+- [Ionic compound vs Covalent compound](https://www.calcuportal.com/difference-between/ionic-compound-and-covalent-compound/): Ionic compound and Covalent compound compared by bonding and structure. Explore the key differences, a worked example and practice questions.
+- [Production vs Productivity](https://www.calcuportal.com/difference-between/production-and-productivity/): Production and Productivity compared by meaning and measurement. Explore the key differences, a worked example and practice questions.
+- [Relation vs Function](https://www.calcuportal.com/difference-between/relation-and-function/): Relation and Function compared by definition and outputs. Explore the key differences, a worked example and practice questions.
+- [Fundamental Rights vs Fundamental Duties](https://www.calcuportal.com/difference-between/fundamental-rights-and-fundamental-duties/): Fundamental Rights and Fundamental Duties compared by location and purpose. Explore the key differences, a worked example and practice questions.
+- [Drift current vs Diffusion current](https://www.calcuportal.com/difference-between/drift-current-and-diffusion-current/): Drift current and Diffusion current compared by cause and dependence. Explore the key differences, a worked example and practice questions.
+- [Analog computer vs Digital computer](https://www.calcuportal.com/difference-between/analog-computer-and-digital-computer/): Analog computer and Digital computer compared by representation and example. Explore the key differences, a worked example and practice questions.
+- [Narrative essay vs Descriptive essay](https://www.calcuportal.com/difference-between/narrative-essay-and-descriptive-essay/): Narrative essay and Descriptive essay compared by focus and structure. Explore the key differences, a worked example and practice questions.
 
 ## JEE Main and JEE Advanced
 
