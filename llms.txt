@@ -69,7 +69,7 @@ Choose the relevant class, subject or exam year before using a study guide. Rank
 
 ## Difference Between
 
-- [Difference Between topics](https://www.calcuportal.com/difference-between/): Browse subject hubs and 500 concept comparisons with tables, examples and short quizzes.
+- [Difference Between topics](https://www.calcuportal.com/difference-between/): Browse subject hubs and 600 concept comparisons with tables, examples and short quizzes.
 - [Biology comparisons](https://www.calcuportal.com/difference-between/biology/): Cells, DNA and RNA, reproduction, nutrition and transport.
 - [Physics comparisons](https://www.calcuportal.com/difference-between/physics/): Speed and velocity, mass and weight, AC and DC.
 - [Computer science comparisons](https://www.calcuportal.com/difference-between/computer-science/): RAM and ROM, hardware and software, compilers and interpreters.
@@ -131,6 +131,17 @@ Choose the relevant class, subject or exam year before using a study guide. Rank
 - [Gross Profit vs Net Profit](https://www.calcuportal.com/difference-between/gross-profit-and-net-profit/): Gross profit is net sales less the cost of goods sold. Net profit includes the effects of other expenses, income, interest and applicable taxes.
 - [SGPA vs CGPA](https://www.calcuportal.com/difference-between/sgpa-and-cgpa/): SGPA summarises performance in one semester. CGPA combines results across semesters, usually weighting the grade points by the credits earned or counted.
 - [In vs Into](https://www.calcuportal.com/difference-between/in-and-into/): In usually describes a position inside something. Into often describes movement from outside to inside or a change from one state to another.
+
+### Batch 6 comparisons
+
+- [Transcription vs Translation](https://www.calcuportal.com/difference-between/transcription-and-translation/): Transcription and Translation compared by input and product. Explore the key differences, a worked example and practice questions.
+- [Partnership vs Company](https://www.calcuportal.com/difference-between/partnership-and-company/): Partnership and Company compared by structure and management. Explore the key differences, a worked example and practice questions.
+- [NEFT vs RTGS](https://www.calcuportal.com/difference-between/neft-and-rtgs/): NEFT and RTGS compared by settlement and name. Explore the key differences, a worked example and practice questions.
+- [VLOOKUP vs HLOOKUP](https://www.calcuportal.com/difference-between/vlookup-and-hlookup/): VLOOKUP and HLOOKUP compared by search direction and return. Explore the key differences, a worked example and practice questions.
+- [Null hypothesis vs Alternative hypothesis](https://www.calcuportal.com/difference-between/null-hypothesis-and-alternative-hypothesis/): Null hypothesis and Alternative hypothesis compared by role and example. Explore the key differences, a worked example and practice questions.
+- [Brought vs Bought](https://www.calcuportal.com/difference-between/brought-and-bought/): Brought and Bought compared by verb and meaning. Explore the key differences, a worked example and practice questions.
+- [EMF vs Terminal voltage](https://www.calcuportal.com/difference-between/emf-and-terminal-voltage/): EMF and Terminal voltage compared by meaning and open circuit. Explore the key differences, a worked example and practice questions.
+- [Python append vs Python extend](https://www.calcuportal.com/difference-between/python-append-and-python-extend/): Python append and Python extend compared by effect and example input. Explore the key differences, a worked example and practice questions.
 
 ## JEE Main and JEE Advanced
 
