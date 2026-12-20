@@ -69,7 +69,7 @@ Choose the relevant class, subject or exam year before using a study guide. Rank
 
 ## Difference Between
 
-- [Difference Between topics](https://www.calcuportal.com/difference-between/): Browse subject hubs and 900 concept comparisons with tables, examples and short quizzes.
+- [Difference Between topics](https://www.calcuportal.com/difference-between/): Browse subject hubs and 1000 concept comparisons with tables, examples and short quizzes.
 - [Biology comparisons](https://www.calcuportal.com/difference-between/biology/): Cells, DNA and RNA, reproduction, nutrition and transport.
 - [Physics comparisons](https://www.calcuportal.com/difference-between/physics/): Speed and velocity, mass and weight, AC and DC.
 - [Computer science comparisons](https://www.calcuportal.com/difference-between/computer-science/): RAM and ROM, hardware and software, compilers and interpreters.
@@ -175,6 +175,17 @@ Choose the relevant class, subject or exam year before using a study guide. Rank
 - [Drift current vs Diffusion current](https://www.calcuportal.com/difference-between/drift-current-and-diffusion-current/): Drift current and Diffusion current compared by cause and dependence. Explore the key differences, a worked example and practice questions.
 - [Analog computer vs Digital computer](https://www.calcuportal.com/difference-between/analog-computer-and-digital-computer/): Analog computer and Digital computer compared by representation and example. Explore the key differences, a worked example and practice questions.
 - [Narrative essay vs Descriptive essay](https://www.calcuportal.com/difference-between/narrative-essay-and-descriptive-essay/): Narrative essay and Descriptive essay compared by focus and structure. Explore the key differences, a worked example and practice questions.
+
+### Batch 10 comparisons
+
+- [Endangered species vs Extinct species](https://www.calcuportal.com/difference-between/endangered-species-and-extinct-species/): Endangered species and Extinct species compared by status and conservation. Explore the key differences, a worked example and practice questions.
+- [Solution vs Suspension](https://www.calcuportal.com/difference-between/solution-and-suspension/): Solution and Suspension compared by distribution and settling. Explore the key differences, a worked example and practice questions.
+- [Capital reserve vs Reserve capital](https://www.calcuportal.com/difference-between/capital-reserve-and-reserve-capital/): Capital reserve and Reserve capital compared by meaning and source. Explore the key differences, a worked example and practice questions.
+- [Indian number system vs International number system](https://www.calcuportal.com/difference-between/indian-number-system-and-international-number-system/): Indian number system and International number system compared by grouping and example. Explore the key differences, a worked example and practice questions.
+- [Afforestation vs Deforestation](https://www.calcuportal.com/difference-between/afforestation-and-deforestation/): Afforestation and Deforestation compared by meaning and effect. Explore the key differences, a worked example and practice questions.
+- [Periodic motion vs Oscillatory motion](https://www.calcuportal.com/difference-between/periodic-motion-and-oscillatory-motion/): Periodic motion and Oscillatory motion compared by pattern and example. Explore the key differences, a worked example and practice questions.
+- [Data analyst vs Data scientist](https://www.calcuportal.com/difference-between/data-analyst-and-data-scientist/): Data analyst and Data scientist compared by focus and methods. Explore the key differences, a worked example and practice questions.
+- [Sarcasm vs Irony](https://www.calcuportal.com/difference-between/sarcasm-and-irony/): Sarcasm and Irony compared by meaning and scope. Explore the key differences, a worked example and practice questions.
 
 ## JEE Main and JEE Advanced
 
