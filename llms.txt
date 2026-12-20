@@ -6,6 +6,8 @@ Choose the relevant class, subject or exam year before using a study guide. Rank
 
 ## Site directories
 
+- [Interactive Periodic Table](https://www.calcuportal.com/periodic-table/): Explore 118 elements and detailed guides to the first 20.
+
 - [CalcuPortal](https://www.calcuportal.com/): Search for a tool or learning topic.
 - [All calculators and converters](https://www.calcuportal.com/calculators/): Find a calculator by name or category.
 - [HTML sitemap](https://www.calcuportal.com/sitemap/): Browse individual pages by topic, class and subject.
