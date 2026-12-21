@@ -1,23 +1,47 @@
-// Page-local navigation accessibility; shared theme/navigation logic stays intact.
-document.addEventListener('DOMContentLoaded', () => {
-  const year = document.getElementById('year');
-  if (year) year.textContent = new Date().getFullYear();
-  const toggle = document.getElementById('menu-toggle');
-  const nav = document.getElementById('nav-links');
-  if (!toggle || !nav) return;
-  const syncExpanded = () => toggle.setAttribute('aria-expanded', String(nav.classList.contains('active')));
-  new MutationObserver(syncExpanded).observe(nav, { attributes: true, attributeFilter: ['class'] });
-  const closeMenu = () => {
-    nav.classList.remove('active');
-    toggle.classList.remove('active');
-    syncExpanded();
-  };
-  document.addEventListener('keydown', (event) => {
-    if (event.key === 'Escape' && nav.classList.contains('active')) {
-      closeMenu();
-      toggle.focus();
-    }
+// The policy and all section links work without JavaScript.
+(() => {
+  const year = document.querySelector('[data-cpf-year]');
+  if (year) year.textContent = String(new Date().getFullYear());
+
+  const menu = document.querySelector('.policy-toc details');
+  if (!menu) return;
+
+  const compact = window.matchMedia('(max-width: 880px)');
+  const setLayout = () => { menu.open = !compact.matches; };
+  setLayout();
+  compact.addEventListener('change', setLayout);
+  menu.addEventListener('click', event => {
+    if (compact.matches && event.target.closest('a[href^="#"]')) menu.open = false;
   });
-  nav.querySelectorAll('a').forEach(link => link.addEventListener('click', closeMenu));
-  syncExpanded();
-});
+
+  const entries = Array.from(menu.querySelectorAll('nav a'), link => ({
+    link, section: document.getElementById(link.hash.slice(1))
+  })).filter(entry => entry.section);
+  if (!entries.length) return;
+
+  let current;
+  let pending = false;
+  function highlight() {
+    pending = false;
+    if (!menu.open) return;
+    let active = entries[0];
+    for (const entry of entries) {
+      if (entry.section.getBoundingClientRect().top > 132) break;
+      active = entry;
+    }
+    if (active === current) return;
+    if (current) current.link.removeAttribute('aria-current');
+    active.link.setAttribute('aria-current', 'location');
+    current = active;
+  }
+  function requestHighlight() {
+    if (!pending && menu.open) {
+      pending = true;
+      window.requestAnimationFrame(highlight);
+    }
+  }
+  window.addEventListener('scroll', requestHighlight, { passive: true });
+  window.addEventListener('resize', requestHighlight);
+  menu.addEventListener('toggle', requestHighlight);
+  highlight();
+})();
