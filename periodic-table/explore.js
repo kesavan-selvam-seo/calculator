@@ -19,7 +19,7 @@
     document.querySelectorAll('.stage [aria-pressed=true]').forEach(el => el.setAttribute('aria-pressed','false'));
     cells[index].setAttribute('aria-pressed','true');
     rows[index].querySelector('button').setAttribute('aria-pressed','true');
-    const guide = selected <= 20 ? '<a href="/periodic-table/'+e.name.toLowerCase()+'/">Study guide</a>' : '';
+    const guide = selected <= 30 ? '<a href="/periodic-table/'+e.name.toLowerCase()+'/">Study guide</a>' : '';
     preview.innerHTML = '<div class="emblem '+e.kind+'" aria-hidden="true">'+e.number+'<b>'+e.symbol+'</b>'+e.weight+'</div>'+
       '<div class="facts"><h2>'+e.name+' ('+e.symbol+')</h2><p>Atomic number '+selected+' · '+position(e)+'</p>'+
       '<p>Atomic weight '+(e.weight==='—'?'unassigned':e.weight)+' · Shells '+e.shells.join(', ')+'</p>'+
