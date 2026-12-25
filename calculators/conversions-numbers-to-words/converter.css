@@ -182,3 +182,44 @@ html.embedded #words #credit{display:flex!important;justify-content:center}
 html.embedded #words #panel:has(#answer[hidden]){display:none}
 html.embedded #calculator:has(#answer[hidden]){display:block}
 html.embedded #words form{padding:15px;gap:14px}
+
+/* Keep output mode and case visible even with advanced settings closed. */
+#words form{gap:16px}
+#words #mode-row{display:flex;gap:8px 14px;align-items:center;flex-wrap:wrap;justify-content:space-between;border-block:1px solid var(--line);padding:5px 0}
+#words #mode-row label,#words #omit-row{display:flex;gap:7px;align-items:center;cursor:pointer;line-height:1.4;min-height:35px}
+#words #mode-row label{color:var(--sub)}
+#words #mode-row label:has(:checked){color:var(--accent)}
+#words input[type=radio]{width:17px;height:17px;flex:none;margin:0;accent-color:var(--accent);cursor:pointer}
+#words #omit-row{font-weight:500;min-height:28px}
+#words #system-row{display:block;margin:12px 0}
+#words #options>label:not(#system-row){align-items:flex-start;line-height:1.5}
+#words #options>label input{margin-top:2px}
+#words #sample-number{font-size:clamp(24px,3.1vw,36px)}
+#words #whole-choice strong{font-size:17px}
+#words #whole-choice{margin-top:14px;padding-top:12px}
+#words #hint{font-size:13px;margin:-4px 0}
+#words :is(#style,#currency,#ending,#lang,#system){padding-inline:9px 3px}
+@media(max-width:930px){
+  #words #mode-row{gap:3px 8px}
+  #words #mode-row label{font-size:13px;gap:5px}
+  #words form{gap:13px}
+}
+@media(max-width:760px){
+  #words form{gap:12px}
+  #words #mode-row{padding:2px 0}
+  #words #mode-row label{min-height:39px}
+  #words #options summary{min-height:36px}
+  #words #omit-row{font-size:13px}
+  #words :is(#style,#currency,#ending,#lang,#system){padding-inline:6px 2px}
+}
+@media(max-width:370px){
+  #words #mode-row label{font-size:12px;gap:4px}
+  #words input[type=radio]{width:15px;height:15px}
+  #words #mode-row{gap:3px}
+  #words form{gap:10px}
+}
+@media(max-width:334px){
+  #words #mode-row label{font-size:11.5px}
+  #words #mode-row{gap:2px}
+  #words :is(#style,#currency,#ending,#lang,#system){font-size:14px}
+}
