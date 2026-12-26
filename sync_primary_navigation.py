@@ -5,12 +5,12 @@ import re
 import sys
 from sync_primary_footer import transform_footer, validate_footer
 ROOT=Path(__file__).resolve().parent
-PUBLIC={"about","advertise","blog","calculators","categories","contact","difference-between","disclaimer","english","exam-tools","full-forms","jee","jee-main","jee-advanced","ncert-solutions","periodic-table","privacy-policy","riddles","terms-conditions","worksheets","sitemap"}
+PUBLIC={"compare","about","advertise","blog","calculators","categories","contact","difference-between","disclaimer","english","exam-tools","full-forms","jee","jee-main","jee-advanced","ncert-solutions","periodic-table","privacy-policy","riddles","terms-conditions","worksheets","sitemap"}
 TEMPLATE=(ROOT/"assets/components/primary-header.html").read_text(encoding="utf-8").strip()
 CSS='<link rel="stylesheet" href="/assets/css/primary-header.css?v=2">'
 JS='<script src="/assets/js/primary-header.js?v=5" defer></script>'
 EDU=("/ncert-solutions/","/jee-main/","/jee-advanced/","/full-forms/","/blog/education/","/riddles/","/worksheets/","/english/","/difference-between/","/periodic-table/")
-LINKS=("/calculators/","/exam-tools/","/blog/","/about/","/contact/")
+LINKS=("/calculators/","/exam-tools/","/compare/","/blog/","/about/","/contact/")
 LEGACY=re.compile(r"menu-toggle|mobile-nav-panel|quick-search-btn|theme-toggle-btn|theme-btn|theme-icon|menu-btn|primary-nav|nav-links|nav-center|themeToggle|mobileNav|navToggle|menuToggle|themeButton|darkModeToggle|nav-menu|navbar-toggle",re.I)
 SKIP=re.compile(r'<meta\b[^>]*(?:\bnoindex\b|http-equiv\s*=\s*["\']refresh)',re.I)
 HEADER=re.compile(r'<header\b[^>]*id="cp-primary-header"[^>]*>[\s\S]*?</header>',re.I)
@@ -73,7 +73,7 @@ def validate(source,path):
         for control in ("nav", "hamb", "education", "saved", "mode"):
             if header.count(f'id="{control}"') != 1:
                 raise ValueError(f"Missing or duplicate homepage control {control}: {path}")
-    for url in ("/","/calculators/","/exam-tools/",*EDU,"/blog/","/about/","/contact/"):
+    for url in ("/","/calculators/","/exam-tools/",*EDU,"/compare/","/blog/","/about/","/contact/"):
         if f'href="{url}"' not in header: raise ValueError(f"Missing destination {url}: {path}")
     validate_footer(source,path)
     return True

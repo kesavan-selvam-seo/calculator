@@ -13,6 +13,12 @@ Choose the relevant class, subject or exam year before using a study guide. Rank
 - [HTML sitemap](https://www.calcuportal.com/sitemap/): Browse individual pages by topic, class and subject.
 - [XML sitemap index](https://www.calcuportal.com/sitemap.xml): Find the URL lists for each section.
 
+## Comparison guides
+
+- [Compare & Discover](https://www.calcuportal.com/compare/): Browse comparison guides based on published provider information, course scope and cost.
+- [Best JEE coaching institutes in India](https://www.calcuportal.com/blog/education/best-jee-coaching-institutes-in-india/): Compare 16 classroom and online JEE coaching examples, fees and scholarship costs.
+- [Best NEET coaching institutes in India](https://www.calcuportal.com/blog/education/best-neet-coaching-institutes-in-india/): Compare 16 NEET UG course and practice options, fees, learning formats and study budgets.
+
 ## School resources and worksheets
 
 - [NCERT Solutions for Classes 1–12](https://www.calcuportal.com/ncert-solutions/): Choose a class and subject for textbook guidance and worked examples.
