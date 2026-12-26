@@ -1,57 +1,24 @@
-# CalcuPortal - Free Online Calculator Website
+# Project Repository
 
-CalcuPortal is a GitHub Pages friendly static calculator website. It includes multiple calculator categories, individual calculator pages, SEO content sections, FAQs, sitemap, robots.txt, and basic legal pages.
+This repository contains the source files and supporting resources for a web-based project.
 
-## Website Structure
+## Overview
 
-- Homepage
-- Calculator Categories Page
-- L2 Category Pages:
-  - Math Calculators
-  - Finance Calculators
-  - Health & Fitness Calculators
-  - Date & Age Calculators
-  - Conversion Calculators
-  - Games & Random Calculators
+The project is maintained using standard web technologies and version control. Its files are organized to support ongoing development, maintenance, and deployment.
 
-- L3 Calculator Pages:
-  - H1 Title
-  - Calculator Tool Section
-  - SEO Content Section
-  - FAQs Section
+## Development
 
-- Important Pages:
-  - About Us
-  - Contact Us
-  - Privacy Policy
-  - Disclaimer
-  - Advertise
+To work with the project locally:
 
-- SEO Files:
-  - sitemap.xml
-  - robots.txt
+1. Clone or download the repository.
+2. Open the project files in your preferred development environment.
+3. Make changes on a separate branch when appropriate.
+4. Review and test changes before merging them into the main branch.
 
-## How to Run Locally
+## Repository Maintenance
 
-1. Download or clone this repository.
-2. Open the `index.html` file in your browser.
-3. The website will run locally without any server setup.
+Project updates, documentation, and supporting resources are managed through this repository.
 
-## GitHub Pages Setup
+## License
 
-1. Upload all files to your GitHub repository root.
-2. Go to repository **Settings**.
-3. Click **Pages**.
-4. Under **Build and deployment**, select:
-   - Source: `Deploy from a branch`
-   - Branch: `main`
-   - Folder: `/root`
-5. Click **Save**.
-6. Open your GitHub Pages URL after deployment.
-
-## Custom Domain
-
-This website is planned for:
-
-```txt
-https://www.calcuportal.com/
+Unless a separate license is provided, all rights are reserved.
