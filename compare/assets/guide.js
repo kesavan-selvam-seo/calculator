@@ -3,18 +3,18 @@
 const $=id=>document.getElementById(id);
 const rows=[...document.querySelectorAll('#course-list tr')];
 const entries=rows.map(row=>({id:row.dataset.id,name:row.cells[0].querySelector('a').textContent,course:row.cells[1].textContent.trim(),mode:row.cells[2].textContent.trim(),fee:row.cells[3].querySelector('strong').textContent,link:row.cells[3].querySelector('a').getAttribute('href'),check:document.getElementById(row.dataset.id).querySelector('.verify span').textContent}));
-const query=$('course-query'),format=$('format'),count=$('count');
+const query=$('course-query'),format=$('format'),count=$('count'),grade=$('grade');
 function filter(){
  const q=query.value.toLowerCase().trim().split(/\s+/).filter(Boolean);
  let n=0;
- rows.forEach(row=>{const matches=q.every(s=>row.textContent.toLowerCase().includes(s))&&(!format.value||row.dataset.mode===format.value);row.hidden=!matches;if(matches)n++});
+ rows.forEach(row=>{const matches=q.every(s=>row.textContent.toLowerCase().includes(s))&&(!format.value||row.dataset.mode===format.value)&&(!grade||!grade.value||(row.dataset.grade||'').split(',').includes(grade.value));row.hidden=!matches;if(matches)n++});
  count.textContent=n+' of '+rows.length+' options';$('empty').hidden=n>0;
 }
 Array.from(new Set(entries.map(x=>x.mode))).sort().forEach(x=>format.add(new Option(x,x)));
-query.addEventListener('input',filter);format.addEventListener('change',filter);filter();$('filters').hidden=false;
+query.addEventListener('input',filter);format.addEventListener('change',filter);if(grade)grade.addEventListener('change',filter);filter();$('filters').hidden=false;
 const first=$('first-course'),second=$('second-course');
 for(const [i,select] of [first,second].entries()){
- entries.forEach((x,j)=>select.add(new Option(x.name,j===i?String(j):String(j),false,j===i)));
+ entries.forEach((x,j)=>select.add(new Option(x.name,String(j),false,j===i)));
 }
 function preventSame(changed,other){
  if(changed.value===other.value){other.value=entries.findIndex((x,i)=>String(i)!==changed.value)}
