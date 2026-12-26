@@ -1,0 +1,259 @@
+/* JEE Main guide */
+:root{--bg:#f6f7fc;--card:white;--text:#181b35;--sub:#494f69;--quiet:#606583;--line:#e0e3f0;--soft:#f6f7ff;--tint:#eeebff;--color:#5140bf;--green:#096858;--mint:#dff7f0;--warm:#fff2df;--rust:#934807;--title:'Plus Jakarta Sans',Inter,system-ui,sans-serif}
+:root[data-theme=dark]{color-scheme:dark;--bg:#101323;--card:#191d32;--text:#f0effd;--sub:#cacedf;--quiet:#b3b7d1;--line:#343953;--soft:#222842;--tint:#312c57;--color:#c1b7ff;--green:#91ebda;--mint:#19403f;--warm:#432e24;--rust:#ffd39f}
+body{margin:0;background:var(--bg);font:16px/1.65 Inter,system-ui,sans-serif;color:var(--text);-webkit-font-smoothing:antialiased}
+#jm,#jm *{box-sizing:border-box}
+#jm{max-width:1224px;margin:auto;padding:0 28px 60px;--shadow:0 7px 26px rgba(40,48,100,.045);scroll-margin-top:90px}
+#jm [hidden]{display:none!important}
+#jm .sr{position:absolute;clip-path:inset(50%);overflow:hidden;width:1px;height:1px;white-space:nowrap}
+#jm :is(h1,h2,h3,p,ul,ol){margin:0}
+#jm :is(h1,h2,h3){font-family:var(--title);font-weight:800;letter-spacing:-.033em;line-height:1.27}
+#jm h1{font-size:clamp(46px,5.1vw,68px);letter-spacing:-.055em;line-height:1.1}
+#jm h1 span{color:var(--color)}
+#jm h2{font-size:clamp(24px,2.2vw,30px);text-wrap:pretty}
+#jm h3{font-size:19px;margin-top:24px;letter-spacing:-.02em}
+#jm a{color:var(--color);text-decoration-thickness:1px;text-underline-offset:3px}
+#jm button,#jm input{font:inherit;color:inherit}
+#jm button{padding:0;border:0;background:transparent;display:inline-flex;gap:7px;align-items:center;justify-content:center}
+#jm button,#jm summary{cursor:pointer;touch-action:manipulation}
+#jm :is(a,button,input,summary,.scroll):focus-visible{outline:3px solid #9688f6;outline-offset:3px}
+#jm :is(section,[id]){scroll-margin-top:96px}
+#jm svg{vertical-align:middle;flex-shrink:0}
+#jm a[target] svg{width:15px;height:15px;vertical-align:-2px}
+#jm .topline,#jm .topline nav,#jm .hero-actions,#jm .rail-foot,#jm .month-head,#jm .score-top,#jm .tracker{display:flex;align-items:center;justify-content:space-between;gap:12px}
+#jm .topline{font-size:13px;color:var(--quiet);padding:21px 2px}
+#jm .topline a{color:var(--sub);text-decoration:none}
+#jm .topline a:hover{text-decoration:underline}
+#jm .topline nav span{font-size:17px;line-height:1}
+#jm .hero{display:grid;grid-template-columns:minmax(0,1.42fr) minmax(356px,1fr);align-items:center;gap:30px;padding:28px 30px 28px clamp(32px,4vw,56px);border:1px solid var(--line);border-radius:26px;background:radial-gradient(ellipse 50% 110% at 60% 110%,#9381fd1a,transparent),var(--card);box-shadow:var(--shadow)}
+#jm .lead{padding:14px 0}
+#jm .kicker{color:var(--color);font-size:12px;font-weight:700;display:flex;align-items:center;gap:9px;letter-spacing:.08em;text-transform:uppercase;margin-bottom:14px}
+#jm .kicker svg{width:23px;height:23px}
+#jm .lead p{font-size:clamp(16px,1.3vw,18px);line-height:1.65;max-width:570px;margin:17px 0 22px;color:var(--sub)}
+#jm .lead p strong{font-weight:600;color:var(--text)}
+#jm .exam-days{display:flex;align-items:center;margin-bottom:28px;gap:28px}
+#jm .exam-days a{display:flex;flex-direction:column;text-decoration:none;line-height:1.4}
+#jm .exam-days a+a{padding-left:28px;border-left:1px solid var(--line)}
+#jm .exam-days span{color:var(--quiet);font-weight:500;font-size:13px}
+#jm .exam-days b{font-family:var(--title);color:var(--text);font-size:20px;letter-spacing:-.025em}
+#jm .exam-days a:hover b{color:var(--color)}
+#jm .hero-actions{justify-content:flex-start}
+#jm .solid,#jm .bordered{font-size:15px;font-weight:600;line-height:1.2;min-height:48px;display:inline-flex;align-items:center;justify-content:center;gap:10px;padding:12px 21px;border-radius:12px;text-decoration:none}
+#jm .solid{color:#fff;background:linear-gradient(115deg,#5145cb,#703cd1);box-shadow:0 4px 10px #6557d525}
+#jm .solid:hover{background:#4935ad}
+#jm .bordered{color:var(--text);background:var(--card);border:1px solid var(--line)}
+#jm .bordered svg{height:19px!important;width:19px!important;color:var(--color)}
+#jm .bordered:hover{border-color:var(--color)}
+#jm .schedule{background:radial-gradient(ellipse 92% 90% at 110% -10%,#6051b5,transparent),linear-gradient(132deg,#202048,#282460);color:#fff;border-radius:20px;padding:23px 27px;box-shadow:0 9px 22px #13154812;font-variant-numeric:tabular-nums}
+#jm .switches{display:flex;background:#12113166;border:1px solid #ffffff20;padding:4px;gap:6px;border-radius:12px}
+#jm .switches button{flex:1;padding:8px;border-radius:8px;font-size:13px;color:#dad8ff;font-weight:600}
+#jm .switches button[aria-pressed=true]{background:#fff;color:#312c75;box-shadow:0 2px 8px #15114133}
+#jm .month-head{margin:18px 0 11px}
+#jm .month-head strong{font:700 19px/1.4 var(--title);letter-spacing:-.02em}
+#jm .month-head span{font-size:12px;color:#dcd9fc;display:flex;align-items:center;gap:6px}
+#jm .month-head i{border-radius:50%;background:#8de9d5;width:9px;height:9px}
+#jm .calendar{display:grid;grid-template-columns:repeat(7,1fr);gap:4px;text-align:center}
+#jm .calendar b{color:#babbe1;font-weight:500;font-size:12px;padding:0 0 5px}
+#jm .calendar span{display:flex;align-items:center;justify-content:center;min-height:33px;justify-self:center;width:100%;max-width:43px;font-size:14px}
+#jm .calendar .exam{border-radius:9px;background:#96efda;color:#123e3f;font-weight:700}
+#jm .shortcuts{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:10px;margin:18px 0 27px}
+#jm .shortcuts a,#jm .tools a{display:flex;align-items:center;gap:10px;background:var(--card);border-radius:14px;border:1px solid var(--line);text-decoration:none;font-weight:600;font-size:14px;color:var(--text);padding:16px 12px;justify-content:center;line-height:1.3}
+#jm :is(.shortcuts,.practice,.tools) a:hover{border-color:var(--color);color:var(--color)}
+#jm :is(.shortcuts,.practice) a>span:first-child{display:grid;place-items:center;background:var(--tint);color:var(--color);width:34px;height:34px;border-radius:10px;flex:none}
+#jm :is(.shortcuts,.practice) a:nth-child(3n+2)>span:first-child{background:var(--mint);color:var(--green)}
+#jm :is(.shortcuts,.practice) a:nth-child(3n)>span:first-child{background:var(--warm);color:var(--rust)}
+#jm .layout{display:grid;grid-template-columns:minmax(0,1fr) 264px;gap:24px;align-items:start}
+#jm .layout article{min-width:0}
+#jm .block,#jm aside,#jm #mobile-nav{border:1px solid var(--line);border-radius:20px;padding:clamp(25px,3.15vw,40px);background:var(--card);box-shadow:var(--shadow);min-width:0}
+#jm .block+.block{margin-top:20px}
+#jm article :is(p,ul,ol){color:var(--sub);margin-top:14px;line-height:1.75}
+#jm article :is(b,strong){color:var(--text);font-weight:600}
+#jm article :is(ul,ol){padding-left:22px}
+#jm article li+li{margin-top:10px}
+#jm article li::marker{color:var(--color);font-weight:600}
+#jm article .foot{font-size:14px;color:var(--quiet);line-height:1.65}
+#jm #mobile-nav{display:none}
+#jm aside{position:sticky;top:92px;overflow:auto;max-height:calc(100vh - 106px);padding:20px 14px}
+#jm aside>strong{display:block;font-family:var(--title);padding:0 12px 10px;font-size:16px}
+#jm .toc a{display:block;color:var(--sub);padding:7px 11px;border-radius:9px;line-height:1.42;font-size:13.5px;text-decoration:none}
+#jm .toc a:hover,#jm .toc a[aria-current]{background:var(--tint);color:var(--color)}
+#jm .toc a[aria-current]{font-weight:600}
+#jm .rail-foot{margin:14px 4px 0;padding:12px 6px 0;border-top:1px solid var(--line);font-size:13px;color:var(--color)}
+#jm .rail-foot a{text-decoration:none}
+#jm .rail-foot svg{height:16px;width:16px}
+#jm .updates>div{display:flex;align-items:flex-start;gap:20px;padding:20px 0;border-bottom:1px solid var(--line)}
+#jm .updates time{background:var(--tint);color:var(--color);display:flex;flex-direction:column;align-items:center;justify-content:center;border-radius:13px;font-size:12px;text-transform:uppercase;letter-spacing:.05em;font-weight:600;width:60px;height:65px;flex:none;line-height:1.35}
+#jm .updates time b{color:inherit;font-size:22px;font-weight:700;letter-spacing:-.03em}
+#jm .updates>div:first-child time{color:var(--rust);background:var(--warm)}
+#jm .updates>div:nth-child(3) time{color:var(--green);background:var(--mint)}
+#jm .updates h3{font-size:18px;margin:0 0 5px}
+#jm .updates p{margin:0;font-size:15px;line-height:1.65}
+#jm .scroll{margin:20px 0 0;border-radius:13px;overflow:auto;border:1px solid var(--line)}
+#jm table{border-spacing:0;border-collapse:separate;width:100%;text-align:left;font-size:15px;line-height:1.48}
+#jm th,#jm td{padding:14px 16px;vertical-align:top}
+#jm th{font-weight:600}
+#jm td{color:var(--sub)}
+#jm thead th{background:var(--tint);color:var(--color)}
+#jm tbody th{width:30%}
+#jm #dates td{width:35%}
+#jm tbody tr:nth-child(even){background:var(--soft)}
+#jm tbody tr:not(:first-child)>*{border-top:1px solid var(--line)}
+#jm .see{display:flex;margin-top:20px;flex-wrap:wrap;gap:10px}
+#jm .see a{display:flex;gap:7px;align-items:center;text-decoration:none;font-weight:600;font-size:14px;line-height:1.45;background:var(--soft);border-radius:9px;padding:10px 13px}
+#jm .see a:hover{background:var(--tint)}
+#jm .see svg{width:16px;height:16px}
+#jm .compare,#jm .practice,#jm .tools,#jm .group>div,#jm .subjects{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:18px}
+#jm :is(.compare,.subjects)>div,#jm .score,#jm #jee-check{padding:20px;background:var(--soft);border-radius:15px}
+#jm .compare svg,#jm .score svg,#jm .tools a svg{color:var(--color)}
+#jm .compare h3{margin-top:8px}
+#jm :is(.subjects,.compare) p{margin:8px 0 12px;font-size:15px;line-height:1.6}
+#jm :is(.subjects,.compare) a{font-size:14px;font-weight:600}
+#jm .subjects>div{grid-column:1/-1}
+#jm .subjects h3{margin:0}
+#jm .subjects h3 a{font-weight:700;font-size:17px;text-decoration:none}
+#jm .subjects p{margin:5px 0}
+#jm .practice a{display:flex;gap:12px;align-items:center;padding:17px 14px;border:1px solid var(--line);border-radius:13px;text-decoration:none;color:var(--text);line-height:1.4}
+#jm .practice a span+span,#jm .tools b{flex:1}
+#jm .practice small{display:block;margin-top:5px;color:var(--quiet)}
+#jm .tools a{justify-content:flex-start;padding:16px}
+#jm .practice a>svg,#jm .tools a svg:last-child{width:16px}
+#jm #jee-check,#jm .score{margin-top:20px}
+#jm .tracker button,#jm .find button{font-size:14px;font-weight:600;color:var(--color)}
+#jm progress{width:100%;height:8px;display:block;border:none;background:var(--line);border-radius:8px;overflow:hidden;margin:12px 0 16px;accent-color:var(--color)}
+#jm progress::-webkit-progress-bar{background:var(--line)}
+#jm progress::-webkit-progress-value{background:var(--color)}
+#jm #jee-check label{display:flex;align-items:flex-start;gap:12px;font-size:15px;line-height:1.5;padding:8px 0;cursor:pointer}
+#jm input[type=checkbox]{width:18px;height:18px;accent-color:var(--color);margin:2px 0 0;flex:none}
+#jm input:checked+span{color:var(--quiet);text-decoration:line-through}
+#jm .score-top span{font-size:13px;color:var(--quiet)}
+#jm .score-top h3{margin:0;display:flex;align-items:center;gap:10px}
+#jm .fields{display:grid;grid-template-columns:1fr 1fr auto;gap:12px;align-items:end;margin-top:18px}
+#jm .fields label{font-size:14px;font-weight:600;min-width:0}
+#jm input[type=number],#jm .find{display:flex;align-items:center;background:var(--card);border:1px solid var(--line);border-radius:11px;padding:10px 12px;font-size:16px;line-height:1.42;width:100%;min-height:48px;margin-top:6px}
+#jm .solid svg{color:#fff}
+#jm output:not(:empty){display:block;margin-top:14px;color:var(--green);font-weight:600}
+#jm output.error{color:var(--rust)}
+#jm .find{gap:12px;margin:16px 0;color:var(--quiet)}
+#jm .find input{min-width:0;flex:1;border:none;background:none;font-size:16px;color:var(--text);padding:3px}
+#jm #matches:empty{display:none}
+#jm #matches{font-size:14px;margin:12px 0}
+#jm .group,#jm #faq details{border-top:1px solid var(--line)}
+#jm summary{display:flex;align-items:center;gap:14px;justify-content:space-between;cursor:pointer;list-style:none;padding:15px 0;font-size:16px;font-weight:600;line-height:1.5}
+#jm summary::-webkit-details-marker{display:none}
+#jm summary svg{color:var(--color)}
+#jm details[open]>summary svg:last-child{transform:rotate(180deg)}
+#jm details[open]>summary{color:var(--color)}
+#jm .group summary small{margin-left:auto;border-radius:7px;padding:3px 10px;font-weight:500;color:var(--sub);background:var(--soft)}
+#jm .group>div{margin:0 0 17px;gap:6px 16px}
+#jm .group a{font-size:15px;padding:6px 0}
+#jm #faq h2{margin-bottom:18px}
+#jm #faq details p{margin:0 0 15px}
+#jm .sources{columns:2;column-gap:34px}
+#jm .sources li{break-inside:avoid;font-size:15px}
+@media(max-width:1040px){
+ #jm .shortcuts{grid-template-columns:repeat(3,1fr)}
+ #jm .shortcuts a{justify-content:flex-start;padding:13px 18px}
+ #jm .hero{padding:24px;gap:24px}
+ #jm .layout{grid-template-columns:minmax(0,1fr) 226px;gap:16px}
+ #jm .hero-actions a{padding:12px 15px}
+ #jm .practice{grid-template-columns:1fr}
+}
+@media(max-width:900px){
+ #jm{padding:0 18px 32px}
+ #jm aside{display:none}
+ #jm .layout{display:block}
+ #jm #mobile-nav{display:block;padding:0 20px;margin:0 0 16px}
+ #jm #mobile-nav summary{justify-content:flex-start}
+ #jm #mobile-nav summary svg:last-child{margin-left:auto}
+ #jm .toc{padding:0 0 15px;columns:2}
+ #jm .toc a{break-inside:avoid}
+ #jm .hero{grid-template-columns:1.1fr minmax(305px,1fr);padding:20px;gap:16px}
+ #jm .hero-actions{gap:8px}
+ #jm .hero-actions a{font-size:14px;padding:10px}
+ #jm .exam-days{gap:18px}
+ #jm .exam-days a+a{padding-left:18px}
+ #jm .schedule{padding:18px}
+ #jm .exam-days b{font-size:18px}
+ #jm .lead{padding:0}
+}
+@media(max-width:740px){
+ #jm{padding:0 14px 30px;max-width:620px}
+ #jm .topline{font-size:11px;line-height:1.5;gap:5px;padding:15px 0}
+ #jm .topline nav{gap:6px}
+ #jm .hero{display:flex;flex-direction:column;align-items:stretch;padding:20px 16px 14px;border-radius:19px;gap:20px}
+ #jm h1{font-size:clamp(34px,9.6vw,46px)}
+ #jm .kicker{font-size:10px;gap:7px;margin-bottom:12px}
+ #jm .kicker svg{width:19px;height:19px}
+ #jm .lead p{font-size:15px;margin:12px 0 16px;line-height:1.55}
+ #jm .exam-days{margin-bottom:18px;gap:24px}
+ #jm .exam-days a+a{padding-left:24px}
+ #jm .exam-days span{font-size:12px}
+ #jm .exam-days b{font-size:17px}
+ #jm .hero-actions a{flex:1;gap:6px;min-height:45px;font-size:14px;padding:10px 4px}
+ #jm .hero-actions svg{width:17px!important;height:17px!important}
+ #jm .schedule{padding:14px 15px 15px;border-radius:14px}
+ #jm .switches button{padding:7px 8px}
+ #jm .calendar span{min-height:26px;font-size:13px}
+ #jm .calendar b{padding-bottom:1px}
+ #jm .month-head{margin:11px 0 8px}
+ #jm .month-head strong{font-size:16px}
+ #jm .month-head span{font-size:11px}
+ #jm .shortcuts{gap:8px;margin:12px 0 16px}
+ #jm .shortcuts a{padding:12px 3px;gap:6px;flex-direction:column;border-radius:12px;font-size:12px;text-align:center}
+ #jm .shortcuts a>span:first-child{width:30px;height:30px}
+ #jm .shortcuts svg{width:17px;height:17px}
+ #jm .block{border-radius:16px;padding:22px 17px}
+ #jm .block+.block{margin-top:14px}
+ #jm h2{font-size:23px}
+ #jm h3{font-size:17px}
+ #jm article{font-size:15px}
+ #jm article :is(p,ul,ol){line-height:1.68;margin-top:12px}
+ #jm .updates>div{gap:12px;padding:17px 0}
+ #jm .updates h3{font-size:16px;margin-top:1px}
+ #jm .updates p{font-size:14px}
+ #jm .updates time{width:44px;height:52px;font-size:11px;border-radius:10px}
+ #jm .updates time b{font-size:18px}
+ #jm .scroll{margin-top:15px}
+ #jm table{font-size:13px}
+ #jm th,#jm td{padding:10px 7px;overflow-wrap:break-word}
+ #jm .see{gap:7px}
+ #jm .see a{font-size:13px;padding:9px 10px}
+ #jm .fields{grid-template-columns:repeat(2,minmax(0,1fr))}
+ #jm .fields button{grid-column:1/-1}
+ #jm .score-top span{display:none}
+ #jm .score-top h3{font-size:16px}
+ #jm #jee-check,#jm .score,#jm .subjects>div,#jm .compare>div{padding:15px}
+ #jm #jee-check label{font-size:14px}
+ #jm .compare,#jm .tools,#jm .group>div{grid-template-columns:1fr}
+ #jm .group>div{gap:3px}
+ #jm summary{font-size:15px}
+ #jm .sources,#jm .toc{columns:1}
+ #jm .toc a{font-size:15px;padding:9px}
+ #jm .practice a{font-size:14px}
+ #jm .practice small{font-size:13px}
+ #jm article .foot{font-size:13px}
+}
+@media(max-width:370px){
+ #jm .topline{font-size:10px}
+ #jm .hero-actions a{font-size:13px}
+ #jm .hero-actions svg{display:none}
+ #jm .lead p{font-size:14px}
+ #jm .exam-days{gap:16px}
+ #jm .exam-days a+a{padding-left:16px}
+ #jm .block{padding:18px 13px}
+ #jm .shortcuts a{font-size:11px}
+ #jm .updates time{width:38px}
+ #jm .kicker{letter-spacing:.04em}
+ #jm .tracker{font-size:14px}
+ #jm .tracker button{font-size:12px}
+ #jm th,#jm td{font-size:12px;padding:9px 5px}
+}
+#jm .dates-headline{display:flex;align-items:center;gap:12px;background:var(--mint);color:var(--green);padding:14px 20px;line-height:1.55;font-size:14px;text-decoration:none;border-radius:13px;margin-top:16px}
+#jm .dates-headline b{font-weight:700;padding-right:12px}
+#jm .dates-headline svg:last-child{margin-left:auto}
+#jm .dates-headline:hover b{text-decoration:underline}
+@media(max-width:900px){
+ #jm .dates-headline{font-size:13px;align-items:flex-start;gap:9px;padding:13px 14px}
+ #jm .dates-headline b{display:block;margin-bottom:3px}
+ #jm .dates-headline svg:last-child{align-self:center}
+}
