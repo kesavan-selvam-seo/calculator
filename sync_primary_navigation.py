@@ -5,7 +5,7 @@ import re
 import sys
 from sync_primary_footer import transform_footer, validate_footer
 ROOT=Path(__file__).resolve().parent
-PUBLIC={"about","advertise","blog","calculators","categories","contact","difference-between","disclaimer","english","exam-tools","full-forms","jee-main","jee-advanced","ncert-solutions","periodic-table","privacy-policy","riddles","terms-conditions","worksheets","sitemap"}
+PUBLIC={"about","advertise","blog","calculators","categories","contact","difference-between","disclaimer","english","exam-tools","full-forms","jee","jee-main","jee-advanced","ncert-solutions","periodic-table","privacy-policy","riddles","terms-conditions","worksheets","sitemap"}
 TEMPLATE=(ROOT/"assets/components/primary-header.html").read_text(encoding="utf-8").strip()
 CSS='<link rel="stylesheet" href="/assets/css/primary-header.css?v=2">'
 JS='<script src="/assets/js/primary-header.js?v=5" defer></script>'
@@ -28,7 +28,7 @@ def render(path):
     markup=TEMPLATE
     if active:
         markup=re.sub(r'href="'+re.escape(active)+r'"(?=>[^<]+</a>)','href="'+active+'" aria-current="page"',markup,count=1)
-    if edu: markup=markup.replace('class="cp-header-education"','class="cp-header-education is-current"')
+    if edu or url=="/jee/": markup=markup.replace('class="cp-header-education"','class="cp-header-education is-current"')
     return markup
 def has_home_controls(source, path):
     return path == ROOT/"index.html" and 'data-cp-header="home"' in source

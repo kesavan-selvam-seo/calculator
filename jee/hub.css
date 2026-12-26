@@ -1,0 +1,243 @@
+/* JEE overview and admission routes */
+:root{--bg:#f6f7fc;--card:white;--text:#181b35;--sub:#494f69;--quiet:#606583;--line:#e0e3f0;--soft:#f6f7ff;--tint:#eeebff;--color:#5140bf;--green:#096858;--mint:#dff7f0;--warm:#fff2df;--rust:#934807;--title:'Plus Jakarta Sans',Inter,system-ui,sans-serif}
+:root[data-theme=dark]{color-scheme:dark;--bg:#101323;--card:#191d32;--text:#f0effd;--sub:#cacedf;--quiet:#b3b7d1;--line:#343953;--soft:#222842;--tint:#312c57;--color:#c1b7ff;--green:#91ebda;--mint:#19403f;--warm:#432e24;--rust:#ffd39f}
+body{margin:0;background:var(--bg);font:16px/1.65 Inter,system-ui,sans-serif;color:var(--text);-webkit-font-smoothing:antialiased}
+#jh,#jh *{box-sizing:border-box}
+#jh{max-width:1224px;margin:auto;padding:0 28px 60px;--shadow:0 7px 26px rgba(40,48,100,.045);scroll-margin-top:90px}
+#jh [hidden]{display:none!important}
+#jh .sr{position:absolute;clip-path:inset(50%);overflow:hidden;width:1px;height:1px;white-space:nowrap}
+#jh :is(h1,h2,h3,p,ul,ol){margin:0}
+#jh :is(h1,h2,h3){font-family:var(--title);font-weight:800;letter-spacing:-.033em;line-height:1.27}
+#jh h1{font-size:clamp(46px,5.1vw,68px);letter-spacing:-.055em;line-height:1.1}
+#jh h1 span{color:var(--color)}
+#jh h2{font-size:clamp(24px,2.2vw,30px);text-wrap:pretty}
+#jh h3{font-size:19px;margin-top:24px;letter-spacing:-.02em}
+#jh a{color:var(--color);text-decoration-thickness:1px;text-underline-offset:3px}
+#jh button,#jh input{font:inherit;color:inherit}
+#jh button{padding:0;border:0;background:transparent;display:inline-flex;gap:7px;align-items:center;justify-content:center}
+#jh button,#jh summary{cursor:pointer;touch-action:manipulation}
+#jh :is(a,button,input,summary,.scroll):focus-visible{outline:3px solid #9688f6;outline-offset:3px}
+#jh :is(section,[id]){scroll-margin-top:96px}
+#jh svg{vertical-align:middle;flex-shrink:0}
+#jh a[target] svg{width:15px;height:15px;vertical-align:-2px}
+#jh .topline,#jh .topline nav,#jh .hero-actions,#jh .rail-foot{display:flex;align-items:center;justify-content:space-between;gap:12px}
+#jh .topline{font-size:13px;color:var(--quiet);padding:21px 2px}
+#jh .topline a{color:var(--sub);text-decoration:none}
+#jh .topline a:hover{text-decoration:underline}
+#jh .topline nav span{font-size:17px;line-height:1}
+#jh .hero{display:grid;grid-template-columns:minmax(0,1.42fr) minmax(356px,1fr);align-items:center;gap:30px;padding:28px 30px 28px clamp(32px,4vw,56px);border:1px solid var(--line);border-radius:26px;background:radial-gradient(ellipse 50% 110% at 60% 110%,#9381fd1a,transparent),var(--card);box-shadow:var(--shadow)}
+#jh .lead{padding:14px 0}
+#jh .kicker{color:var(--color);font-size:12px;font-weight:700;display:flex;align-items:center;gap:9px;letter-spacing:.08em;text-transform:uppercase;margin-bottom:14px}
+#jh .kicker svg{width:23px;height:23px}
+#jh .lead p{font-size:clamp(16px,1.3vw,18px);line-height:1.65;max-width:570px;margin:17px 0 22px;color:var(--sub)}
+#jh .lead p strong{font-weight:600;color:var(--text)}
+#jh .exam-days{display:flex;align-items:center;margin-bottom:28px;gap:28px}
+#jh .exam-days a{display:flex;flex-direction:column;text-decoration:none;line-height:1.4}
+#jh .exam-days a+a{padding-left:28px;border-left:1px solid var(--line)}
+#jh .exam-days span{color:var(--quiet);font-weight:500;font-size:13px}
+#jh .exam-days b{font-family:var(--title);color:var(--text);font-size:20px;letter-spacing:-.025em}
+#jh .exam-days a:hover b{color:var(--color)}
+#jh .hero-actions{justify-content:flex-start}
+#jh .solid,#jh .bordered{font-size:15px;font-weight:600;line-height:1.2;min-height:48px;display:inline-flex;align-items:center;justify-content:center;gap:10px;padding:12px 21px;border-radius:12px;text-decoration:none}
+#jh .solid{color:#fff;background:linear-gradient(115deg,#5145cb,#703cd1);box-shadow:0 4px 10px #6557d525}
+#jh .solid:hover{background:#4935ad}
+#jh .bordered{color:var(--text);background:var(--card);border:1px solid var(--line)}
+#jh .bordered svg{height:19px!important;width:19px!important;color:var(--color)}
+#jh .bordered:hover{border-color:var(--color)}
+#jh .schedule{background:radial-gradient(ellipse 92% 90% at 110% -10%,#6051b5,transparent),linear-gradient(132deg,#202048,#282460);color:#fff;border-radius:20px;padding:23px 27px;box-shadow:0 9px 22px #13154812;font-variant-numeric:tabular-nums}
+#jh .switches{display:flex;background:#12113166;border:1px solid #ffffff20;padding:4px;gap:6px;border-radius:12px}
+#jh .switches button{flex:1;padding:8px;border-radius:8px;font-size:13px;color:#dad8ff;font-weight:600}
+#jh .switches button[aria-pressed=true]{background:#fff;color:#312c75;box-shadow:0 2px 8px #15114133}
+#jh .shortcuts{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:10px;margin:18px 0 27px}
+#jh .shortcuts a,#jh .tools a{display:flex;align-items:center;gap:10px;background:var(--card);border-radius:14px;border:1px solid var(--line);text-decoration:none;font-weight:600;font-size:14px;color:var(--text);padding:16px 12px;justify-content:center;line-height:1.3}
+#jh :is(.shortcuts,.practice,.tools) a:hover{border-color:var(--color);color:var(--color)}
+#jh :is(.shortcuts,.practice) a>span:first-child{display:grid;place-items:center;background:var(--tint);color:var(--color);width:34px;height:34px;border-radius:10px;flex:none}
+#jh :is(.shortcuts,.practice) a:nth-child(3n+2)>span:first-child{background:var(--mint);color:var(--green)}
+#jh :is(.shortcuts,.practice) a:nth-child(3n)>span:first-child{background:var(--warm);color:var(--rust)}
+#jh .layout{display:grid;grid-template-columns:minmax(0,1fr) 264px;gap:24px;align-items:start}
+#jh .layout article{min-width:0}
+#jh .block,#jh aside,#jh #mobile-nav{border:1px solid var(--line);border-radius:20px;padding:clamp(25px,3.15vw,40px);background:var(--card);box-shadow:var(--shadow);min-width:0}
+#jh .block+.block{margin-top:20px}
+#jh article :is(p,ul,ol){color:var(--sub);margin-top:14px;line-height:1.75}
+#jh article :is(b,strong){color:var(--text);font-weight:600}
+#jh article :is(ul,ol){padding-left:22px}
+#jh article li+li{margin-top:10px}
+#jh article li::marker{color:var(--color);font-weight:600}
+#jh article .foot{font-size:14px;color:var(--quiet);line-height:1.65}
+#jh #mobile-nav{display:none}
+#jh aside{position:sticky;top:92px;overflow:auto;max-height:calc(100vh - 106px);padding:20px 14px}
+#jh aside>strong{display:block;font-family:var(--title);padding:0 12px 10px;font-size:16px}
+#jh .toc a{display:block;color:var(--sub);padding:7px 11px;border-radius:9px;line-height:1.42;font-size:13.5px;text-decoration:none}
+#jh .toc a:hover,#jh .toc a[aria-current]{background:var(--tint);color:var(--color)}
+#jh .toc a[aria-current]{font-weight:600}
+#jh .rail-foot{margin:14px 4px 0;padding:12px 6px 0;border-top:1px solid var(--line);font-size:13px;color:var(--color)}
+#jh .rail-foot a{text-decoration:none}
+#jh .rail-foot svg{height:16px;width:16px}
+#jh .updates>div{display:flex;align-items:flex-start;gap:20px;padding:20px 0;border-bottom:1px solid var(--line)}
+#jh .updates time{background:var(--tint);color:var(--color);display:flex;flex-direction:column;align-items:center;justify-content:center;border-radius:13px;font-size:12px;text-transform:uppercase;letter-spacing:.05em;font-weight:600;width:60px;height:65px;flex:none;line-height:1.35}
+#jh .updates time b{color:inherit;font-size:22px;font-weight:700;letter-spacing:-.03em}
+#jh .updates>div:first-child time{color:var(--rust);background:var(--warm)}
+#jh .updates>div:nth-child(3) time{color:var(--green);background:var(--mint)}
+#jh .updates h3{font-size:18px;margin:0 0 5px}
+#jh .updates p{margin:0;font-size:15px;line-height:1.65}
+#jh .scroll{margin:20px 0 0;border-radius:13px;overflow:auto;border:1px solid var(--line)}
+#jh table{border-spacing:0;border-collapse:separate;width:100%;text-align:left;font-size:15px;line-height:1.48}
+#jh th,#jh td{padding:14px 16px;vertical-align:top}
+#jh th{font-weight:600}
+#jh td{color:var(--sub)}
+#jh thead th{background:var(--tint);color:var(--color)}
+#jh tbody th{width:30%}
+#jh #dates td{width:35%}
+#jh tbody tr:nth-child(even){background:var(--soft)}
+#jh tbody tr:not(:first-child)>*{border-top:1px solid var(--line)}
+#jh .see{display:flex;margin-top:20px;flex-wrap:wrap;gap:10px}
+#jh .see a{display:flex;gap:7px;align-items:center;text-decoration:none;font-weight:600;font-size:14px;line-height:1.45;background:var(--soft);border-radius:9px;padding:10px 13px}
+#jh .see a:hover{background:var(--tint)}
+#jh .see svg{width:16px;height:16px}
+#jh .practice{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:18px}
+#jh .practice a{display:flex;gap:12px;align-items:center;padding:17px 14px;border:1px solid var(--line);border-radius:13px;text-decoration:none;color:var(--text);line-height:1.4}
+#jh .practice a span+span,#jh .practice b{flex:1}
+#jh .practice small{display:block;margin-top:5px;color:var(--quiet)}
+#jh .tools a{justify-content:flex-start;padding:16px}
+#jh .practice a>svg,#jh .tools a svg:last-child{width:16px}
+#jh #faq details{border-top:1px solid var(--line)}
+#jh summary{display:flex;align-items:center;gap:14px;justify-content:space-between;cursor:pointer;list-style:none;padding:15px 0;font-size:16px;font-weight:600;line-height:1.5}
+#jh summary::-webkit-details-marker{display:none}
+#jh summary svg{color:var(--color)}
+#jh details[open]>summary svg:last-child{transform:rotate(180deg)}
+#jh details[open]>summary{color:var(--color)}
+#jh #faq h2{margin-bottom:18px}
+#jh #faq details p{margin:0 0 15px}
+#jh .sources{columns:2;column-gap:34px}
+#jh .sources li{break-inside:avoid;font-size:15px}
+@media(max-width:1040px){
+ #jh .shortcuts{grid-template-columns:repeat(3,1fr)}
+ #jh .shortcuts a{justify-content:flex-start;padding:13px 18px}
+ #jh .hero{padding:24px;gap:24px}
+ #jh .layout{grid-template-columns:minmax(0,1fr) 226px;gap:16px}
+ #jh .hero-actions a{padding:12px 15px}
+ #jh .practice{grid-template-columns:1fr}
+}
+@media(max-width:900px){
+ #jh{padding:0 18px 32px}
+ #jh aside{display:none}
+ #jh .layout{display:block}
+ #jh #mobile-nav{display:block;padding:0 20px;margin:0 0 16px}
+ #jh #mobile-nav summary{justify-content:flex-start}
+ #jh #mobile-nav summary svg:last-child{margin-left:auto}
+ #jh .toc{padding:0 0 15px;columns:2}
+ #jh .toc a{break-inside:avoid}
+ #jh .hero{grid-template-columns:1.1fr minmax(305px,1fr);padding:20px;gap:16px}
+ #jh .hero-actions{gap:8px}
+ #jh .hero-actions a{font-size:14px;padding:10px}
+ #jh .exam-days{gap:18px}
+ #jh .exam-days a+a{padding-left:18px}
+ #jh .schedule{padding:18px}
+ #jh .exam-days b{font-size:18px}
+ #jh .lead{padding:0}
+}
+@media(max-width:740px){
+ #jh{padding:0 14px 30px;max-width:620px}
+ #jh .topline{font-size:11px;line-height:1.5;gap:5px;padding:15px 0}
+ #jh .topline nav{gap:6px}
+ #jh .hero{display:flex;flex-direction:column;align-items:stretch;padding:20px 16px 14px;border-radius:19px;gap:20px}
+ #jh h1{font-size:clamp(34px,9.6vw,46px)}
+ #jh .kicker{font-size:10px;gap:7px;margin-bottom:12px}
+ #jh .kicker svg{width:19px;height:19px}
+ #jh .lead p{font-size:15px;margin:12px 0 16px;line-height:1.55}
+ #jh .exam-days{margin-bottom:18px;gap:24px}
+ #jh .exam-days a+a{padding-left:24px}
+ #jh .exam-days span{font-size:12px}
+ #jh .exam-days b{font-size:17px}
+ #jh .hero-actions a{flex:1;gap:6px;min-height:45px;font-size:14px;padding:10px 4px}
+ #jh .hero-actions svg{width:17px!important;height:17px!important}
+ #jh .schedule{padding:14px 15px 15px;border-radius:14px}
+ #jh .switches button{padding:7px 8px}
+ #jh .shortcuts{gap:8px;margin:12px 0 16px}
+ #jh .shortcuts a{padding:12px 3px;gap:6px;flex-direction:column;border-radius:12px;font-size:12px;text-align:center}
+ #jh .shortcuts a>span:first-child{width:30px;height:30px}
+ #jh .shortcuts svg{width:17px;height:17px}
+ #jh .block{border-radius:16px;padding:22px 17px}
+ #jh .block+.block{margin-top:14px}
+ #jh h2{font-size:23px}
+ #jh h3{font-size:17px}
+ #jh article{font-size:15px}
+ #jh article :is(p,ul,ol){line-height:1.68;margin-top:12px}
+ #jh .updates>div{gap:12px;padding:17px 0}
+ #jh .updates h3{font-size:16px;margin-top:1px}
+ #jh .updates p{font-size:14px}
+ #jh .updates time{width:44px;height:52px;font-size:11px;border-radius:10px}
+ #jh .updates time b{font-size:18px}
+ #jh .scroll{margin-top:15px}
+ #jh table{font-size:13px}
+ #jh th,#jh td{padding:10px 7px;overflow-wrap:break-word}
+ #jh .see{gap:7px}
+ #jh .see a{font-size:13px;padding:9px 10px}
+ #jh summary{font-size:15px}
+ #jh .sources,#jh .toc{columns:1}
+ #jh .toc a{font-size:15px;padding:9px}
+ #jh .practice a{font-size:14px}
+ #jh .practice small{font-size:13px}
+ #jh article .foot{font-size:13px}
+}
+@media(max-width:370px){
+ #jh .topline{font-size:10px}
+ #jh .hero-actions a{font-size:13px}
+ #jh .hero-actions svg{display:none}
+ #jh .lead p{font-size:14px}
+ #jh .exam-days{gap:16px}
+ #jh .exam-days a+a{padding-left:16px}
+ #jh .block{padding:18px 13px}
+ #jh .shortcuts a{font-size:11px}
+ #jh .updates time{width:38px}
+ #jh .kicker{letter-spacing:.04em}
+ #jh th,#jh td{font-size:12px;padding:9px 5px}
+}
+#jh .hero{grid-template-columns:minmax(0,1.2fr) minmax(390px,1fr)}
+#jh .schedule{position:relative;isolation:isolate;overflow:hidden;padding:25px 26px}
+#jh .schedule::before{content:"";width:245px;height:245px;position:absolute;right:-122px;top:-125px;border:1px solid #ffffff12;border-radius:50%;box-shadow:0 0 0 25px #ffffff06,0 0 0 60px #ffffff05;z-index:-1}
+#jh .schedule h2{font-size:22px;letter-spacing:-.025em;margin:0 0 15px}
+#jh .switches button{min-height:39px;white-space:nowrap;padding:7px 4px;font-weight:700;font-size:14px}
+#jh .switches button:hover{box-shadow:inset 0 0 0 1px #a79eff}
+#jh .switches button:focus-visible{outline-color:#b1fff0;outline-offset:1px}
+#jh .route h3{font-size:16px;color:#9af4df;margin:17px 0 10px}
+#jh .route ol{list-style:none;counter-reset:steps;padding:0;margin:0}
+#jh .route li{position:relative;color:#f6f6ff;line-height:1.48;font-size:14px;padding:1px 0 12px 35px}
+#jh .route li::before{position:absolute;left:0;top:0;counter-increment:steps;content:counter(steps);display:grid;place-items:center;background:#413c78;width:23px;height:23px;border-radius:50%;font-size:12px;font-weight:700}
+#jh .route li:not(:last-child)::after{content:"";position:absolute;top:23px;bottom:0;left:11px;border-left:1px dashed #ada5e880}
+#jh .route a{display:flex;align-items:center;justify-content:space-between;color:white;font-weight:600;font-size:14px;text-decoration:none;border-top:1px solid #ffffff38;padding-top:13px;margin-top:5px}
+#jh .route a:hover{text-decoration:underline}
+#jh .route a svg{color:#98efda}
+#jh .tip{background:var(--mint);border-radius:14px;padding:16px 20px}
+#jh article .tip,#jh .tip strong{color:var(--green)}
+#jh .practice small{font-weight:400;line-height:1.45}
+#jh .scroll:focus:not(:focus-visible){outline:none}
+#jh th,#jh td{overflow-wrap:anywhere;hyphens:auto}
+@media(max-width:960px){
+ #jh .hero{grid-template-columns:minmax(0,1fr) minmax(330px,1fr);gap:19px;padding:20px}
+ #jh .schedule{padding:19px}
+ #jh .schedule h2{font-size:19px}
+ #jh .exam-days{gap:16px}
+ #jh .exam-days a+a{padding-left:16px}
+ #jh .exam-days b{font-size:17px}
+}
+@media(max-width:740px){
+ #jh .hero{padding:18px 15px 14px;gap:18px}
+ #jh .schedule{padding:17px}
+ #jh .schedule h2{font-size:18px;margin-bottom:12px}
+ #jh .switches button{font-size:13px;min-height:36px}
+ #jh .route h3{margin-top:13px}
+ #jh .route li{font-size:13px;padding:2px 0 11px 31px}
+ #jh .hero-actions a{white-space:nowrap}
+ #jh .hero-actions a:first-child{flex:.85}
+ #jh .tip{padding:14px}
+}
+@media(max-width:370px){
+ #jh .hero{padding:16px 10px 10px}
+ #jh .schedule{padding:14px 11px}
+ #jh .exam-days b{font-size:15px}
+ #jh .schedule h2{font-size:16px}
+ #jh .exam-days{gap:12px}
+ #jh .exam-days a+a{padding-left:12px}
+ #jh .switches button{font-size:12px}
+}
