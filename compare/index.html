@@ -37,7 +37,7 @@ body p,body #cp-primary-footer .cpf-brand p{margin:0;text-align:justify!importan
 .cmp h1 br{display:none}
 .cmp h1 span{position:relative;color:var(--purple);white-space:nowrap}
 .cmp h1 svg{position:absolute;left:1%;width:98%;height:.24em;bottom:-.12em;color:#b6a3ff;opacity:.83;z-index:-1}
-.cmp .intro p{width:fit-content;max-width:100%;margin:20px auto 0;font-size:clamp(1rem,1.3vw,1.125rem);line-height:1.5;letter-spacing:-.012em}
+.cmp .intro p{width:fit-content;max-width:100%;hyphens:none;margin:20px auto 0;font-size:clamp(1rem,1.3vw,1.125rem);line-height:1.5;letter-spacing:-.012em}
 .plane,.hat,.star{position:absolute;pointer-events:none;z-index:-1}
 .plane,.hat{color:var(--lilac);opacity:.76}
 .plane{width:15%;left:-3%;top:13%;height:auto}
@@ -71,21 +71,22 @@ body p,body #cp-primary-footer .cpf-brand p{margin:0;text-align:justify!importan
 .how,.jump{font-size:14px;font-weight:600}
 .how .ic,.jump .ic{width:17px;height:17px}
 .guide-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px}
-.guide{--tone:#5936c7;--wash:#f5f3ff;--deep:#e6dfff;--ring:#ffffff9e;--edge:#e2dcf7;border:1px solid var(--edge);background:var(--paper);border-radius:22px;box-shadow:0 4px 12px #30265406;overflow:hidden;min-width:0}
+.guide{--tone:#5936c7;--wash:#f5f3ff;--deep:#e6dfff;--ring:#ffffff9e;--edge:#e2dcf7;border:1px solid var(--edge);background:var(--paper);border-radius:22px;box-shadow:0 4px 12px #30265406;overflow:hidden;min-width:0;display:flex;flex-direction:column}
 .neet{--tone:#007461;--wash:#edfcf8;--deep:#d1f3e9;--edge:#ccebe4}
 [data-theme=dark] .guide{--tone:#c7b6ff;--wash:#242039;--deep:#392966;--edge:#44396a;--ring:#ffffff16}
 [data-theme=dark] .neet{--tone:#78ebce;--wash:#142b30;--deep:#164542;--edge:#2d4a4c}
-.cmp .cover{overflow:hidden;background:linear-gradient(110deg,var(--wash),var(--deep));display:block;padding:27px 5.2% 28px;color:var(--ink);position:relative;isolation:isolate}
+.cmp .cover{overflow:hidden;background:linear-gradient(110deg,var(--wash),var(--deep));display:flex;flex-direction:column;align-items:start;flex:1;padding:27px 5.2% 28px;color:var(--ink);position:relative;isolation:isolate}
 .cover:before{content:"";width:42%;aspect-ratio:1;position:absolute;border-radius:50%;right:-1%;top:50%;transform:translateY(-50%);z-index:-2;background:radial-gradient(closest-side,transparent 76%,var(--ring) 76.5%,transparent 78%);border:1px solid var(--ring);outline:1px solid var(--ring);outline-offset:24px}
 .cover img{position:absolute;z-index:-1;right:3.5%;width:34%;height:85%;object-fit:contain;top:8%;transition:transform .28s ease;filter:drop-shadow(0 9px 7px #1c0e4e1f)}
 .cmp .cover:hover{text-decoration:none}
 .cover:hover img{transform:translateY(-3px) rotate(2deg) scale(1.03)}
 .cover .badge{background:color-mix(in srgb,var(--paper) 76%,transparent);padding:5px 10px;border-radius:20px;gap:6px;color:var(--tone);font-weight:600;font-size:12px;line-height:1.5}
 .badge .ic{width:16px;height:16px}
+.cover h3 span{white-space:nowrap}
 .cover h3{font-size:clamp(1.27rem,2vw,1.65rem);letter-spacing:-.04em;margin:14px 0 6px;max-width:65%}
 .scope{font-size:14px;display:block;max-width:64%;color:var(--muted);line-height:1.5}
 .scope i{margin:0 2px;font-style:normal}
-.view{color:var(--tone);font-size:15px;line-height:1.5;font-weight:700;margin-top:23px;gap:9px}
+.view{color:var(--tone);font-size:15px;line-height:1.5;font-weight:700;margin-top:auto;padding-top:23px;gap:9px}
 .view .ic{transition:transform .2s}
 .cover:hover .view .ic{transform:translateX(4px)}
 .shortcuts{display:grid;grid-template-columns:1fr 1fr;border-top:1px solid var(--edge);position:relative}
@@ -163,9 +164,9 @@ body p,body #cp-primary-footer .cpf-brand p{margin:0;text-align:justify!importan
  .cmp .field select,.cmp .primary{height:50px}
  .vs{margin-bottom:12px}
  .cmp .cover{padding:22px 5%}
- .cover h3{margin-top:12px;max-width:62%;font-size:1.35rem}
+ .cover h3{margin-top:12px;max-width:62%;font-size:clamp(17px,2.31vw,20px)}
  .cover img{width:37%;right:3%}
- .scope{max-width:60%}
+ .scope{max-width:63%;font-size:12px}
  .steps{display:block}
  .steps>div+div{padding:18px 0 0;border-left:none;border-top:1px solid var(--line);margin-top:17px}
  .questions{gap:5%}
@@ -179,7 +180,8 @@ body p,body #cp-primary-footer .cpf-brand p{margin:0;text-align:justify!importan
  .plane,.hat,.star3{display:none}
  .star1{left:3%;top:24%;width:12px;background:#a287ff}.star2{right:2%;top:44%;width:15px}
  .cmp h1{font-size:clamp(1.83rem,7vw,2.25rem);max-width:14em;margin:auto;line-height:1.23;text-wrap:balance}
- .cmp .intro p{font-size:15px;text-align-last:center;margin:13px auto 0;max-width:31ch}
+ .cmp .intro p{font-size:15px;text-align-last:center;margin:13px auto 0;max-width:100%}
+ .intro p span{display:none}
  #compare-institutes{border-radius:17px;padding:18px;gap:14px;grid-template-columns:1fr}
  .versus{gap:10px}
  .versus .field .ic:first-child{display:block}
@@ -197,7 +199,7 @@ body p,body #cp-primary-footer .cpf-brand p{margin:0;text-align:justify!importan
  .how{font-size:13px;gap:5px;flex:none}
  .cover h3{max-width:68%;font-size:clamp(1.22rem,4.8vw,1.47rem)}
  .scope{max-width:64%;font-size:13px}
- .view{margin-top:19px;font-size:14px}
+ .view{padding-top:19px;font-size:14px}
  .cover img{width:33%;right:2%}
  .guide{border-radius:17px}
  #methodology,.questions{margin-top:36px}
@@ -241,7 +243,7 @@ body p,body #cp-primary-footer .cpf-brand p{margin:0;text-align:justify!importan
 @media(max-width:480px){
  .cmp .guide{border-radius:16px}
  .cmp .cover{padding:20px}
- .cover h3{font-size:1.32rem;max-width:64%;line-height:1.18}
+ .cover h3{font-size:clamp(17px,4.65vw,21px);max-width:64%;line-height:1.22}
  .cover img{width:37%;right:2.5%}
  .scope{font-size:12px;max-width:65%}
  .badge{font-size:11px}
@@ -251,7 +253,7 @@ body p,body #cp-primary-footer .cpf-brand p{margin:0;text-align:justify!importan
  .cmp .shortcuts a{font-size:12px;gap:4px}
  .cmp .pairs button{font-size:11px;padding:8px}
  .cmp .cover{padding:16px}
- .cover h3{font-size:1.16rem}
+ .cover h3{font-size:1.16rem}.cover h3 span{display:block}
  .cmp .intro p{font-size:14px}
  .star{display:none}
 }
@@ -275,7 +277,7 @@ body p,body #cp-primary-footer .cpf-brand p{margin:0;text-align:justify!importan
 </svg>
 <i class="star star1" aria-hidden="true"></i><i class="star star2" aria-hidden="true"></i><i class="star star3" aria-hidden="true"></i>
 <h1>Compare <br><span>JEE &amp; NEET<svg aria-hidden="true" viewBox="0 0 294 15" preserveAspectRatio="none"><path fill="currentColor" d="M2 12Q118-9 289 9c5 1 6 4 0 4Q143 2 5 15Z"/></svg></span> coaching</h1>
-<p>See course fees, batches and study formats side by side.</p>
+<p>See <span>course </span>fees<span>, batches</span> and class formats side by side.</p>
 </div>
 <div id="picker" hidden>
 <form id="compare-institutes" aria-label="Compare coaching institutes">
@@ -307,7 +309,7 @@ body p,body #cp-primary-footer .cpf-brand p{margin:0;text-align:justify!importan
 <a class="cover" id="jee-guide" href="/compare/best-jee-coaching-institutes-in-india/">
 <img width="500" height="500" src="/compare/images/jee-coaching.webp" alt="" fetchpriority="high">
 <span class="badge"><svg viewBox="0 0 24 24" class="ic" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><ellipse cx="12" cy="12" rx="11" ry="4" transform="rotate(45 12 12)"/><ellipse cx="12" cy="12" rx="11" ry="4" transform="rotate(-45 12 12)"/><circle cx="12" cy="12" r="1" fill="currentColor"/></svg>Engineering</span>
-<h3>JEE coaching in India</h3>
+<h3>JEE coaching <span>in India</span></h3>
 <span class="scope">16 institutes <i>·</i> Main &amp; Advanced</span>
 <span class="view">View JEE guide <svg viewBox="0 0 24 24" class="ic" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></span></a>
 <div class="shortcuts"><a href="/compare/best-jee-coaching-institutes-in-india/#fees" aria-label="JEE courses and fees"><svg viewBox="0 0 24 24" class="ic" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 4h11M7 9h11M7 4h3a5 5 0 0 1 0 10H7l8 7"/></svg>Courses &amp; fees</a><a href="/compare/best-jee-coaching-institutes-in-india/#budget" aria-label="JEE budget calculator"><svg viewBox="0 0 24 24" class="ic" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4.5" y="2" width="15" height="20" rx="2"/><path d="M8 6.5h8M8.5 11h.1m3.4 0h.1m3.4 0h.1m-7.1 3.5h.1m3.4 0h.1m3.4 0h.1M8.5 18h.1m3.4 0h.1m3.4 0h.1"/></svg>Budget calculator</a></div>
@@ -316,7 +318,7 @@ body p,body #cp-primary-footer .cpf-brand p{margin:0;text-align:justify!importan
 <a class="cover" id="neet-guide" href="/compare/best-neet-coaching-institutes-in-india/">
 <img width="500" height="500" src="/compare/images/neet-coaching.webp" alt="" fetchpriority="high">
 <span class="badge"><svg viewBox="0 0 24 24" class="ic" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 10C1 3 9 1 12 6c3-5 11-3 9 4M4 15l8 6 8-6M2 12h5l2-3 4 7 2-4h7"/></svg>Medical</span>
-<h3>NEET coaching in India</h3>
+<h3>NEET coaching <span>in India</span></h3>
 <span class="scope">16 institutes <i>·</i> NEET UG</span>
 <span class="view">View NEET guide <svg viewBox="0 0 24 24" class="ic" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></span></a>
 <div class="shortcuts"><a href="/compare/best-neet-coaching-institutes-in-india/#fees" aria-label="NEET courses and fees"><svg viewBox="0 0 24 24" class="ic" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 4h11M7 9h11M7 4h3a5 5 0 0 1 0 10H7l8 7"/></svg>Courses &amp; fees</a><a href="/compare/best-neet-coaching-institutes-in-india/#budget" aria-label="NEET budget calculator"><svg viewBox="0 0 24 24" class="ic" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4.5" y="2" width="15" height="20" rx="2"/><path d="M8 6.5h8M8.5 11h.1m3.4 0h.1m3.4 0h.1m-7.1 3.5h.1m3.4 0h.1m3.4 0h.1M8.5 18h.1m3.4 0h.1m3.4 0h.1"/></svg>Budget calculator</a></div>
