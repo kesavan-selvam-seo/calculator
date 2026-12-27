@@ -1,0 +1,33 @@
+.directory{margin:36px 0 50px}
+.directory input{display:block;width:min(100%,500px);font:inherit;color:inherit;background:var(--paper);padding:12px 18px;border:1px solid var(--line);border-radius:12px;margin:18px 0 6px}
+#count{font-size:.9rem;color:var(--muted)}
+.directory h3{margin:28px 0 14px}
+.tiles{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:10px}
+.tiles a,.layout aside a{display:flex;align-items:center;justify-content:space-between;gap:12px;background:var(--paper);color:var(--ink);padding:15px 18px;border:1px solid var(--line);border-radius:12px;font-size:.94rem;font-weight:600;line-height:1.5}
+.tiles a:after,.layout aside a:after{content:'→';color:var(--accent)}
+.tiles a:hover,.layout aside a:hover{border-color:var(--accent);text-decoration:none;color:var(--accent)}
+.lesson .crumb{flex-wrap:wrap;gap:6px}
+.lesson h1{font-size:clamp(1.85rem,4vw,3.1rem);margin:28px 0 14px}
+.lesson .intro{padding-bottom:32px}
+.lesson .intro p{max-width:800px;color:var(--muted);margin-bottom:14px}
+.lesson .notice{font-size:.89rem}
+.lesson .actions{margin-top:20px}
+.layout{display:grid;grid-template-columns:minmax(0,1fr) minmax(240px,28%);gap:32px;margin-block:34px 60px!important;align-items:start}
+.layout aside{position:sticky;top:94px;max-height:calc(100dvh - 110px);overflow:auto}
+.layout aside h2{font-size:1.16rem;margin-bottom:14px}
+.layout aside a{margin-bottom:7px;padding:10px 13px;font-size:.9rem}
+.lesson #exercises{border:0}
+.lesson #exercises h2{font-size:1.35rem;margin-bottom:18px}
+.lesson .problems article{background:var(--paper);border-radius:16px;border:1px solid var(--line);margin-bottom:16px;padding:24px}
+.lesson .problems h3{line-height:1.5;font-weight:700}
+.lesson .problems ol{display:grid;grid-template-columns:1fr 1fr;gap:10px 36px}
+.lesson .problems summary{padding:10px 0}
+.lesson .problems summary:before{content:'+ ';font-weight:bold}
+.lesson .problems details[open] summary:before{content:'− '}
+.lesson .problems b{color:var(--good)}
+.lesson .problems p{margin-top:8px}
+.checklist li{margin-bottom:12px}
+.checklist a{font-weight:700}
+.checklist p{font-size:.94rem;color:var(--muted)}
+@media(max-width:800px){.layout{grid-template-columns:1fr}.layout aside{position:static;max-height:none}.lesson .problems article{padding:16px}.lesson .problems ol{grid-template-columns:1fr}.lesson .actions a{font-size:.9rem}}
+@media print{#cp-primary-header,#cp-primary-footer,.lesson .actions,.layout aside{display:none!important}.layout{display:block}.problems article{break-inside:avoid}}
