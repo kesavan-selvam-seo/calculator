@@ -43,5 +43,6 @@
 #cp-primary-header .cp-header-education>summary,#cp-primary-header .cp-header-menu-toggle{touch-action:manipulation}
 }
 
+@media(min-width:1101px){#cp-primary-header .cp-header-submenu{max-height:calc(100dvh - 90px);overflow-y:auto}}
 /* Keep the full menu within narrower desktop widths. */
 @media(min-width:1101px) and (max-width:1260px){#cp-primary-header .cp-header-inner{gap:12px}#cp-primary-header .cp-header-link,#cp-primary-header .cp-header-education>summary{padding:.5rem .62rem!important}}

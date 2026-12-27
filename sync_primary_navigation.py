@@ -5,7 +5,7 @@ import re
 import sys
 from sync_primary_footer import transform_footer, validate_footer
 ROOT=Path(__file__).resolve().parent
-PUBLIC={"compare","about","advertise","blog","calculators","categories","contact","difference-between","disclaimer","english","exam-tools","full-forms","jee","jee-main","jee-advanced","ncert-solutions","periodic-table","privacy-policy","riddles","terms-conditions","worksheets","sitemap"}
+PUBLIC={"aptitude","compare","about","advertise","blog","calculators","categories","contact","difference-between","disclaimer","english","exam-tools","full-forms","jee","jee-main","jee-advanced","ncert-solutions","periodic-table","privacy-policy","riddles","terms-conditions","worksheets","sitemap"}
 TEMPLATE=(ROOT/"assets/components/primary-header.html").read_text(encoding="utf-8").strip()
 CSS='<link rel="stylesheet" href="/assets/css/primary-header.css?v=2">'
 JS='<script src="/assets/js/primary-header.js?v=5" defer></script>'
