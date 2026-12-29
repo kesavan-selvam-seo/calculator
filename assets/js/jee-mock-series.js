@@ -93,23 +93,36 @@ function initPastPapers(){
  const papers=Array.from(slot.options),sessionKey='cp-pyq-clock-v1';
  let loop,deadline=0;
  const note=$('shiftNote'),right=$('right'),wrong=$('wrong'),total=$('total');
+ const review=$('pyReview'),clock=$('clockPanel'),finish=$('shiftFinish');
+ function checkAnswers(){
+   review.open=true;
+   $('pySummary').focus({preventScroll:true});
+   review.scrollIntoView({block:'start'});
+ }
  function grade(){
+   total.dataset.error='false';
+   if(right.validity?.badInput||wrong.validity?.badInput){
+     total.dataset.error='true';total.textContent='Use whole numbers from 0 to 75.';return;
+   }
+   if(!right.value&&!wrong.value){total.textContent='';return}
    const c=Number(right.value),w=Number(wrong.value);
    if(!right.value||!wrong.value){total.textContent='Enter both counts, including zeros.';return}
    if(!Number.isInteger(c)||!Number.isInteger(w)||c<0||w<0||c+w>75){
-     total.textContent='Use whole numbers from 0 to 75. The two counts cannot total more than 75.';return
+     total.dataset.error='true';total.textContent='Enter whole numbers that add up to 75 or less.';return
    }
    const accuracy=c+w?(100*c/(c+w)).toFixed(1)+'% accuracy':'No attempts';
-   total.textContent=(4*c-w)+' / 300 · '+(75-c-w)+' skipped · '+accuracy;
+   total.textContent='Your score is '+(4*c-w)+' / 300 · '+(75-c-w)+' skipped · '+accuracy;
  }
  function update(){
    const paper=slot.selectedOptions[0];
    $('shiftPdf').href=paper.value;
    $('shiftKey').href=paper.dataset.key;
-   $('shiftKey').textContent='NTA answer key · page '+paper.dataset.page+' ↗';
-   $('paperTip').textContent=Number(year.value)<2025
-     ? 'For a 2027-style attempt, select five of the ten numerical questions per subject in advance.'+(year.value==='2022'?' NTA labels these keys “Provisional Final Key”.':'')
-     : 'Attempt 20 MCQs and 5 numerical questions per subject. Use the key that matches this PDF.';
+   $('shiftKey').textContent='Open NTA answer key · page '+paper.dataset.page+' ↗';
+   $('keyFor').textContent=paper.textContent;
+   $('keyHelp').textContent='Go to page '+paper.dataset.page+' and match the question IDs. Enter both counts below, including any zeros.'+(year.value==='2022'?' NTA labels this file “Provisional Final Key”.':'');
+   review.open=false;
+   $('paperTip').hidden=Number(year.value)>=2025;
+   $('paperTip').textContent='For 2027 practice, pick five of the ten numerical questions per subject before starting. Attempt all 20 MCQs in each subject.';
    right.value=wrong.value=total.textContent='';
    display.textContent='180:00';
  }
@@ -122,26 +135,34 @@ function initPastPapers(){
    clearInterval(loop);deadline=0;
    year.disabled=slot.disabled=start.disabled=false;stopBtn.hidden=true;
    try{sessionStorage.removeItem(sessionKey)}catch{}
-   note.textContent='This timer runs separately from the online test.';
+   clock.hidden=true;start.hidden=false;
+   note.textContent='Use the optional timer for exam practice.';
  }
  function refresh(){
    const seconds=Math.max(0,Math.ceil((deadline-Date.now())/1000));
    display.textContent=seconds?Math.floor(seconds/60)+':'+String(seconds%60).padStart(2,'0'):'Time is up';
-   if(!seconds){stopClock();note.textContent='Time is up. Use the answer key below to check your work.'}
+   if(!seconds){stopClock();review.open=true;note.textContent='Time is up. Check your answers in step 3.'}
  }
  function runClock(end){
-   deadline=end;
+   deadline=end;clock.hidden=false;start.hidden=true;
    year.disabled=slot.disabled=start.disabled=true;stopBtn.hidden=false;
    try{
      sessionStorage.setItem(sessionKey,JSON.stringify({paper:slot.value,end}));
-     note.textContent='The timer continues after a refresh in this tab. Keep your answers on paper.';
+     note.textContent='Timer running. Keep this tab open while you solve the PDF.';
    }catch{note.textContent='Storage unavailable. Keep this tab open without refreshing.'}
    loop=setInterval(refresh,500);refresh();
  }
  year.onchange=loadYear;slot.onchange=update;
  right.oninput=wrong.oninput=grade;
- start.onclick=()=>{if(!deadline)runClock(Date.now()+10800000)};
- stopBtn.onclick=()=>{stopClock();display.textContent='180:00'};
+ start.onclick=()=>{
+   if(!deadline){review.open=false;runClock(Date.now()+10800000);finish.focus({preventScroll:true})}
+ };
+ finish.onclick=()=>{
+   stopClock();
+   note.textContent='Practice finished. Check your answers below.';
+   checkAnswers();
+ };
+ stopBtn.onclick=()=>{stopClock();display.textContent='180:00';start.focus({preventScroll:true})};
  loadYear();
  let saved;
  try{saved=JSON.parse(sessionStorage.getItem(sessionKey)||'null')}catch{}
