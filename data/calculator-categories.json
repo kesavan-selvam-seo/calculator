@@ -4,8 +4,14 @@
     "astrology-numerology": {
       "label": "Astrology & Numerology",
       "category_url": "/categories/astrology-numerology/",
-      "seo_topics": "zodiac sign, Rasi, Nakshatra, Lagna, life path, Mulank, name numerology and personal year.",
+      "seo_topics": "birth chart, zodiac sign, Rasi, Nakshatra, Lagna, life path, Mulank, name numerology and personal year.",
       "tools": [
+        {
+          "slug": "birth-chart-calculator",
+          "name": "Birth Chart Calculator",
+          "icon": "☉",
+          "description": "Estimate tropical Sun, Moon and rising signs from birth details."
+        },
         {
           "slug": "zodiac-sign-calculator",
           "name": "Zodiac Sign Calculator",
