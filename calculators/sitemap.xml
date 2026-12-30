@@ -2,7 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://www.calcuportal.com/calculators/</loc>
-    <lastmod>2026-12-30</lastmod>
+    <lastmod>2026-12-31</lastmod>
   </url>
   <url>
     <loc>https://www.calcuportal.com/calculators/401k-calculator/</loc>
@@ -43,6 +43,10 @@
   <url>
     <loc>https://www.calcuportal.com/calculators/apr-calculator/</loc>
     <lastmod>2026-12-30</lastmod>
+  </url>
+  <url>
+    <loc>https://www.calcuportal.com/calculators/atal-pension-yojana-calculator/</loc>
+    <lastmod>2026-12-31</lastmod>
   </url>
   <url>
     <loc>https://www.calcuportal.com/calculators/attendance-calculator/</loc>
@@ -257,6 +261,10 @@
     <lastmod>2026-12-13</lastmod>
   </url>
   <url>
+    <loc>https://www.calcuportal.com/calculators/crs-calculator/</loc>
+    <lastmod>2026-12-31</lastmod>
+  </url>
+  <url>
     <loc>https://www.calcuportal.com/calculators/cubic-meters-to-liters/</loc>
     <lastmod>2026-12-13</lastmod>
   </url>
@@ -267,6 +275,14 @@
   <url>
     <loc>https://www.calcuportal.com/calculators/cylinder-volume-calculator/</loc>
     <lastmod>2026-12-13</lastmod>
+  </url>
+  <url>
+    <loc>https://www.calcuportal.com/calculators/d10-chart-calculator/</loc>
+    <lastmod>2026-12-31</lastmod>
+  </url>
+  <url>
+    <loc>https://www.calcuportal.com/calculators/d9-chart-calculator/</loc>
+    <lastmod>2026-12-31</lastmod>
   </url>
   <url>
     <loc>https://www.calcuportal.com/calculators/date-calculator/</loc>
@@ -421,6 +437,10 @@
     <lastmod>2026-12-30</lastmod>
   </url>
   <url>
+    <loc>https://www.calcuportal.com/calculators/german-grade-calculator/</loc>
+    <lastmod>2026-12-31</lastmod>
+  </url>
+  <url>
     <loc>https://www.calcuportal.com/calculators/gold-calculator/</loc>
     <lastmod>2026-12-30</lastmod>
   </url>
@@ -553,6 +573,10 @@
     <lastmod>2026-12-13</lastmod>
   </url>
   <url>
+    <loc>https://www.calcuportal.com/calculators/kseb-bill-calculator/</loc>
+    <lastmod>2026-12-31</lastmod>
+  </url>
+  <url>
     <loc>https://www.calcuportal.com/calculators/kw-to-horsepower/</loc>
     <lastmod>2026-12-13</lastmod>
   </url>
@@ -583,6 +607,10 @@
   <url>
     <loc>https://www.calcuportal.com/calculators/liters-per-100km-to-mpg/</loc>
     <lastmod>2026-12-13</lastmod>
+  </url>
+  <url>
+    <loc>https://www.calcuportal.com/calculators/lo-shu-grid-calculator/</loc>
+    <lastmod>2026-12-31</lastmod>
   </url>
   <url>
     <loc>https://www.calcuportal.com/calculators/loan-emi-calculator/</loc>
@@ -707,6 +735,10 @@
   <url>
     <loc>https://www.calcuportal.com/calculators/nps-calculator/</loc>
     <lastmod>2026-12-30</lastmod>
+  </url>
+  <url>
+    <loc>https://www.calcuportal.com/calculators/nps-vatsalya-calculator/</loc>
+    <lastmod>2026-12-31</lastmod>
   </url>
   <url>
     <loc>https://www.calcuportal.com/calculators/nsc-calculator/</loc>
@@ -873,6 +905,10 @@
     <lastmod>2026-12-30</lastmod>
   </url>
   <url>
+    <loc>https://www.calcuportal.com/calculators/resin-calculator/</loc>
+    <lastmod>2026-12-31</lastmod>
+  </url>
+  <url>
     <loc>https://www.calcuportal.com/calculators/resistor-calculator/</loc>
     <lastmod>2026-12-30</lastmod>
   </url>
@@ -935,6 +971,10 @@
   <url>
     <loc>https://www.calcuportal.com/calculators/scientific-notation-calculator/</loc>
     <lastmod>2026-12-13</lastmod>
+  </url>
+  <url>
+    <loc>https://www.calcuportal.com/calculators/scss-calculator/</loc>
+    <lastmod>2026-12-31</lastmod>
   </url>
   <url>
     <loc>https://www.calcuportal.com/calculators/shelf-life-calculator/</loc>
@@ -1013,6 +1053,10 @@
     <lastmod>2026-12-30</lastmod>
   </url>
   <url>
+    <loc>https://www.calcuportal.com/calculators/strike-rate-calculator/</loc>
+    <lastmod>2026-12-31</lastmod>
+  </url>
+  <url>
     <loc>https://www.calcuportal.com/calculators/subnet-calculator/</loc>
     <lastmod>2026-12-30</lastmod>
   </url>
@@ -1027,6 +1071,14 @@
   <url>
     <loc>https://www.calcuportal.com/calculators/tdee-calculator/</loc>
     <lastmod>2026-12-13</lastmod>
+  </url>
+  <url>
+    <loc>https://www.calcuportal.com/calculators/tds-calculator/</loc>
+    <lastmod>2026-12-31</lastmod>
+  </url>
+  <url>
+    <loc>https://www.calcuportal.com/calculators/tds-interest-calculator/</loc>
+    <lastmod>2026-12-31</lastmod>
   </url>
   <url>
     <loc>https://www.calcuportal.com/calculators/term-insurance-calculator/</loc>
@@ -1073,6 +1125,10 @@
     <lastmod>2026-12-30</lastmod>
   </url>
   <url>
+    <loc>https://www.calcuportal.com/calculators/tneb-bill-calculator/</loc>
+    <lastmod>2026-12-31</lastmod>
+  </url>
+  <url>
     <loc>https://www.calcuportal.com/calculators/ulip-calculator/</loc>
     <lastmod>2026-12-30</lastmod>
   </url>
@@ -1117,6 +1173,10 @@
     <lastmod>2026-12-30</lastmod>
   </url>
   <url>
+    <loc>https://www.calcuportal.com/calculators/xat-score-calculator/</loc>
+    <lastmod>2026-12-31</lastmod>
+  </url>
+  <url>
     <loc>https://www.calcuportal.com/calculators/xirr-calculator/</loc>
     <lastmod>2026-12-30</lastmod>
   </url>
@@ -1127,65 +1187,5 @@
   <url>
     <loc>https://www.calcuportal.com/calculators/zodiac-sign-calculator/</loc>
     <lastmod>2026-12-13</lastmod>
-  </url>
-  <url>
-    <loc>https://www.calcuportal.com/calculators/scss-calculator/</loc>
-    <lastmod>2026-12-31</lastmod>
-  </url>
-  <url>
-    <loc>https://www.calcuportal.com/calculators/atal-pension-yojana-calculator/</loc>
-    <lastmod>2026-12-31</lastmod>
-  </url>
-  <url>
-    <loc>https://www.calcuportal.com/calculators/nps-vatsalya-calculator/</loc>
-    <lastmod>2026-12-31</lastmod>
-  </url>
-  <url>
-    <loc>https://www.calcuportal.com/calculators/tds-calculator/</loc>
-    <lastmod>2026-12-31</lastmod>
-  </url>
-  <url>
-    <loc>https://www.calcuportal.com/calculators/tds-interest-calculator/</loc>
-    <lastmod>2026-12-31</lastmod>
-  </url>
-  <url>
-    <loc>https://www.calcuportal.com/calculators/resin-calculator/</loc>
-    <lastmod>2026-12-31</lastmod>
-  </url>
-  <url>
-    <loc>https://www.calcuportal.com/calculators/strike-rate-calculator/</loc>
-    <lastmod>2026-12-31</lastmod>
-  </url>
-  <url>
-    <loc>https://www.calcuportal.com/calculators/kseb-bill-calculator/</loc>
-    <lastmod>2026-12-31</lastmod>
-  </url>
-  <url>
-    <loc>https://www.calcuportal.com/calculators/tneb-bill-calculator/</loc>
-    <lastmod>2026-12-31</lastmod>
-  </url>
-  <url>
-    <loc>https://www.calcuportal.com/calculators/lo-shu-grid-calculator/</loc>
-    <lastmod>2026-12-31</lastmod>
-  </url>
-  <url>
-    <loc>https://www.calcuportal.com/calculators/d9-chart-calculator/</loc>
-    <lastmod>2026-12-31</lastmod>
-  </url>
-  <url>
-    <loc>https://www.calcuportal.com/calculators/d10-chart-calculator/</loc>
-    <lastmod>2026-12-31</lastmod>
-  </url>
-  <url>
-    <loc>https://www.calcuportal.com/calculators/crs-calculator/</loc>
-    <lastmod>2026-12-31</lastmod>
-  </url>
-  <url>
-    <loc>https://www.calcuportal.com/calculators/xat-score-calculator/</loc>
-    <lastmod>2026-12-31</lastmod>
-  </url>
-  <url>
-    <loc>https://www.calcuportal.com/calculators/german-grade-calculator/</loc>
-    <lastmod>2026-12-31</lastmod>
   </url>
 </urlset>
