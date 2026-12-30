@@ -4,7 +4,7 @@
     "astrology-numerology": {
       "label": "Astrology & Numerology",
       "category_url": "/categories/astrology-numerology/",
-      "seo_topics": "birth chart, zodiac sign, Rasi, Nakshatra, Lagna, life path, Mulank, name numerology and personal year.",
+      "seo_topics": "birth chart, zodiac sign, Rasi, Nakshatra, Lagna, life path, Mulank, name numerology and personal year, Lo Shu grid, D9 Navamsa and D10 Dashamsa.",
       "tools": [
         {
           "slug": "birth-chart-calculator",
@@ -53,6 +53,24 @@
           "name": "Personal Year Number Calculator",
           "icon": "📅",
           "description": "Find your personal year number for a selected year using your birth date and numerology rules."
+        },
+        {
+          "slug": "lo-shu-grid-calculator",
+          "name": "Lo Shu Grid Calculator",
+          "icon": "🔢",
+          "description": "Build a traditional Lo Shu numerology grid from your date of birth and see repeated and missing digits, using the raw date-digit method. For cultural."
+        },
+        {
+          "slug": "d9-chart-calculator",
+          "name": "D9 Chart Calculator (Navamsa)",
+          "icon": "✧",
+          "description": "Convert supplied sidereal planetary degrees into the traditional D9 Navamsa divisional signs and optional whole-sign houses. Educational and entertainment."
+        },
+        {
+          "slug": "d10-chart-calculator",
+          "name": "D10 Chart Calculator (Dashamsa)",
+          "icon": "✧",
+          "description": "Convert supplied sidereal planetary degrees into the traditional D10 Dashamsa divisional signs and optional whole-sign houses. Educational and."
         }
       ]
     }
