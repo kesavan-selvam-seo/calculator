@@ -105,7 +105,7 @@ function setup(calculate){
   result.replaceChildren();canvas.hidden=true
   try{
    let args=Array.from(form.querySelectorAll('input,select,textarea'),el=>{
-    let s=el.value.trim()
+    let s=el.dataset?.verbatim==="true"?el.value:el.value.trim()
     check(s,'Please fill in every field.')
     if(el.type==='number')return +s
     if(el.type==='date')return day(s)
