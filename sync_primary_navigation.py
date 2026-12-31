@@ -14,6 +14,7 @@ LINKS=("/calculators/","/exam-tools/","/compare/","/blog/","/about/","/contact/"
 LEGACY=re.compile(r"menu-toggle|mobile-nav-panel|quick-search-btn|theme-toggle-btn|theme-btn|theme-icon|menu-btn|primary-nav|nav-links|nav-center|themeToggle|mobileNav|navToggle|menuToggle|themeButton|darkModeToggle|nav-menu|navbar-toggle",re.I)
 SKIP=re.compile(r'<meta\b[^>]*(?:\bnoindex\b|http-equiv\s*=\s*["\']refresh)',re.I)
 HEADER=re.compile(r'<header\b[^>]*id="cp-primary-header"[^>]*>[\s\S]*?</header>',re.I)
+HEADER_LEGACY = re.compile(r'<div\b[^>]*data-cp-legacy-header[^>]*>\s*<header\b[^>]*>[\s\S]*?</header>', re.I)
 def pages():
     yield ROOT/"index.html"
     for name in sorted(PUBLIC):
@@ -56,6 +57,15 @@ def transform(source,path):
             result=source[:start+h.start()]+markup+shim+source[start+h.end():]
         else:
             result=source[:start]+markup+source[start:]
+    # Some pages keep the original header hidden for legacy menu controls.
+    if "data-cp-legacy-header" in result:
+        def label_legacy_logo(match):
+            return re.sub(
+                r'<img\b(?=[^>]*\ssrc="/logo\.png")[^>]*>',
+                lambda image: image.group().replace(' alt=""', ' alt="CalcuPortal logo"'),
+                match.group(), flags=re.I,
+            )
+        result = HEADER_LEGACY.sub(label_legacy_logo, result)
     # Insert footer CSS before normalizing the header script so repeated runs are stable.
     result = transform_footer(result)
     # Keep only the current shared script version on generated pages.
