@@ -107,9 +107,10 @@
 .et-guide h2{font-size:clamp(1.35rem,2.4vw,1.8rem);margin:0 0 14px}
 .et-guide-intro h2{font-size:clamp(1.65rem,3vw,2.25rem);margin-top:8px}
 .et-guide h3{font-size:1.12rem;margin:22px 0 8px}
+.exam-directory p,.exam-directory .et-copy li{text-align:justify;text-align-last:start;hyphens:auto;overflow-wrap:break-word}
 .et-guide p,.et-copy li{margin:0 0 14px;font-size:1rem;line-height:1.75;color:var(--muted)}
 .et-guide strong,.et-guide b{color:var(--ink)}
-.et-guide-layout{display:grid;grid-template-columns:235px minmax(0,1fr);align-items:start;gap:clamp(28px,5vw,70px)}
+.et-guide-layout{display:grid;grid-template-columns:minmax(0,1fr) 235px;align-items:start;gap:clamp(28px,5vw,70px)}
 .et-contents{display:grid;gap:12px;background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:20px;position:sticky;top:100px;font-size:.92rem;line-height:1.45}
 .et-contents strong{font-size:1rem}
 .et-copy{min-width:0;max-width:810px}
@@ -131,6 +132,10 @@
 .et-copy summary::after{content:'+';color:var(--link);font-size:1.25rem;line-height:1.2}
 .et-copy details[open] summary::after{content:'−'}
 .et-back{display:inline-block;margin-top:10px}
+@media(min-width:881px){
+ .et-guide-layout>.et-contents{grid-column:2;grid-row:1}
+ .et-guide-layout>.et-copy{grid-column:1;grid-row:1}
+}
 @media(max-width:880px){
  .et-guide-layout{grid-template-columns:minmax(0,1fr)}
  .et-contents{position:static;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;padding:16px}
