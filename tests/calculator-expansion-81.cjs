@@ -3,7 +3,13 @@ const fs=require('node:fs'),vm=require('node:vm'),assert=require('node:assert/st
 const ctx=vm.createContext({TextEncoder,TextDecoder,atob,btoa})
 for(const f of ['compute','extended'])vm.runInContext(fs.readFileSync('calculators/'+f+'.js','utf8'),ctx)
 const project401k = require('../calculators/401k-calculator/projection.js')
+const annuityPayout = require('../calculators/annuity-payout-calculator/payout.js')
 const run=(slug,args)=>{
+ if(slug==='annuity-payout'){
+   const [fund,rate,years,reserve]=args
+   const {payment,total}=annuityPayout({fund,rate,years,reserve})
+   return [payment,total,reserve]
+ }
  if(slug==='401k'){
    const [balance,salary,rate,match,cap,growth,years]=args
    return [project401k({balance,salary,rate,match,cap,growth,age:45,retire:45+years,periods:1}).at(-1).balance]
@@ -134,3 +140,35 @@ for(const [age,limit] of [[49,25500],[50,34000],[59,34000],[60,37250],[63,37250]
 assert.equal(plan({...high,catchUp:false}).employee,25500)
 assert.equal(plan({...high,match:200,cap:100}).employer,49500)
 assert.equal(plan({salary:10000,rate:90,cap:100,match:100}).employer,1000)
+
+// Fixed-term payout examples and cash flow reconciliation.
+const baseAnnuity={fund:300000,rate:4,years:20}
+const level=annuityPayout(baseAnnuity)
+assert.equal(level.payment.toFixed(2),'1817.94')
+assert.equal(level.total.toFixed(2),'436305.84')
+assert.equal(level.interest.toFixed(2),'136305.84')
+assert.equal(annuityPayout({...baseAnnuity,due:true}).payment.toFixed(2),'1811.90')
+assert.equal(annuityPayout({...baseAnnuity,reserve:50000}).payment.toFixed(2),'1681.62')
+assert.equal(annuityPayout({...baseAnnuity,reserve:300000}).payment.toFixed(2),'1000.00')
+assert.equal(annuityPayout({payment:2000,years:20,rate:4}).fund.toFixed(2),'330043.72')
+for(const frequency of [1,2,4,12]) for(const due of [false,true]) for(const rate of [0,0.000001,4,9]){
+  const opts={frequency,due,rate,years:20,reserve:50000}
+  const projected=annuityPayout({...opts,fund:300000})
+  const reverse=annuityPayout({...opts,payment:projected.payment})
+  assert(Math.abs(reverse.fund-300000)<0.00001)
+  let balance=300000
+  for(const row of projected.rows){
+    for(let p=0;p<frequency;p++){
+      if(due) balance-=projected.payment
+      balance*=1+rate/(100*frequency)
+      if(!due) balance-=projected.payment
+    }
+    assert(Math.abs(balance-row.closing)<0.00001)
+    assert(Math.abs(row.opening+row.interest-row.annual-row.closing)<0.00001)
+  }
+  assert.equal(projected.rows.at(-1).closing,opts.reserve)
+}
+for(const invalid of [{rate:-1},{years:0},{years:1.5},{reserve:300001},{frequency:0},{fund:NaN}]){
+  assert.throws(()=>annuityPayout({...baseAnnuity,...invalid}))
+}
+console.log('Annuity payouts, reverse estimates, 32 schedules and range checks passed')

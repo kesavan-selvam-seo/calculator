@@ -1,31 +1,143 @@
 <!doctype html><html lang="en"><head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Annuity Payout Calculator Online | CalcuPortal</title><meta name="description" content="Find a level monthly withdrawal for a fixed number of years. Try the Annuity Payout Calculator with editable inputs.">
+<title>Annuity Payout Calculator – Estimate Monthly Payments</title>
+<meta name="description" content="Estimate fixed-term annuity payments from a lump sum or find the fund needed for a target income. Compare payout terms and download a yearly balance schedule.">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="CalcuPortal">
+<meta property="og:title" content="Annuity Payout Calculator – Estimate Monthly Payments">
+<meta property="og:description" content="Estimate fixed-term annuity payments from a lump sum or find the fund needed for a target income. Compare payout terms and download a yearly balance schedule.">
+<meta property="og:url" content="https://www.calcuportal.com/calculators/annuity-payout-calculator/">
+<meta property="og:image" content="https://www.calcuportal.com/logo.png">
+<meta name="twitter:card" content="summary">
 <link rel="canonical" href="https://www.calcuportal.com/calculators/annuity-payout-calculator/"><link rel="icon" href="/favicon.png">
 <link rel="stylesheet" href="/assets/css/primary-header.css?v=2"><link rel="stylesheet" href="/assets/css/primary-footer.css?v=1">
-<link rel="stylesheet" href="../tools.css">
-<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "WebApplication", "name": "Annuity Payout Calculator", "url": "https://www.calcuportal.com/calculators/annuity-payout-calculator/", "description": "Find a level monthly withdrawal for a fixed number of years.", "operatingSystem": "Any", "applicationCategory": "UtilitiesApplication", "offers": {"@type": "Offer", "price": 0, "priceCurrency": "INR"}}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.calcuportal.com/"}, {"@type": "ListItem", "position": 2, "name": "Calculators", "item": "https://www.calcuportal.com/calculators/"}, {"@type": "ListItem", "position": 3, "name": "Annuity Payout Calculator", "item": "https://www.calcuportal.com/calculators/annuity-payout-calculator/"}]}]}</script><script src="/assets/js/primary-header.js?v=5" defer></script></head>
+<link rel="stylesheet" href="./payout.css">
+<noscript><style>.tool,.dynamic,.try{display:none}</style></noscript>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebApplication","name":"Annuity Payout Calculator","url":"https://www.calcuportal.com/calculators/annuity-payout-calculator/","description":"Estimate fixed-term annuity payments from a lump sum or find the fund needed for a target income. Compare payout terms and download a yearly balance schedule.","operatingSystem":"Any","applicationCategory":"FinanceApplication","offers":{"@type":"Offer","price":0,"priceCurrency":"USD"},"@id":"https://www.calcuportal.com/calculators/annuity-payout-calculator/#tool","alternateName":"Fixed Term Annuity Payment Calculator","browserRequirements":"Requires JavaScript","inLanguage":"en","publisher":{"@type":"Organization","name":"CalcuPortal","url":"https://www.calcuportal.com/"},"featureList":["Calculate a fixed payout","Find the required starting fund","Compare payment timing and terms","Download annual balances as CSV"]},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://www.calcuportal.com/"},{"@type":"ListItem","position":2,"name":"Calculators","item":"https://www.calcuportal.com/calculators/"},{"@type":"ListItem","position":3,"name":"Annuity Payout Calculator","item":"https://www.calcuportal.com/calculators/annuity-payout-calculator/"}]},{"@type":"FAQPage","@id":"https://www.calcuportal.com/calculators/annuity-payout-calculator/#questions","mainEntity":[{"@type":"Question","name":"How much does a $100,000 annuity pay per month?","acceptedAnswer":{"@type":"Answer","text":"At a nominal 4% annual rate compounded monthly, $100,000 provides about $605.98 per month for 20 years. A 10-year term pays $1,012.45 a month. Both examples assume month-end payments and a zero ending balance."}},{"@type":"Question","name":"How much would a $500,000 annuity pay over 20 years?","acceptedAnswer":{"@type":"Answer","text":"At 4% compounded monthly, a $500,000 starting fund provides an estimated $3,029.90 at the end of each month for 20 years. At 0%, the same fund provides $2,083.33 per month before rounding adjustments."}},{"@type":"Question","name":"How much do I need for $2,000 a month?","acceptedAnswer":{"@type":"Answer","text":"Choose Find starting fund and enter a target payout of $2,000. At 4% compounded monthly for 20 years, with month-end payments and no reserve, the required fund is about $330,043.72."}},{"@type":"Question","name":"Can I calculate a monthly payout in Indian rupees?","acceptedAnswer":{"@type":"Answer","text":"Yes. Choose INR and enter your fund in rupees. At 4% compounded monthly for 20 years, ₹10,00,000 gives about ₹6,059.80 a month and ₹1,00,00,000 gives about ₹60,598.03, assuming month-end payments and no reserve. These are illustrations, not insurer rates."}},{"@type":"Question","name":"What is an annuity due?","acceptedAnswer":{"@type":"Answer","text":"An annuity due pays at the beginning of each period. The first payment is immediate. An ordinary annuity pays at the end of each period. With a positive return, withdrawing earlier reduces the payment a given fund can support."}},{"@type":"Question","name":"Can I keep my principal intact?","acceptedAnswer":{"@type":"Answer","text":"Set the ending reserve equal to the starting fund. At a constant 4% nominal rate, a $300,000 fund pays $1,000 at each month-end and ends with $300,000. Inflation may reduce the purchasing power of that balance."}},{"@type":"Question","name":"Are taxes, inflation or insurance fees included?","acceptedAnswer":{"@type":"Answer","text":"No. The amounts are before tax and remain level in the selected currency. You can enter a rate after ongoing fees if you have one. The calculator does not model changes in investment returns, surrender charges or inflation adjustments."}},{"@type":"Question","name":"Does the calculator estimate lifetime annuity income?","acceptedAnswer":{"@type":"Answer","text":"It models withdrawals for a chosen number of years. For lifetime income, an insurer needs to price the contract using factors such as age, the number of people covered and the benefits selected. A fixed-term result is not a lifetime quote."}}]}]}</script>
+<script src="/assets/js/primary-header.js?v=5" defer></script>
+<script src="./payout.js" defer></script>
+<script src="./calculator.js" defer></script>
+</head>
 <body>
 
   <!-- Header -->
   <header id="cp-primary-header" data-cp-header="v1"><div class="cp-header-inner"><a class="cp-header-brand" href="/" aria-label="CalcuPortal Home"><img src="/logo.png" width="44" height="44" alt="CalcuPortal logo"><span aria-hidden="true">CalcuPortal</span></a><nav id="cp-primary-menu" class="cp-primary-menu" aria-label="Main navigation"><a class="cp-header-link" href="/">Home</a><a class="cp-header-link" href="/calculators/" aria-current="page">Calculators</a><a class="cp-header-link" href="/exam-tools/">Exam Tools</a><details class="cp-header-education"><summary><span>Education</span><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></summary><div class="cp-header-submenu"><a href="/ncert-solutions/">NCERT Solutions</a><a href="/worksheets/">Worksheets</a><a href="/english/">English</a><a href="/difference-between/">Difference Between</a><a href="/periodic-table/">Periodic Table</a><a href="/jee-main/">JEE Main</a><a href="/jee-advanced/">JEE Advanced</a><a href="/full-forms/">Full Forms</a><a href="/blog/education/">Education Guides</a><a href="/riddles/">Riddles &amp; Puzzles</a></div></details><a class="cp-header-link" href="/compare/">Compare</a><a class="cp-header-link" href="/blog/">Blog</a><a class="cp-header-link" href="/about/">About</a><a class="cp-header-link" href="/contact/">Contact</a></nav><div class="cp-header-actions"><a class="cp-header-search" href="/#hero-search-input" aria-label="Search CalcuPortal"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m16 16 5 5"/></svg><span>Search</span><kbd>⌘K</kbd></a><button class="cp-header-theme" type="button" aria-label="Toggle dark/light theme"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3a9 9 0 1 0 9 9 7 7 0 0 1-9-9Z"/></svg></button><button class="cp-header-menu-toggle" type="button" aria-controls="cp-primary-menu" aria-expanded="false" aria-label="Open navigation"><svg width="23" height="23" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 6h18M3 12h18M3 18h18"/></svg></button></div></div></header>
 
   
-<main id="main-content"><div id="cpcalc">
-<nav aria-label="Breadcrumb"><a href="/">Home</a> / <a href="/calculators/">Calculators</a> / Annuity Payout Calculator</nav>
-<h1>Annuity Payout Calculator</h1><p>Find a level monthly withdrawal for a fixed number of years.</p><small>Sample inputs only. Verify rates and rules before making financial decisions.</small>
-<div class="toolbox"><form id="cpform" autocomplete="off"><h2>Your inputs</h2><label>Starting fund<input type="number" min="1" max="1e13" step="any" value="300000" required></label>
-<label>Nominal annual return %<input type="number" min="0" max="60" step="any" value="4" required></label>
-<label>Payout years<input type="number" min="1" max="100" step="1" value="20" required></label>
-<label>Ending reserve<input type="number" min="0" max="1e13" step="any" value="0" required></label>
-
-<button type="submit">Calculate</button><button type="reset">Reset example</button></form>
-<aside><h2>Result</h2><canvas hidden width="640" height="360" aria-label="Function graph"></canvas>
-<div id="answer" style="white-space:pre-wrap;overflow-wrap:anywhere" role="status" aria-live="polite"></div><noscript>Enable JavaScript to calculate.</noscript></aside></div>
-<article><h2>How it works</h2><p>Subtract the discounted reserve from the starting fund and divide by the present value of one unit paid monthly. This is a fixed-term projection without lifetime guarantees.</p></article>
-<article><h2>Example result</h2><p>Monthly payout = 1,817.940988. Total payments = 436,305.837096. Final reserve = 0.</p><small>The result uses the example values shown when you reset the form.</small></article>
-<article><h2>Related calculators</h2><a href="/calculators/annuity-calculator/">Annuity Calculator</a><a href="/calculators/present-value-calculator/">Present Value Calculator</a><a href="/calculators/bond-calculator/">Bond Price Calculator</a><a href="/calculators/">All calculators</a></article></div></main>
-<script src="../compute.js"></script><script src="../extended.js"></script><script>setup((a,b,c,d)=>{check(d<=a,'Reserve exceeds starting fund.');let n=c*12,m=payment(a-d/(1+b/1200)**n,b,n);return {'Monthly payout':m,'Total payments':m*n,'Final reserve':d}})</script>
+<main>
+<nav aria-label="Breadcrumb" class="crumbs"><a href="/">Home</a> / <a href="/calculators/">Calculators</a> / <span aria-current="page">Annuity Payout</span></nav>
+<h1>Annuity Payout Calculator</h1>
+<p class="intro">Estimate how much you can withdraw from a lump sum or how much you need to fund a regular income for a fixed term.</p>
+<noscript><p>Enable JavaScript to change the inputs. You can still use the examples and formulas below.</p></noscript>
+<div class="tool" id="tool">
+<form class="panel" id="plan" novalidate>
+<div class="flex"><h2>Payment details</h2><button type="button" class="link" id="resetPlan"><svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 4v6h6M3 10a9 9 0 1 1 2 8"/></svg>Reset</button></div>
+<div class="modes" role="group" aria-label="Calculation type"><button type="button" id="forward" aria-pressed="true">Find payout</button><button type="button" id="reverse" aria-pressed="false">Find starting fund</button></div>
+<div class="fields">
+<div class="field"><label for="inputAmount" id="inputLabel">Starting fund</label><div class="value"><span data-symbol aria-hidden="true">$</span><input id="inputAmount" inputmode="decimal" value="300000" aria-describedby="amountError"></div><span class="error" id="amountError"></span></div>
+<div class="field"><label for="currency">Currency</label><select id="currency"><option>USD</option><option>INR</option><option>EUR</option><option>GBP</option></select></div>
+<div class="field"><label for="rate">Annual interest rate</label><div class="value"><input id="rate" inputmode="decimal" value="4" aria-describedby="rateError basis">%</div><span class="error" id="rateError"></span></div>
+<div class="field"><label for="term">Payout period</label><div class="value"><input id="term" inputmode="numeric" value="20" aria-describedby="termError">years</div><span class="error" id="termError"></span></div>
+<div class="field"><label for="frequency">Pay me</label><select id="frequency"><option value="12">Monthly</option><option value="4">Quarterly</option><option value="2">Half-yearly</option><option value="1">Yearly</option></select></div>
+<div class="field"><label for="timing">Payment timing</label><select id="timing"><option value="end">At the end</option><option value="start">At the start</option></select></div>
+<div class="wide"><label for="reserve">Ending reserve</label><div class="value"><span data-symbol aria-hidden="true">$</span><input id="reserve" inputmode="decimal" value="0" aria-describedby="reserveError reserveHelp"></div><span class="error" id="reserveError"></span><p class="hint" id="reserveHelp">Amount to keep after the last period. Enter 0 to use the full fund.</p></div>
+</div>
+<button class="action" type="submit"><span id="submitLabel">Calculate payout</span><svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 12h17m-7-7 7 7-7 7"/></svg></button>
+<p class="hint" id="basis">The nominal rate compounds each payment period. Currency changes the display only.</p>
+</form>
+<section class="panel result" id="result" tabindex="-1" aria-labelledby="headline">
+<div class="flex"><h2 id="headline">Monthly payout</h2><span id="horizon">240 payments</span></div>
+<p id="invalid" role="alert" hidden>Check the highlighted fields to see your estimate.</p>
+<div id="report">
+<strong id="amount">$1,817.94</strong>
+<p class="real" id="context"></p>
+<div class="legend"><span>Fund balance</span><span>Cumulative payouts</span></div>
+<div id="chart" aria-hidden="true"></div>
+<dl class="breakdown">
+<div><dt id="otherLabel">Starting fund</dt><dd id="other"></dd></div>
+<div><dt>Total payouts</dt><dd id="total"></dd></div>
+<div><dt>Interest earned</dt><dd id="earned"></dd></div>
+<div><dt>Ending reserve</dt><dd id="remaining"></dd></div>
+</dl>
+<p id="notice" hidden></p>
+<p class="hint">This fixed-term estimate assumes a constant rate and level payments before taxes and fees. An insurer’s lifetime quote may differ.</p>
+</div>
+</section>
+</div>
+<div class="sr" id="status" aria-live="polite" aria-atomic="true"></div>
+<details class="schedule panel dynamic" id="schedule">
+<summary>Year-by-year payout schedule</summary>
+<div class="flex"><p class="hint">Totals use unrounded payments. Displayed values may differ by a few cents.</p><button class="link" id="download" type="button">Download CSV</button></div>
+<p class="hint scrollcue">Scroll the table sideways to see every column.</p>
+<div class="scroll" tabindex="0" role="region" aria-label="Annual cash flows">
+<table><thead><tr><th scope="col">Year</th><th scope="col">Opening fund</th><th scope="col">Interest</th><th scope="col">Payouts</th><th scope="col">Closing fund</th></tr></thead><tbody id="scheduleRows"></tbody></table>
+</div></details>
+<div class="reading">
+<nav class="toc" aria-label="On this page"><details open id="contents"><summary>On this page</summary>
+<a href="#tool" class="dynamic">Payout calculator</a>
+<a href="#example">Monthly payout example</a>
+<a href="#compare">Compare payout terms</a>
+<a href="#how">How to use the calculator</a>
+<a href="#formula">Annuity payout formula</a>
+<a href="#questions">Frequently asked questions</a>
+<a href="#related">Related calculators</a>
+</details></nav>
+<article>
+<section id="example"><h2>How much does a $300,000 annuity pay per month?</h2>
+<p>With a 4% nominal annual rate compounded monthly, a $300,000 fund pays <b>$1,817.94 per month for 20 years</b>. This assumes 240 monthly payments, the first one a month from now, and no money left at the end.</p>
+<p>In the first month, the fund earns $1,000 in interest. The other $817.94 comes from your original savings, leaving $299,182.06. As the balance falls, interest covers less of each payment. Over 20 years, you receive approximately $436,305.84, including $136,305.84 in interest.</p>
+<p>Keeping $50,000 in reserve reduces the monthly payment to <b>$1,681.62</b>. Taking the first payment today instead, with no reserve, gives $1,811.90 per month.</p>
+<div class="try"><button data-example="reserve">Try a $50,000 reserve</button><button data-example="due">Try an immediate first payment</button></div>
+</section>
+<section id="compare"><h2>Monthly annuity payouts over 10, 20 and 30 years</h2>
+<table><caption>Estimated month-end payments in USD at 4% compounded monthly with no ending reserve.</caption>
+<thead><tr><th scope="col">Fund</th><th scope="col">10 years</th><th scope="col">20 years</th><th scope="col">30 years</th></tr></thead>
+<tbody>
+<tr><th scope="row">$100,000</th><td>$1,012.45</td><td>$605.98</td><td>$477.42</td></tr>
+<tr><th scope="row">$250,000</th><td>$2,531.13</td><td>$1,514.95</td><td>$1,193.54</td></tr>
+<tr><th scope="row">$300,000</th><td>$3,037.35</td><td>$1,817.94</td><td>$1,432.25</td></tr>
+<tr><th scope="row">$500,000</th><td>$5,062.26</td><td>$3,029.90</td><td>$2,387.08</td></tr>
+<tr><th scope="row">$1,000,000</th><td>$10,124.51</td><td>$6,059.80</td><td>$4,774.15</td></tr>
+</tbody></table>
+<p>Extending a $500,000 payout from 20 to 30 years reduces each payment by about $643. The trade-off is another 120 monthly payments. The 4% rate is illustrative. For a contract that pays for life, review the <a href="https://www.investor.gov/introduction-investing/investing-basics/investment-products/annuities">SEC’s guide to annuities</a> and check the insurer’s benefit terms.</p>
+</section>
+<section id="how"><h2>How to use the annuity payout calculator</h2>
+<ol>
+<li>Choose <b>Find payout</b> to enter a lump sum, or <b>Find starting fund</b> to enter the income you want per payment.</li>
+<li>Select the currency and enter the nominal annual interest rate and number of years. Use the same currency for all amounts.</li>
+<li>Choose how often you receive payments and whether the first one comes immediately or after one full period. The compounding frequency changes with the payment frequency.</li>
+<li>Enter any amount you want left at the end. Open the annual schedule to see how each year’s payouts and interest affect the balance.</li></ol>
+<h3>How much money would fund $2,000 a month?</h3>
+<p>To receive $2,000 at the end of each month for 20 years at 4% compounded monthly, you would need about <b>$330,043.72</b> today. At 0%, you would need the full $480,000 because the fund earns no interest. Both examples assume a zero reserve.</p>
+<div class="try"><button data-example="goal">Try a $2,000 income goal</button><button data-example="inr">Try a ₹10 lakh fund</button></div>
+</section>
+<section id="formula"><h2>How to calculate an annuity payout</h2>
+<p>Let <b>F</b> be the starting fund and <b>R</b> the ending reserve. Divide the annual rate as a decimal by the number of payments per year to get the periodic rate <b>i</b>. Multiply the number of years by the payments per year to get <b>n</b>.</p>
+<div class="formula">Annuity factor A = [1 − (1 + i)<sup>−n</sup>] / i<br>End-of-period payout = [F − R × (1 + i)<sup>−n</sup>] / A</div>
+<p>For a payment at the <b>start of each period</b>, divide the end-of-period payout by (1 + i). At <b>0% interest</b>, both payment options give (F − R) / n.</p>
+<p>To find the starting fund, multiply the desired end-of-period payment by A and add the present value of the reserve, R × (1 + i)<sup>−n</sup>. For payments at the start, multiply the payment by (1 + i) before applying A. At zero interest, use A = n.</p>
+<h3>Check the result in Excel</h3>
+<p>Enter <code>=PMT(4%/12,240,-300000,0,0)</code> to reproduce the $1,817.94 monthly result. The negative starting amount represents money paid into the fund. Change the last argument to 1 for payments at the start of the month. See <a href="https://support.microsoft.com/en-us/excel/functions/pmt-function">Microsoft’s PMT function reference</a> for the payment timing options.</p>
+</section>
+<section id="questions"><h2>Frequently asked questions</h2>
+<details><summary>How much does a $100,000 annuity pay per month?</summary><p>At a nominal 4% annual rate compounded monthly, $100,000 provides about $605.98 per month for 20 years. A 10-year term pays $1,012.45 a month. Both examples assume month-end payments and a zero ending balance.</p></details>
+<details><summary>How much would a $500,000 annuity pay over 20 years?</summary><p>At 4% compounded monthly, a $500,000 starting fund provides an estimated $3,029.90 at the end of each month for 20 years. At 0%, the same fund provides $2,083.33 per month before rounding adjustments.</p></details>
+<details><summary>How much do I need for $2,000 a month?</summary><p>Choose Find starting fund and enter a target payout of $2,000. At 4% compounded monthly for 20 years, with month-end payments and no reserve, the required fund is about $330,043.72.</p></details>
+<details><summary>Can I calculate a monthly payout in Indian rupees?</summary><p>Yes. Choose INR and enter your fund in rupees. At 4% compounded monthly for 20 years, ₹10,00,000 gives about ₹6,059.80 a month and ₹1,00,00,000 gives about ₹60,598.03, assuming month-end payments and no reserve. These are illustrations, not insurer rates.</p></details>
+<details><summary>What is an annuity due?</summary><p>An annuity due pays at the beginning of each period. The first payment is immediate. An ordinary annuity pays at the end of each period. With a positive return, withdrawing earlier reduces the payment a given fund can support.</p></details>
+<details><summary>Can I keep my principal intact?</summary><p>Set the ending reserve equal to the starting fund. At a constant 4% nominal rate, a $300,000 fund pays $1,000 at each month-end and ends with $300,000. Inflation may reduce the purchasing power of that balance.</p></details>
+<details><summary>Are taxes, inflation or insurance fees included?</summary><p>No. The amounts are before tax and remain level in the selected currency. You can enter a rate after ongoing fees if you have one. The calculator does not model changes in investment returns, surrender charges or inflation adjustments.</p></details>
+<details><summary>Does the calculator estimate lifetime annuity income?</summary><p>It models withdrawals for a chosen number of years. For lifetime income, an insurer needs to price the contract using factors such as age, the number of people covered and the benefits selected. A fixed-term result is not a lifetime quote.</p></details>
+</section>
+<section id="related"><h2>Related calculators</h2><div class="links">
+<a href="/calculators/annuity-calculator/">Annuity Calculator</a><a href="/calculators/present-value-calculator/">Present Value Calculator</a>
+<a href="/calculators/retirement-calculator/">Retirement Calculator</a><a href="/calculators/401k-calculator/">401(k) Calculator</a>
+<a href="/calculators/swp-calculator/">SWP Calculator</a><a href="/calculators/inflation-calculator/">Inflation Calculator</a>
+<a href="/calculators/compound-interest-calculator/">Compound Interest Calculator</a><a href="/calculators/bond-calculator/">Bond Calculator</a>
+</div></section>
+</article></div>
+</main>
 <footer id="cp-primary-footer" data-cp-footer="v1" aria-label="Site footer"><div class="cpf-inner"><div class="cpf-grid"><div class="cpf-brand"><a class="cpf-logo" href="/" aria-label="CalcuPortal Home"><img src="/logo.png" width="44" height="44" alt="CalcuPortal logo"><span aria-hidden="true">CalcuPortal</span></a><p>Free online calculators, exam tools, NCERT solutions, worksheets, riddles and practical guides for everyday learning and life.</p></div><nav class="cpf-column" aria-label="Calculators"><h2>Calculators</h2><ul><li><a href="/calculators/">All Calculators</a></li><li><a href="/calculators/loan-emi-calculator/">Loan EMI Calculator</a></li><li><a href="/calculators/compound-interest-calculator/">Compound Interest Calculator</a></li><li><a href="/calculators/bmi-calculator/">BMI Calculator</a></li><li><a href="/calculators/age-calculator/">Age Calculator</a></li><li><a href="/calculators/percentage-calculator/">Percentage Calculator</a></li><li><a href="/calculators/water-intake-calculator/">Water Intake Calculator</a></li></ul></nav><nav class="cpf-column" aria-label="Categories"><h2>Categories</h2><ul><li><a href="/categories/finance/">Finance &amp; Loans</a></li><li><a href="/categories/health-fitness/">Health &amp; Fitness</a></li><li><a href="/categories/date-age/">Date &amp; Age Tools</a></li><li><a href="/categories/math/">Scientific &amp; Maths</a></li><li><a href="/categories/conversions/">Conversions &amp; Units</a></li><li><a href="/categories/games/">Games &amp; Fun</a></li><li><a href="/categories/business-productivity/">Business &amp; Productivity</a></li></ul></nav><nav class="cpf-column" aria-label="Education"><h2>Education</h2><ul><li><a href="/ncert-solutions/">NCERT Solutions</a></li><li><a href="/worksheets/">Worksheets</a></li><li><a href="/english/">English Learning</a></li><li><a href="/difference-between/">Difference Between</a></li><li><a href="/jee-main/">JEE Main</a></li><li><a href="/jee-advanced/">JEE Advanced</a></li><li><a href="/exam-tools/">Exam Tools</a></li><li><a href="/full-forms/">Full Forms</a></li><li><a href="/riddles/">Riddles &amp; Puzzles</a></li><li><a href="/blog/education/">Education Guides</a></li></ul></nav><nav class="cpf-column" aria-label="Resources &amp; Company"><h2>Resources &amp; Company</h2><ul><li><a href="/compare/">Compare &amp; Discover</a></li><li><a href="/blog/">Articles &amp; Guides</a></li><li><a href="/blog/general-knowledge/">General Knowledge</a></li><li><a href="/blog/sports/">Sports Guides</a></li><li><a href="/blog/travel/">Travel Guides</a></li><li><a href="/about/">About CalcuPortal</a></li><li><a href="/contact/">Contact Us</a></li><li><a href="/advertise/">Advertise with Us</a></li></ul></nav></div><div class="cpf-bottom"><span>© <span data-cpf-year id="year">2027</span> CalcuPortal. All rights reserved.</span><nav class="cpf-legal footer-legal-links" aria-label="Legal and sitemap"><a href="/sitemap/">Sitemap</a><a href="/privacy-policy/">Privacy Policy</a><a href="/terms-conditions/">Terms &amp; Conditions</a><a href="/disclaimer/">Disclaimer</a></nav></div></div></footer>
 
   <script>
