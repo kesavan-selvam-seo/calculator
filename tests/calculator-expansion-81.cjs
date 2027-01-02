@@ -4,7 +4,13 @@ const ctx=vm.createContext({TextEncoder,TextDecoder,atob,btoa})
 for(const f of ['compute','extended'])vm.runInContext(fs.readFileSync('calculators/'+f+'.js','utf8'),ctx)
 const project401k = require('../calculators/401k-calculator/projection.js')
 const annuityPayout = require('../calculators/annuity-payout-calculator/payout.js')
+const annuityValues = require('../calculators/annuity-calculator/annuity.js')
 const run=(slug,args)=>{
+ if(slug==='annuity'){
+   const [payment,rate,years,frequency,due]=args
+   const {future,present,total}=annuityValues({payment,rate,years,frequency,due:!!due})
+   return [future,present,total]
+ }
  if(slug==='annuity-payout'){
    const [fund,rate,years,reserve]=args
    const {payment,total}=annuityPayout({fund,rate,years,reserve})
@@ -172,3 +178,27 @@ for(const invalid of [{rate:-1},{years:0},{years:1.5},{reserve:300001},{frequenc
   assert.throws(()=>annuityPayout({...baseAnnuity,...invalid}))
 }
 console.log('Annuity payouts, reverse estimates, 32 schedules and range checks passed')
+
+const near=(a,b)=>assert(Math.abs(a-b)<=1e-7*Math.max(1,Math.abs(b)),a+' != '+b)
+const av=annuityValues({payment:500,rate:5,years:10})
+near(av.future,77641.139723);near(av.present,47140.675164);near(av.total,60000)
+const avDue=annuityValues({payment:500,rate:5,years:10,due:true})
+near(avDue.future,77964.644472);near(avDue.present,47337.094644)
+near(annuityValues({goal:100000,rate:5,years:10}).payment,643.9884857240856)
+for(const frequency of [1,2,4,12,26,52,365])for(const rate of [0,0.00001,5,18])for(const due of [false,true]){
+ const years=10,payment=500,r=annuityValues({payment,rate,years,frequency,due}),i=rate/100/frequency
+ let balance=0,discounted=0
+ for(let k=1;k<=years*frequency;k++){
+   if(due)balance+=payment
+   balance*=1+i
+   if(!due)balance+=payment
+   discounted+=payment/Math.pow(1+i,due?k-1:k)
+   if(k%frequency===0)near(balance,r.rows[k/frequency-1].closing)
+ }
+ near(balance,r.future);near(discounted,r.present);near(r.total,payment*years*frequency)
+ near(annuityValues({goal:r.future,rate,years,frequency,due}).payment,payment)
+}
+for(const settings of [{rate:-1},{rate:101},{years:0},{years:1.2},{frequency:0},{frequency:366},{payment:-1},{payment:NaN},{goal:100}]){
+ assert.throws(()=>annuityValues({payment:500,rate:5,years:10,...settings}))
+}
+console.log('Annuity present and future values, goal payments, 56 schedules and range checks passed')
