@@ -2,7 +2,12 @@ const vm=require('node:vm'),fs=require('node:fs'),assert=require('node:assert/st
 const ctx={document:{querySelector:()=>({getContext:()=>new Proxy({},{get:()=>()=>{}})})}}
 vm.createContext(ctx)
 vm.runInContext(fs.readFileSync('calculators/compute.js','utf8'),ctx)
+const payBreakdown = require('../calculators/8th-pay-commission-salary-calculator/salary.js')
 const evaluate=(key,...args)=>{
+ if(key==='8th-pay-commission-salary'){
+  const {basic,gross,net}=payBreakdown(...args)
+  return [basic,gross,net]
+ }
  const page=fs.readFileSync('calculators/'+key+'-calculator/index.html','utf8')
  const fn=vm.runInContext(page.match(/<script>setup\((.*?)\)<\/script>/)[1],ctx)
  return Object.values(fn(...args))
@@ -35,4 +40,15 @@ for(let [k,args,expected] of cases){
  const got=evaluate(k,...args)[0]
  assert(typeof got==='number'?Math.abs(got-expected)<1e-6:got===expected,k+' '+got+' vs '+expected)
 }
+const current = payBreakdown(44900,1,0,5000,63,20)
+const projected = payBreakdown(44900,1.8,0,6000,0,20)
+assert.deepEqual(current,{basic:44900,da:28287,hra:8980,other:0,gross:82167,deductions:5000,net:77167})
+assert.deepEqual(projected,{basic:80820,da:0,hra:16164,other:0,gross:96984,deductions:6000,net:90984})
+assert.equal(projected.net-current.net,13817)
+assert.equal(payBreakdown(44900,2.57,0,6000,0,20).net.toFixed(2),'132471.60')
+assert.equal(payBreakdown(25000,2,500,100).net,50400)
+assert.equal(payBreakdown(18000,1,0,18000).net,0)
+assert.throws(()=>payBreakdown(100,0,0,0))
+assert.throws(()=>payBreakdown(100,1,-1,0))
+assert.throws(()=>payBreakdown(NaN,1,0,0))
 console.log(cases.length+' checks passed')
