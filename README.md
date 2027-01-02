@@ -1,6 +1,10 @@
-# Project Repository
+# CalcuPortal
 
-This repository contains the source files and supporting resources for a web-based project.
+This repository contains the source files and supporting resources for CalcuPortal, a free website with online calculators, unit converters, and educational resources.
+
+**Live website:** [CalcuPortal](https://www.calcuportal.com/)
+
+**Explore the tools:** [Calculator directory](https://www.calcuportal.com/calculators/)
 
 ## Overview
 
