@@ -2,7 +2,12 @@
 const fs=require('node:fs'),vm=require('node:vm'),assert=require('node:assert/strict')
 const ctx=vm.createContext({TextEncoder,TextDecoder,atob,btoa})
 for(const f of ['compute','extended'])vm.runInContext(fs.readFileSync('calculators/'+f+'.js','utf8'),ctx)
+const project401k = require('../calculators/401k-calculator/projection.js')
 const run=(slug,args)=>{
+ if(slug==='401k'){
+   const [balance,salary,rate,match,cap,growth,years]=args
+   return [project401k({balance,salary,rate,match,cap,growth,age:45,retire:45+years,periods:1}).at(-1).balance]
+ }
  const html=fs.readFileSync('calculators/'+slug+'-calculator/index.html','utf8')
  const expr=html.match(/<script>setup\((.*?)\)<\/script>/)[1]
  return Object.values(vm.runInContext(expr,ctx)(...args))
@@ -109,3 +114,23 @@ const invalid=[['hex',['42',3,'0']],['gate-score',[50,25,20]],['integration',['s
 for(let [slug,args] of invalid)assert.throws(()=>run(slug,args))
 assert.equal(new Set(cases.map(row=>row[0])).size,81)
 console.log(cases.length+' reference checks and '+invalid.length+' invalid input tests passed')
+
+// Check the monthly and year-end examples, match threshold and age-specific limits.
+const settings = {balance:25000, salary:75000, rate:8, match:50, cap:6, growth:6, age:45, retire:65}
+const plan = overrides => project401k({...settings,...overrides}).at(-1)
+assert.equal(plan().balance.toFixed(2),'391917.45')
+assert.equal(plan({periods:1}).balance.toFixed(2),'383659.51')
+assert.equal(plan({rate:4}).employer,1500)
+assert.equal(plan({rate:8}).employer,2250)
+assert.equal(plan({rate:0}).employer,0)
+assert.equal(plan({raise:10,retire:47}).employee,6600)
+assert.equal(plan({salary:0,growth:-10,retire:46,periods:1}).balance,22500)
+const high = {salary:500000,rate:20}
+for(const [age,limit] of [[49,25500],[50,34000],[59,34000],[60,37250],[63,37250],[64,34000]]){
+ const year = plan({...high,age:age-1,retire:age})
+ assert.equal(year.employee,limit)
+ assert.equal(year.employer,11250)
+}
+assert.equal(plan({...high,catchUp:false}).employee,25500)
+assert.equal(plan({...high,match:200,cap:100}).employer,49500)
+assert.equal(plan({salary:10000,rate:90,cap:100,match:100}).employer,1000)
